@@ -1,0 +1,34 @@
+\documentclass[11pt,twoside,openany]{book}
+\input{layout}
+
+\begin{document}
+\frontmatter
+\thispagestyle{empty}
+\vspace*{.55in}
+{\sffamily\small\muted{A TASTE OF CUN}\par}
+\vspace{.6in}
+{\fontsize{43}{47}\selectfont Remembering\par Sumerian\par}
+\vspace{.25in}
+{\large\blue{300 signs and words}\par}
+A Heisig-inspired learning order\par
+\vspace{.35in}
+\red{Make it noisy, filthy, embarrassing, physical, and specific.}\par
+\vfill
+\SignEquation{\ExampleSign{92}{𒂍}{House}}
+             {\ExampleSign{59}{𒃲}{Big}}
+             {\ExampleSign{200}{𒂍𒃲}{Palace}}
+\clearpage
+
+\input{chapters/guide}
+\begingroup
+\setlength{\parskip}{0pt}
+\tableofcontents
+\endgroup
+
+\mainmatter
+\input{chapters/100}
+\input{chapters/200}
+\input{chapters/300}
+\backmatter
+\input{chapters/appendices}
+\end{document}

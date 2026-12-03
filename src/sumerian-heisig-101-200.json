@@ -1,0 +1,5015 @@
+{
+  "title": "Remembering Sumerian: a Heisig-inspired ordering, Volume II (101-200)",
+  "version": "2.0",
+  "prepared_date": "2026-12-02",
+  "scope": "100 additional learning entries, numbered 101-200, continuing the original primitive inventory without renaming or duplicating its forms.",
+  "visual_scope": "Normalized Unicode forms shown in Noto Sans Cuneiform. This is a cross-period pedagogical selection, not a claim that every shape and spelling coexisted in a single scribal school. Choose a period-specific model for handwriting.",
+  "method": "Stable keywords, components learned before compounds, vivid invented stories, and separately verified sign forms and lexical meanings.",
+  "construction_types": {
+    "B": "Base primitive: selected attested value or explicitly truth-inspired nickname; no internal semantic derivation claimed.",
+    "H": "A semantic or historical relationship explicitly explained in the cited scholarly source; not a claim of universal palaeographic identity.",
+    "G": "Graphic construction and selected value verified; connecting story is a modern mnemonic.",
+    "P": "A component cues sound. Its English primitive keyword does not explain the compound etymologically."
+  },
+  "notation": {
+    "×": "component contained in or conjoined with a frame",
+    "%": "crossing",
+    "&": "one above the other",
+    "@": "opposing in LU₂@LU₂",
+    ".": "adjacent components; often a linear complex, though some combinations have a dedicated fused sign",
+    "@g": "gunu: additional hatching; BRISTLES is our mnemonic helper name"
+  },
+  "guide": [
+    "<b>1. Keep the first 100 fixed.</b> Earlier keywords and primitive meanings retain their numbers. The prerequisites beneath each entry point backward to those shapes or to earlier entries here.",
+    "<b>2. Picture the action.</b> Make the ingredients touch, collide, stink, leak, shout, or embarrass somebody. Every capitalized ingredient has a defined shape or an explicitly introduced helper.",
+    "<b>3. Reuse the larger chunks.</b> BEING + LORD becomes the invented helper LORDLY BEING in DRUM, then returns inside TIARA. HI keeps MIX as its keyword and MIXING BOWL as its picture.",
+    "<b>4. Keep the distinction visible.</b> Base meanings and sign forms are sourced. The outrageous connecting stories are modern mnemonics. A dagger in the chat marks an uncommon selected reading or spelling; the PDF writes this out."
+  ],
+  "cover_example": [
+    {
+      "glyph": "𒂷",
+      "label": "BASKET #35"
+    },
+    {
+      "glyph": "𒃻",
+      "label": "BREAD #40"
+    },
+    {
+      "glyph": "𒃌",
+      "label": "FORETHOUGHT #154"
+    }
+  ],
+  "new_helpers": [
+    {
+      "keyword": "LORDLY BEING",
+      "sign_name": "ME.EN",
+      "glyph": "𒈨𒂗",
+      "components": [
+        "ME",
+        "EN"
+      ],
+      "prerequisites": [
+        43,
+        96
+      ],
+      "introduced_at": 141,
+      "reused_at": [
+        155
+      ],
+      "status": "invented mnemonic chunk, not a lexical translation"
+    },
+    {
+      "keyword": "BRISTLES",
+      "sign_name": "@g",
+      "introduced_at": 120,
+      "status": "invented picture-name for additional gunu strokes, not a standalone sign"
+    },
+    {
+      "keyword": "MIXING BOWL",
+      "sign_name": "HI",
+      "introduced_at": 169,
+      "status": "stable visual alias for the MIX primitive"
+    }
+  ],
+  "prior_primitives": [
+    {
+      "order": 1,
+      "sign_name": "AŠ",
+      "glyph": "𒀸",
+      "keyword": "HORIZONTAL ONE"
+    },
+    {
+      "order": 2,
+      "sign_name": "DIŠ",
+      "glyph": "𒁹",
+      "keyword": "VERTICAL ONE"
+    },
+    {
+      "order": 3,
+      "sign_name": "MIN",
+      "glyph": "𒈫",
+      "keyword": "TWO"
+    },
+    {
+      "order": 4,
+      "sign_name": "U",
+      "glyph": "𒌋",
+      "keyword": "TEN"
+    },
+    {
+      "order": 5,
+      "sign_name": "A",
+      "glyph": "𒀀",
+      "keyword": "WATER"
+    },
+    {
+      "order": 6,
+      "sign_name": "AN",
+      "glyph": "𒀭",
+      "keyword": "SKY"
+    },
+    {
+      "order": 7,
+      "sign_name": "3×AN",
+      "glyph": "𒀯",
+      "keyword": "STAR"
+    },
+    {
+      "order": 8,
+      "sign_name": "A.AN",
+      "glyph": "𒀀𒀭",
+      "keyword": "RAIN"
+    },
+    {
+      "order": 9,
+      "sign_name": "UD",
+      "glyph": "𒌓",
+      "keyword": "SUN"
+    },
+    {
+      "order": 10,
+      "sign_name": "UD×(U.U.U)",
+      "glyph": "𒌗",
+      "keyword": "MONTH"
+    },
+    {
+      "order": 11,
+      "sign_name": "UD.UD",
+      "glyph": "𒌓𒌓",
+      "keyword": "BRIGHT"
+    },
+    {
+      "order": 12,
+      "sign_name": "MI",
+      "glyph": "𒈪",
+      "keyword": "NIGHT"
+    },
+    {
+      "order": 13,
+      "sign_name": "KI",
+      "glyph": "𒆠",
+      "keyword": "EARTH"
+    },
+    {
+      "order": 14,
+      "sign_name": "KUR",
+      "glyph": "𒆳",
+      "keyword": "MOUNTAIN"
+    },
+    {
+      "order": 15,
+      "sign_name": "LAGAB",
+      "glyph": "𒆸",
+      "keyword": "ENCLOSURE"
+    },
+    {
+      "order": 16,
+      "sign_name": "LAGAB×A",
+      "glyph": "𒆹",
+      "keyword": "MARSH"
+    },
+    {
+      "order": 17,
+      "sign_name": "LAGAB×U",
+      "glyph": "𒇥",
+      "keyword": "WELL"
+    },
+    {
+      "order": 18,
+      "sign_name": "IM",
+      "glyph": "𒅎",
+      "keyword": "WIND"
+    },
+    {
+      "order": 19,
+      "sign_name": "IM%IM",
+      "glyph": "𒅐",
+      "keyword": "STORM"
+    },
+    {
+      "order": 20,
+      "sign_name": "LAGAB×IM",
+      "glyph": "𒇌",
+      "keyword": "BELLOWS"
+    },
+    {
+      "order": 21,
+      "sign_name": "HAL",
+      "glyph": "𒄬",
+      "keyword": "DIVIDE"
+    },
+    {
+      "order": 22,
+      "sign_name": "LAGAB×HAL",
+      "glyph": "𒇉",
+      "keyword": "DEEP WATERS"
+    },
+    {
+      "order": 23,
+      "sign_name": "A.LAGAB×HAL",
+      "glyph": "𒀀𒇉",
+      "keyword": "RIVER"
+    },
+    {
+      "order": 24,
+      "sign_name": "GI",
+      "glyph": "𒄀",
+      "keyword": "REED"
+    },
+    {
+      "order": 25,
+      "sign_name": "GI%GI",
+      "glyph": "𒄃",
+      "keyword": "CROSS"
+    },
+    {
+      "order": 26,
+      "sign_name": "GIŠ",
+      "glyph": "𒄑",
+      "keyword": "TREE"
+    },
+    {
+      "order": 27,
+      "sign_name": "PA",
+      "glyph": "𒉺",
+      "keyword": "BRANCH"
+    },
+    {
+      "order": 28,
+      "sign_name": "ŠE",
+      "glyph": "𒊺",
+      "keyword": "BARLEY"
+    },
+    {
+      "order": 29,
+      "sign_name": "PA.ŠE",
+      "glyph": "𒉺𒊺",
+      "keyword": "STALK"
+    },
+    {
+      "order": 30,
+      "sign_name": "U₂",
+      "glyph": "𒌑",
+      "keyword": "GRASS"
+    },
+    {
+      "order": 31,
+      "sign_name": "GAN₂",
+      "glyph": "𒃷",
+      "keyword": "FIELD"
+    },
+    {
+      "order": 32,
+      "sign_name": "GAN₂%GAN₂",
+      "glyph": "𒃺",
+      "keyword": "CULTIVATION"
+    },
+    {
+      "order": 33,
+      "sign_name": "APIN",
+      "glyph": "𒀳",
+      "keyword": "PLOW"
+    },
+    {
+      "order": 34,
+      "sign_name": "SAR",
+      "glyph": "𒊬",
+      "keyword": "GARDEN"
+    },
+    {
+      "order": 35,
+      "sign_name": "GA₂",
+      "glyph": "𒂷",
+      "keyword": "BASKET"
+    },
+    {
+      "order": 36,
+      "sign_name": "GA₂×ŠE",
+      "glyph": "𒃥",
+      "keyword": "STOREHOUSE"
+    },
+    {
+      "order": 37,
+      "sign_name": "GA₂×GI",
+      "glyph": "𒃍",
+      "keyword": "REED BASKET"
+    },
+    {
+      "order": 38,
+      "sign_name": "SAG",
+      "glyph": "𒊕",
+      "keyword": "HEAD"
+    },
+    {
+      "order": 39,
+      "sign_name": "KA",
+      "glyph": "𒅗",
+      "keyword": "MOUTH"
+    },
+    {
+      "order": 40,
+      "sign_name": "GAR",
+      "glyph": "𒃻",
+      "keyword": "BREAD"
+    },
+    {
+      "order": 41,
+      "sign_name": "KA×GAR",
+      "glyph": "𒅥",
+      "keyword": "EAT"
+    },
+    {
+      "order": 42,
+      "sign_name": "KA×A",
+      "glyph": "𒅘",
+      "keyword": "DRINK"
+    },
+    {
+      "order": 43,
+      "sign_name": "ME",
+      "glyph": "𒈨",
+      "keyword": "BEING"
+    },
+    {
+      "order": 44,
+      "sign_name": "KA×ME",
+      "glyph": "𒅴",
+      "keyword": "TONGUE"
+    },
+    {
+      "order": 45,
+      "sign_name": "NUN",
+      "glyph": "𒉣",
+      "keyword": "PRINCE"
+    },
+    {
+      "order": 46,
+      "sign_name": "KA×NUN",
+      "glyph": "𒅻",
+      "keyword": "LIP"
+    },
+    {
+      "order": 47,
+      "sign_name": "IGI",
+      "glyph": "𒅆",
+      "keyword": "EYE"
+    },
+    {
+      "order": 48,
+      "sign_name": "A×IGI",
+      "glyph": "𒀅",
+      "keyword": "TEARS"
+    },
+    {
+      "order": 49,
+      "sign_name": "DA",
+      "glyph": "𒁕",
+      "keyword": "SIDE"
+    },
+    {
+      "order": 50,
+      "sign_name": "A₂",
+      "glyph": "𒀉",
+      "keyword": "ARM"
+    },
+    {
+      "order": 51,
+      "sign_name": "ŠU",
+      "glyph": "𒋗",
+      "keyword": "HAND"
+    },
+    {
+      "order": 52,
+      "sign_name": "KA×ŠU",
+      "glyph": "𒆃",
+      "keyword": "PRAYER"
+    },
+    {
+      "order": 53,
+      "sign_name": "GIR₃",
+      "glyph": "𒄊",
+      "keyword": "FOOT"
+    },
+    {
+      "order": 54,
+      "sign_name": "DU",
+      "glyph": "𒁺",
+      "keyword": "GO"
+    },
+    {
+      "order": 55,
+      "sign_name": "DU&DU",
+      "glyph": "𒁻",
+      "keyword": "GO (PLURAL)"
+    },
+    {
+      "order": 56,
+      "sign_name": "KAL",
+      "glyph": "𒆗",
+      "keyword": "STRONG"
+    },
+    {
+      "order": 57,
+      "sign_name": "A₂.KAL",
+      "glyph": "𒀉𒆗",
+      "keyword": "STRENGTH"
+    },
+    {
+      "order": 58,
+      "sign_name": "LU₂",
+      "glyph": "𒇽",
+      "keyword": "PERSON"
+    },
+    {
+      "order": 59,
+      "sign_name": "GAL",
+      "glyph": "𒃲",
+      "keyword": "BIG"
+    },
+    {
+      "order": 60,
+      "sign_name": "LUGAL",
+      "glyph": "𒈗",
+      "keyword": "KING"
+    },
+    {
+      "order": 61,
+      "sign_name": "BAD",
+      "glyph": "𒁁",
+      "keyword": "OPEN"
+    },
+    {
+      "order": 62,
+      "sign_name": "LU₂×BAD",
+      "glyph": "𒇿",
+      "keyword": "CORPSE"
+    },
+    {
+      "order": 63,
+      "sign_name": "LU₂@LU₂",
+      "glyph": "𒈓",
+      "keyword": "CONFLICT"
+    },
+    {
+      "order": 64,
+      "sign_name": "NE",
+      "glyph": "𒉈",
+      "keyword": "FIRE"
+    },
+    {
+      "order": 65,
+      "sign_name": "LU₂×NE",
+      "glyph": "𒈌",
+      "keyword": "COMBAT"
+    },
+    {
+      "order": 66,
+      "sign_name": "SAL",
+      "glyph": "𒊩",
+      "keyword": "WOMAN"
+    },
+    {
+      "order": 67,
+      "sign_name": "TUG₂",
+      "glyph": "𒌆",
+      "keyword": "CLOTH"
+    },
+    {
+      "order": 68,
+      "sign_name": "SAL.TUG₂",
+      "glyph": "𒎏",
+      "keyword": "LADY"
+    },
+    {
+      "order": 69,
+      "sign_name": "KU",
+      "glyph": "𒆪",
+      "keyword": "SIT"
+    },
+    {
+      "order": 70,
+      "sign_name": "SAL.KU",
+      "glyph": "𒎐",
+      "keyword": "SISTER"
+    },
+    {
+      "order": 71,
+      "sign_name": "SAL.KUR",
+      "glyph": "𒊩𒆳",
+      "keyword": "FEMALE WORKER"
+    },
+    {
+      "order": 72,
+      "sign_name": "GA₂×AN",
+      "glyph": "𒂼",
+      "keyword": "MOTHER"
+    },
+    {
+      "order": 73,
+      "sign_name": "GA₂×SAL",
+      "glyph": "𒃣",
+      "keyword": "WOMB"
+    },
+    {
+      "order": 74,
+      "sign_name": "TUR",
+      "glyph": "𒌉",
+      "keyword": "CHILD"
+    },
+    {
+      "order": 75,
+      "sign_name": "DAM",
+      "glyph": "𒁮",
+      "keyword": "SPOUSE"
+    },
+    {
+      "order": 76,
+      "sign_name": "UR",
+      "glyph": "𒌨",
+      "keyword": "DOG"
+    },
+    {
+      "order": 77,
+      "sign_name": "SAL.UR",
+      "glyph": "𒊩𒌨",
+      "keyword": "FEMALE DOG"
+    },
+    {
+      "order": 78,
+      "sign_name": "ANŠE",
+      "glyph": "𒀲",
+      "keyword": "DONKEY"
+    },
+    {
+      "order": 79,
+      "sign_name": "SAL.ANŠE",
+      "glyph": "𒊩𒀲",
+      "keyword": "FEMALE DONKEY"
+    },
+    {
+      "order": 80,
+      "sign_name": "HA",
+      "glyph": "𒄩",
+      "keyword": "FISH"
+    },
+    {
+      "order": 81,
+      "sign_name": "A×HA",
+      "glyph": "𒀄",
+      "keyword": "DISAPPEAR"
+    },
+    {
+      "order": 82,
+      "sign_name": "HU",
+      "glyph": "𒄷",
+      "keyword": "BIRD"
+    },
+    {
+      "order": 83,
+      "sign_name": "LU",
+      "glyph": "𒇻",
+      "keyword": "SHEEP"
+    },
+    {
+      "order": 84,
+      "sign_name": "GUD",
+      "glyph": "𒄞",
+      "keyword": "OX"
+    },
+    {
+      "order": 85,
+      "sign_name": "MAŠ₂",
+      "glyph": "𒈧",
+      "keyword": "GOAT"
+    },
+    {
+      "order": 86,
+      "sign_name": "DUN",
+      "glyph": "𒂄",
+      "keyword": "PIG"
+    },
+    {
+      "order": 87,
+      "sign_name": "DUG",
+      "glyph": "𒂁",
+      "keyword": "POT"
+    },
+    {
+      "order": 88,
+      "sign_name": "GA",
+      "glyph": "𒂵",
+      "keyword": "MILK"
+    },
+    {
+      "order": 89,
+      "sign_name": "BI",
+      "glyph": "𒁉",
+      "keyword": "BEER"
+    },
+    {
+      "order": 90,
+      "sign_name": "NI",
+      "glyph": "𒉌",
+      "keyword": "OIL"
+    },
+    {
+      "order": 91,
+      "sign_name": "SU",
+      "glyph": "𒋢",
+      "keyword": "SKIN"
+    },
+    {
+      "order": 92,
+      "sign_name": "E₂",
+      "glyph": "𒂍",
+      "keyword": "HOUSE"
+    },
+    {
+      "order": 93,
+      "sign_name": "EZEN",
+      "glyph": "𒂡",
+      "keyword": "FESTIVAL"
+    },
+    {
+      "order": 94,
+      "sign_name": "EZEN×BAD",
+      "glyph": "𒂦",
+      "keyword": "CITY WALL"
+    },
+    {
+      "order": 95,
+      "sign_name": "DUB",
+      "glyph": "𒁾",
+      "keyword": "TABLET"
+    },
+    {
+      "order": 96,
+      "sign_name": "EN",
+      "glyph": "𒂗",
+      "keyword": "LORD"
+    },
+    {
+      "order": 97,
+      "sign_name": "ZU",
+      "glyph": "𒍪",
+      "keyword": "KNOW"
+    },
+    {
+      "order": 98,
+      "sign_name": "NAM",
+      "glyph": "𒉆",
+      "keyword": "FATE"
+    },
+    {
+      "order": 99,
+      "sign_name": "MU",
+      "glyph": "𒈬",
+      "keyword": "NAME"
+    },
+    {
+      "order": 100,
+      "sign_name": "TI",
+      "glyph": "𒋾",
+      "keyword": "ARROW"
+    }
+  ],
+  "sections": [
+    {
+      "number": 11,
+      "title": "The body gets less dignified",
+      "first": 101,
+      "last": 110
+    },
+    {
+      "number": 12,
+      "title": "Mouths, magic, and bad tempers",
+      "first": 111,
+      "last": 121
+    },
+    {
+      "number": 13,
+      "title": "What an eye can do",
+      "first": 122,
+      "last": 133
+    },
+    {
+      "number": 14,
+      "title": "Horns, hooves, and ridiculous animals",
+      "first": 134,
+      "last": 144
+    },
+    {
+      "number": 15,
+      "title": "Seed funnels and precious metal",
+      "first": 145,
+      "last": 152
+    },
+    {
+      "number": 16,
+      "title": "A basket for every bad decision",
+      "first": 153,
+      "last": 160
+    },
+    {
+      "number": 17,
+      "title": "Plants, smells, and terrible clothing",
+      "first": 161,
+      "last": 168
+    },
+    {
+      "number": 18,
+      "title": "The mixing bowl from hell",
+      "first": 169,
+      "last": 176
+    },
+    {
+      "number": 19,
+      "title": "Enclosures with things trapped inside",
+      "first": 177,
+      "last": 188
+    },
+    {
+      "number": 20,
+      "title": "Cities, parties, and scribes",
+      "first": 189,
+      "last": 200
+    }
+  ],
+  "entries": [
+    {
+      "sign_name": "UŠ",
+      "glyph": "𒍑",
+      "keyword": "PENIS",
+      "selected_reading": "ŋeš₃",
+      "components": [],
+      "construction_type": "B",
+      "mnemonic": "New primitive: PENIS. Give this shape an absurdly oversized cock. Make it yours for the mnemonic; the anatomical meaning itself is real.",
+      "osl_id": "o0000595",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0085/o0000595/index.html"
+      ],
+      "source_refs": [
+        "turn517741242search0"
+      ],
+      "verified_meaning": "ŋeš[penis]N, 162 attestations",
+      "rare_or_alternate": false,
+      "kind": "single_character",
+      "codepoints": [
+        "U+12351"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN USH"
+      ],
+      "caveat": "Selected attested value; the sign has other readings.",
+      "verified": true,
+      "order": 101,
+      "section": 11,
+      "section_title": "The body gets less dignified",
+      "prerequisites": [],
+      "component_keywords": {},
+      "verification_status": "verified",
+      "entry_type": "single_sign",
+      "additional_notes": "",
+      "display_note": ""
+    },
+    {
+      "sign_name": "UŠ×A",
+      "glyph": "𒍒",
+      "keyword": "URINE",
+      "selected_reading": "kaš₃",
+      "components": [
+        "UŠ",
+        "A"
+      ],
+      "construction_type": "G",
+      "mnemonic": "WATER inside PENIS: piss. Imagine a jet so powerful that it knocks the chamber pot across the room and pins it against the wall.",
+      "osl_id": "o0002614",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0085/o0002614/index.html"
+      ],
+      "source_refs": [
+        "turn517741242search1"
+      ],
+      "verified_meaning": "kaš[urine]N, 18 attestations",
+      "rare_or_alternate": false,
+      "kind": "single_character",
+      "codepoints": [
+        "U+12352"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN USH TIMES A"
+      ],
+      "caveat": "Modern mnemonic; no historical derivation claimed.",
+      "verified": true,
+      "order": 102,
+      "section": 11,
+      "section_title": "The body gets less dignified",
+      "prerequisites": [
+        101,
+        5
+      ],
+      "component_keywords": {
+        "UŠ": "PENIS",
+        "A": "WATER"
+      },
+      "verification_status": "verified",
+      "entry_type": "single_sign",
+      "additional_notes": "",
+      "display_note": ""
+    },
+    {
+      "sign_name": "SA",
+      "glyph": "𒊓",
+      "keyword": "SINEW",
+      "selected_reading": "sa",
+      "codepoints": [
+        "U+12293"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN SA"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "New primitive: SINEW. A tough, stringy tendon you cannot chew through. Feel it stretching between your teeth like disgusting biological dental floss.",
+      "rare_or_alternate": false,
+      "caveat": "Invented mnemonic; the story is not a claimed ancient etymology.",
+      "additional_notes": "sa[sinew]N, 768 instances; also instrument string, binding, gut.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0083/o0000517/index.html"
+      ],
+      "osl_id": "o0000517",
+      "source_refs": [
+        "turn953541120search8"
+      ],
+      "order": 103,
+      "section": 11,
+      "section_title": "The body gets less dignified",
+      "component_keywords": {},
+      "verification_status": "verified",
+      "entry_type": "single_sign",
+      "display_note": ""
+    },
+    {
+      "sign_name": "KA×SA",
+      "glyph": "𒅾",
+      "keyword": "BEARD",
+      "selected_reading": "sum₄",
+      "codepoints": [
+        "U+1217E"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN KA TIMES SA"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "KA",
+        "SA"
+      ],
+      "prerequisites": [
+        39,
+        103
+      ],
+      "mnemonic": "SINEW inside MOUTH. Chewy tendons spill over your chin into the most disgusting BEARD anyone has ever seen. You keep trying to swallow it.",
+      "rare_or_alternate": false,
+      "caveat": "Invented mnemonic; the story is not a claimed ancient etymology.",
+      "additional_notes": "sum₄ = sum[beard]N, 144 instances.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0075/o0001656/index.html"
+      ],
+      "osl_id": "o0001656",
+      "source_refs": [
+        "turn884040323search4"
+      ],
+      "order": 104,
+      "section": 11,
+      "section_title": "The body gets less dignified",
+      "component_keywords": {
+        "KA": "MOUTH",
+        "SA": "SINEW"
+      },
+      "verification_status": "verified",
+      "entry_type": "single_sign",
+      "display_note": ""
+    },
+    {
+      "sign_name": "ŠID",
+      "glyph": "𒋃",
+      "keyword": "COUNT",
+      "selected_reading": "šid",
+      "codepoints": [
+        "U+122C3"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN SHID"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "New primitive: COUNT. A compulsive accountant counts every wedge, then starts over because you shouted “forty-seven!” Watch the poor bastard’s face.",
+      "rare_or_alternate": false,
+      "caveat": "Invented mnemonic; the story is not a claimed ancient etymology.",
+      "additional_notes": "šid[count]V/t, 483 instances.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0352/o0002837/index.html"
+      ],
+      "osl_id": "o0002837",
+      "source_refs": [
+        "turn953541120search4"
+      ],
+      "order": 105,
+      "section": 11,
+      "section_title": "The body gets less dignified",
+      "component_keywords": {},
+      "verification_status": "verified",
+      "entry_type": "single_sign",
+      "display_note": ""
+    },
+    {
+      "sign_name": "SAG×ŠID",
+      "glyph": "𒊠",
+      "keyword": "HAIR",
+      "selected_reading": "dilib₃",
+      "codepoints": [
+        "U+122A0"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN SAG TIMES SHID"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "SAG",
+        "ŠID"
+      ],
+      "prerequisites": [
+        38,
+        105
+      ],
+      "mnemonic": "COUNT inside the HEAD: an accountant is counting every fucking HAIR from the inside of your scalp.",
+      "rare_or_alternate": true,
+      "caveat": "Invented mnemonic; the story is not a claimed ancient etymology.",
+      "additional_notes": "dilib₃ = dilib[hair]N, 9 instances; less common writing.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0083/o0002293/index.html"
+      ],
+      "osl_id": "o0002293",
+      "source_refs": [
+        "turn403225877search7"
+      ],
+      "order": 106,
+      "section": 11,
+      "section_title": "The body gets less dignified",
+      "component_keywords": {
+        "SAG": "HEAD",
+        "ŠID": "COUNT"
+      },
+      "verification_status": "verified",
+      "entry_type": "single_sign",
+      "display_note": ""
+    },
+    {
+      "sign_name": "KA×ŠID",
+      "glyph": "𒆂",
+      "keyword": "VOICE",
+      "selected_reading": "šeg₁₀",
+      "codepoints": [
+        "U+12182"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN KA TIMES SHID"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "KA",
+        "ŠID"
+      ],
+      "prerequisites": [
+        39,
+        105
+      ],
+      "mnemonic": "COUNT inside MOUTH. The accountant has moved into your mouth and counts aloud all night. His horrible VOICE is now yours.",
+      "rare_or_alternate": false,
+      "caveat": "Invented mnemonic; the story is not a claimed ancient etymology.",
+      "additional_notes": "šeg₁₀ = šeg[voice]N, 61 instances.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0075/o0001675/index.html"
+      ],
+      "osl_id": "o0001675",
+      "source_refs": [
+        "turn781956347search0"
+      ],
+      "order": 107,
+      "section": 11,
+      "section_title": "The body gets less dignified",
+      "component_keywords": {
+        "KA": "MOUTH",
+        "ŠID": "COUNT"
+      },
+      "verification_status": "verified",
+      "entry_type": "single_sign",
+      "display_note": ""
+    },
+    {
+      "sign_name": "KA×UD",
+      "glyph": "𒆉",
+      "keyword": "THIRST",
+      "selected_reading": "immen",
+      "codepoints": [
+        "U+12189"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN KA TIMES UD"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "KA",
+        "UD"
+      ],
+      "prerequisites": [
+        39,
+        9
+      ],
+      "mnemonic": "SUN inside MOUTH, roasting every drop of spit away. Your THIRST is so bad you would drink the fucking bathwater.",
+      "rare_or_alternate": false,
+      "caveat": "Invented mnemonic; the story is not a claimed ancient etymology.",
+      "additional_notes": "immen[thirst]N, 11 instances.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0075/o0001662/index.html"
+      ],
+      "osl_id": "o0001662",
+      "source_refs": [
+        "turn884040323search1"
+      ],
+      "order": 108,
+      "section": 11,
+      "section_title": "The body gets less dignified",
+      "component_keywords": {
+        "KA": "MOUTH",
+        "UD": "SUN"
+      },
+      "verification_status": "verified",
+      "entry_type": "single_sign",
+      "display_note": ""
+    },
+    {
+      "sign_name": "KA×NE",
+      "glyph": "𒅺",
+      "keyword": "RAGE",
+      "selected_reading": "murgu₃",
+      "codepoints": [
+        "U+1217A"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN KA TIMES NE"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "KA",
+        "NE"
+      ],
+      "prerequisites": [
+        39,
+        64
+      ],
+      "mnemonic": "FIRE inside MOUTH. You are in such a RAGE that every swear word comes out as a flaming brick. The furniture is terrified.",
+      "rare_or_alternate": false,
+      "caveat": "Invented mnemonic; the story is not a claimed ancient etymology.",
+      "additional_notes": "murgu₃ = murgu[rage]N, 16 instances.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0075/o0001650/index.html"
+      ],
+      "osl_id": "o0001650",
+      "source_refs": [
+        "turn334478064search1"
+      ],
+      "order": 109,
+      "section": 11,
+      "section_title": "The body gets less dignified",
+      "component_keywords": {
+        "KA": "MOUTH",
+        "NE": "FIRE"
+      },
+      "verification_status": "verified",
+      "entry_type": "single_sign",
+      "display_note": ""
+    },
+    {
+      "sign_name": "KA×BAD",
+      "glyph": "𒅜",
+      "keyword": "POISON",
+      "selected_reading": "uš₁₁",
+      "codepoints": [
+        "U+1215C"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN KA TIMES BAD"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "KA",
+        "BAD"
+      ],
+      "prerequisites": [
+        39,
+        61
+      ],
+      "mnemonic": "OPEN inside MOUTH. The smiling assassin holds your mouth OPEN and pours in POISON. So much for trusting the complimentary drink.",
+      "rare_or_alternate": false,
+      "caveat": "Invented mnemonic; the story is not a claimed ancient etymology.",
+      "additional_notes": "uš₁₁ = uš[poison]N, 86 instances.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0075/o0001613/index.html"
+      ],
+      "osl_id": "o0001613",
+      "source_refs": [
+        "turn403225877search0"
+      ],
+      "order": 110,
+      "section": 11,
+      "section_title": "The body gets less dignified",
+      "component_keywords": {
+        "KA": "MOUTH",
+        "BAD": "OPEN"
+      },
+      "verification_status": "verified",
+      "entry_type": "single_sign",
+      "display_note": ""
+    },
+    {
+      "sign_name": "LI",
+      "glyph": "𒇷",
+      "keyword": "JUNIPER",
+      "selected_reading": "li",
+      "codepoints": [
+        "U+121F7"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN LI"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "New primitive: JUNIPER. Keep one prickly juniper twig as this shape. Crush it under your nose, then sit on it: scent and needles.",
+      "rare_or_alternate": false,
+      "caveat": "Invented mnemonic; the story is not a claimed ancient etymology.",
+      "additional_notes": "li[juniper]N, 104 corpus instances.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0076/o0000425/index.html"
+      ],
+      "osl_id": "o0000425",
+      "source_refs": [
+        "turn953541120search38"
+      ],
+      "order": 111,
+      "section": 12,
+      "section_title": "Mouths, magic, and bad tempers",
+      "component_keywords": {},
+      "verification_status": "verified",
+      "entry_type": "single_sign",
+      "display_note": ""
+    },
+    {
+      "sign_name": "KA×LI",
+      "glyph": "𒅲",
+      "keyword": "INCANTATION",
+      "selected_reading": "tu₆",
+      "codepoints": [
+        "U+12172"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN KA TIMES LI"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "KA",
+        "LI"
+      ],
+      "prerequisites": [
+        39,
+        111
+      ],
+      "mnemonic": "JUNIPER inside MOUTH. A sorcerer stuffs the twig between his teeth and splutters his INCANTATION through the needles. Magical bullshit, literally with splinters.",
+      "rare_or_alternate": false,
+      "caveat": "Invented mnemonic; the story is not a claimed ancient etymology.",
+      "additional_notes": "tu₆ = tu[incantation]N, 149 instances.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0075/o0001645/index.html"
+      ],
+      "osl_id": "o0001645",
+      "source_refs": [
+        "turn403225877search2"
+      ],
+      "order": 112,
+      "section": 12,
+      "section_title": "Mouths, magic, and bad tempers",
+      "component_keywords": {
+        "KA": "MOUTH",
+        "LI": "JUNIPER"
+      },
+      "verification_status": "verified",
+      "entry_type": "single_sign",
+      "display_note": ""
+    },
+    {
+      "sign_name": "KA×LI.KA×LI",
+      "glyph": "𒅲𒅲",
+      "keyword": "NOISE",
+      "selected_reading": "mumun",
+      "codepoints": [
+        "U+12172",
+        "U+12172"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN KA TIMES LI",
+        "CUNEIFORM SIGN KA TIMES LI"
+      ],
+      "kind": "sequence",
+      "construction_type": "G",
+      "components": [
+        "KA×LI"
+      ],
+      "prerequisites": [
+        112
+      ],
+      "mnemonic": "Two INCANTATIONS side by side. Rival sorcerers shout over each other until their spells become unbearable fucking NOISE. Both refuse to stop.",
+      "rare_or_alternate": false,
+      "caveat": "Invented mnemonic; the story is not a claimed ancient etymology.",
+      "additional_notes": "mumun[noise]N, 11 instances; two-character complex.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0075/o0001644/index.html"
+      ],
+      "osl_id": "o0001644",
+      "source_refs": [
+        "turn594147321search1"
+      ],
+      "order": 113,
+      "section": 12,
+      "section_title": "Mouths, magic, and bad tempers",
+      "component_keywords": {
+        "KA×LI": "INCANTATION"
+      },
+      "verification_status": "verified",
+      "entry_type": "sign_complex",
+      "display_note": ""
+    },
+    {
+      "sign_name": "EŠ₂",
+      "glyph": "𒂠",
+      "keyword": "ROPE",
+      "selected_reading": "eš₂",
+      "codepoints": [
+        "U+120A0"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN ESH2"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "New primitive: ROPE. Make this your rough, knotted rope. Feel it burning through your palms while the idiot at the other end keeps pulling.",
+      "rare_or_alternate": false,
+      "caveat": "Invented mnemonic; the story is not a claimed ancient etymology.",
+      "additional_notes": "eš₂ = eš[rope]N, 495 instances.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0069/o0000178/index.html"
+      ],
+      "osl_id": "o0000178",
+      "source_refs": [
+        "turn703687217search0"
+      ],
+      "order": 114,
+      "section": 12,
+      "section_title": "Mouths, magic, and bad tempers",
+      "component_keywords": {},
+      "verification_status": "verified",
+      "entry_type": "single_sign",
+      "display_note": ""
+    },
+    {
+      "sign_name": "KA×EŠ₂",
+      "glyph": "𒅡",
+      "keyword": "BURN",
+      "selected_reading": "ma₅",
+      "codepoints": [
+        "U+12161"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN KA TIMES ESH2"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "KA",
+        "EŠ₂"
+      ],
+      "prerequisites": [
+        39,
+        114
+      ],
+      "mnemonic": "ROPE inside the MOUTH: someone has mistaken your rope gag for a candle wick. It starts to BURN.",
+      "rare_or_alternate": false,
+      "caveat": "Invented mnemonic; the story is not a claimed ancient etymology.",
+      "additional_notes": "ma₅ = ma[burn]V/t, 12 instances. Also mu₃ crush, but BURN avoids duplicating the KA×SAR keyword.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0075/o0001622/index.html"
+      ],
+      "osl_id": "o0001622",
+      "source_refs": [
+        "turn884040323search0"
+      ],
+      "order": 115,
+      "section": 12,
+      "section_title": "Mouths, magic, and bad tempers",
+      "component_keywords": {
+        "KA": "MOUTH",
+        "EŠ₂": "ROPE"
+      },
+      "verification_status": "verified",
+      "entry_type": "single_sign",
+      "display_note": ""
+    },
+    {
+      "sign_name": "KA×GA",
+      "glyph": "𒅢",
+      "keyword": "RUB",
+      "selected_reading": "sub",
+      "codepoints": [
+        "U+12162"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN KA TIMES GA"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "KA",
+        "GA"
+      ],
+      "prerequisites": [
+        39,
+        88
+      ],
+      "mnemonic": "MILK inside MOUTH. RUB your lips together until an enormous milk moustache spreads across your entire face. Keep rubbing; it gets worse.",
+      "rare_or_alternate": false,
+      "caveat": "Invented mnemonic; the story is not a claimed ancient etymology.",
+      "additional_notes": "sub[rub]V/t, 44 instances; this story does not assert that the sign means suck.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0075/o0001628/index.html"
+      ],
+      "osl_id": "o0001628",
+      "source_refs": [
+        "turn884040323search2"
+      ],
+      "order": 116,
+      "section": 12,
+      "section_title": "Mouths, magic, and bad tempers",
+      "component_keywords": {
+        "KA": "MOUTH",
+        "GA": "MILK"
+      },
+      "verification_status": "verified",
+      "entry_type": "single_sign",
+      "display_note": ""
+    },
+    {
+      "sign_name": "KA×U₂",
+      "glyph": "𒆈",
+      "keyword": "CHEW",
+      "selected_reading": "tukur₃",
+      "codepoints": [
+        "U+12188"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN KA TIMES U2"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "KA",
+        "U₂"
+      ],
+      "prerequisites": [
+        39,
+        30
+      ],
+      "mnemonic": "GRASS inside MOUTH. You try grazing like a cow. CHEW it, genius; the whole family is watching, and the cow looks embarrassed for you.",
+      "rare_or_alternate": true,
+      "caveat": "Invented mnemonic; the story is not a claimed ancient etymology.",
+      "additional_notes": "tukur₃ = tukur[chew]V/t, 2 instances; uncommon alternate spelling.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0075/o0001668/index.html"
+      ],
+      "osl_id": "o0001668",
+      "source_refs": [
+        "turn334478064search0"
+      ],
+      "order": 117,
+      "section": 12,
+      "section_title": "Mouths, magic, and bad tempers",
+      "component_keywords": {
+        "KA": "MOUTH",
+        "U₂": "GRASS"
+      },
+      "verification_status": "verified",
+      "entry_type": "single_sign",
+      "display_note": ""
+    },
+    {
+      "sign_name": "KA×IM",
+      "glyph": "𒅮",
+      "keyword": "NOSE",
+      "selected_reading": "kiriₓ",
+      "codepoints": [
+        "U+1216E"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN KA TIMES IM"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "KA",
+        "IM"
+      ],
+      "prerequisites": [
+        39,
+        18
+      ],
+      "mnemonic": "WIND inside MOUTH. Inflate your face until the air punches out a second opening above it. Congratulations, you have invented a NOSE.",
+      "rare_or_alternate": true,
+      "caveat": "Invented mnemonic; the story is not a claimed ancient etymology.",
+      "additional_notes": "kiriₓ(KA×IM) = kiri[nose]N, 14 instances, indexed alternate reading. The usual nose reading is also written KA.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0075/o0001638/index.html",
+        "https://oracc.museum.upenn.edu/osl/signlist/selpages/o0001638-sux.html"
+      ],
+      "osl_id": "o0001638",
+      "source_refs": [
+        "turn334478064search4"
+      ],
+      "order": 118,
+      "section": 12,
+      "section_title": "Mouths, magic, and bad tempers",
+      "component_keywords": {
+        "KA": "MOUTH",
+        "IM": "WIND"
+      },
+      "verification_status": "verified",
+      "entry_type": "single_sign",
+      "display_note": ""
+    },
+    {
+      "sign_name": "KA×SAR",
+      "glyph": "𒅿",
+      "keyword": "CRUSH",
+      "selected_reading": "mu₁₁",
+      "codepoints": [
+        "U+1217F"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN KA TIMES SAR"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "KA",
+        "SAR"
+      ],
+      "prerequisites": [
+        39,
+        34
+      ],
+      "mnemonic": "A whole GARDEN is inside your MOUTH. CRUSH its vegetables with your teeth while the gardener screams.",
+      "rare_or_alternate": true,
+      "caveat": "Invented mnemonic; the story is not a claimed ancient etymology.",
+      "additional_notes": "mu₁₁ = mu[crush]V/t, 11 independent + 1 doubled instance; alternate spelling.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0075/o0001655/index.html",
+        "https://oracc.museum.upenn.edu/osl/signlist/selpages/o0001655-sux.html"
+      ],
+      "osl_id": "o0001655",
+      "source_refs": [
+        "turn334478064search5"
+      ],
+      "order": 119,
+      "section": 12,
+      "section_title": "Mouths, magic, and bad tempers",
+      "component_keywords": {
+        "KA": "MOUTH",
+        "SAR": "GARDEN"
+      },
+      "verification_status": "verified",
+      "entry_type": "single_sign",
+      "display_note": ""
+    },
+    {
+      "sign_name": "SAG@g",
+      "glyph": "𒊨",
+      "keyword": "ANGRY",
+      "selected_reading": "sumur",
+      "codepoints": [
+        "U+122A8"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN SAG GUNU"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "SAG"
+      ],
+      "prerequisites": [
+        38
+      ],
+      "mnemonic": "HEAD plus extra hatching. Name those added strokes BRISTLES: your ANGRY head bristles like an enraged hedgehog. Keep that little helper name.",
+      "rare_or_alternate": false,
+      "caveat": "Invented mnemonic; the story is not a claimed ancient etymology.",
+      "additional_notes": "sumur[angry]V/i, 139 instances; @g is gunu augmentation, BRISTLES is solely a graphical mnemonic.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0083/o0000519/index.html"
+      ],
+      "osl_id": "o0000519",
+      "source_refs": [
+        "turn233822840search20"
+      ],
+      "graphic_helpers": {
+        "BRISTLES": "Additional gunu hatching on HEAD; a mnemonic name, not a Sumerian lexical reading."
+      },
+      "order": 120,
+      "section": 12,
+      "section_title": "Mouths, magic, and bad tempers",
+      "component_keywords": {
+        "SAG": "HEAD"
+      },
+      "verification_status": "verified",
+      "entry_type": "single_sign",
+      "display_note": ""
+    },
+    {
+      "sign_name": "SAG×UR",
+      "glyph": "𒊥",
+      "keyword": "HERO",
+      "selected_reading": "gud₂",
+      "codepoints": [
+        "U+122A5"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN SAG TIMES UR"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "SAG",
+        "UR"
+      ],
+      "prerequisites": [
+        38,
+        76
+      ],
+      "mnemonic": "DOG inside HEAD. The HERO has a rescue dog for a brain. It keeps barking “Save the bastard!” and dragging him into danger.",
+      "rare_or_alternate": true,
+      "caveat": "Invented mnemonic; the story is not a claimed ancient etymology.",
+      "additional_notes": "gud₂ = gud[hero]N, 6 instances; uncommon alternate writing; also jump.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0083/o0002289/index.html"
+      ],
+      "osl_id": "o0002289",
+      "source_refs": [
+        "turn594147321search5"
+      ],
+      "order": 121,
+      "section": 12,
+      "section_title": "Mouths, magic, and bad tempers",
+      "component_keywords": {
+        "SAG": "HEAD",
+        "UR": "DOG"
+      },
+      "verification_status": "verified",
+      "entry_type": "single_sign",
+      "display_note": ""
+    },
+    {
+      "sign_name": "KAK",
+      "glyph": "𒆕",
+      "keyword": "NAIL",
+      "selected_reading": "gag",
+      "codepoints": [
+        "U+12195"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN KAK"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "New primitive: NAIL, the hammerable kind. Make the wedge a giant nail; feel the awful instant your hammer chooses your thumb instead.",
+      "rare_or_alternate": false,
+      "caveat": "Invented mnemonic; the story is not a claimed ancient etymology.",
+      "additional_notes": "gag[nail]N, 711 instances; du₃ build is another reading of this sign.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0075/o0000269/index.html"
+      ],
+      "osl_id": "o0000269",
+      "source_refs": [
+        "turn781956347search2"
+      ],
+      "order": 122,
+      "section": 13,
+      "section_title": "What an eye can do",
+      "component_keywords": {},
+      "verification_status": "verified",
+      "entry_type": "single_sign",
+      "display_note": ""
+    },
+    {
+      "sign_name": "IGI.KAK",
+      "glyph": "𒅆𒆕",
+      "keyword": "LANCE",
+      "selected_reading": "šukur",
+      "codepoints": [
+        "U+12146",
+        "U+12195"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN IGI",
+        "CUNEIFORM SIGN KAK"
+      ],
+      "kind": "sequence",
+      "construction_type": "G",
+      "components": [
+        "IGI",
+        "KAK"
+      ],
+      "prerequisites": [
+        47,
+        122
+      ],
+      "mnemonic": "EYE + NAIL: a gigantic nail aimed straight at an eyeball. At that scale the damn thing is a LANCE.",
+      "rare_or_alternate": false,
+      "caveat": "Invented mnemonic; the story is not a claimed ancient etymology.",
+      "additional_notes": "šukur[lance]N, 95 instances; two-character complex.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0073/o0001500/index.html"
+      ],
+      "osl_id": "o0001500",
+      "source_refs": [
+        "turn943970260search6"
+      ],
+      "order": 123,
+      "section": 13,
+      "section_title": "What an eye can do",
+      "component_keywords": {
+        "IGI": "EYE",
+        "KAK": "NAIL"
+      },
+      "verification_status": "verified",
+      "entry_type": "sign_complex",
+      "display_note": ""
+    },
+    {
+      "sign_name": "RU",
+      "glyph": "𒊒",
+      "keyword": "FALL",
+      "selected_reading": "šub",
+      "codepoints": [
+        "U+12292"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN RU"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "New primitive: FALL. The whole shape loses its footing and falls face-first into a puddle of piss. Freeze the instant before impact.",
+      "rare_or_alternate": false,
+      "caveat": "Invented mnemonic; the story is not a claimed ancient etymology.",
+      "additional_notes": "šub[fall]V/i, 1188 instances.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0082/o0000516/index.html"
+      ],
+      "osl_id": "o0000516",
+      "source_refs": [
+        "turn703687217search6"
+      ],
+      "order": 124,
+      "section": 13,
+      "section_title": "What an eye can do",
+      "component_keywords": {},
+      "verification_status": "verified",
+      "entry_type": "single_sign",
+      "display_note": ""
+    },
+    {
+      "sign_name": "IGI.RU",
+      "glyph": "𒅆𒊒",
+      "keyword": "FIND",
+      "selected_reading": "pad₃",
+      "codepoints": [
+        "U+12146",
+        "U+12292"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN IGI",
+        "CUNEIFORM SIGN RU"
+      ],
+      "kind": "sequence",
+      "construction_type": "G",
+      "components": [
+        "IGI",
+        "RU"
+      ],
+      "prerequisites": [
+        47,
+        124
+      ],
+      "mnemonic": "EYE + FALL: your eye follows your falling keys into the toilet. You did FIND them. That is the good news.",
+      "rare_or_alternate": false,
+      "caveat": "Invented mnemonic; the story is not a claimed ancient etymology.",
+      "additional_notes": "pad₃ = pad[find]V/t, 5570 instances; two-character complex.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0073/o0001511/index.html"
+      ],
+      "osl_id": "o0001511",
+      "source_refs": [
+        "turn943970260search8"
+      ],
+      "order": 125,
+      "section": 13,
+      "section_title": "What an eye can do",
+      "component_keywords": {
+        "IGI": "EYE",
+        "RU": "FALL"
+      },
+      "verification_status": "verified",
+      "entry_type": "sign_complex",
+      "display_note": ""
+    },
+    {
+      "sign_name": "ERIN₂",
+      "glyph": "𒂟",
+      "keyword": "TROOPS",
+      "selected_reading": "erin₂",
+      "codepoints": [
+        "U+1209F"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN ERIN2"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "New primitive: TROOPS. A packed squad stands rigidly to attention, each desperately trying not to fart. One man is visibly losing the battle.",
+      "rare_or_alternate": false,
+      "caveat": "Invented mnemonic; the story is not a claimed ancient etymology.",
+      "additional_notes": "erin₂ = erin[people]N. Full ePSD gloss explicitly includes people; troops; worker; conscripts on their turn of duty. TROOPS is one selected value.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0069/o0000175/index.html",
+        "https://oracc.museum.upenn.edu/epsd2/sux/o0027202"
+      ],
+      "osl_id": "o0000175",
+      "source_refs": [
+        "turn781956347search3",
+        "turn988986394search0"
+      ],
+      "order": 126,
+      "section": 13,
+      "section_title": "What an eye can do",
+      "component_keywords": {},
+      "verification_status": "verified",
+      "entry_type": "single_sign",
+      "display_note": ""
+    },
+    {
+      "sign_name": "IGI.ERIN₂",
+      "glyph": "𒅆𒂟",
+      "keyword": "GOOD",
+      "selected_reading": "sag₁₀",
+      "codepoints": [
+        "U+12146",
+        "U+1209F"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN IGI",
+        "CUNEIFORM SIGN ERIN2"
+      ],
+      "kind": "sequence",
+      "construction_type": "G",
+      "components": [
+        "IGI",
+        "ERIN₂"
+      ],
+      "prerequisites": [
+        47,
+        126
+      ],
+      "mnemonic": "EYE + TROOPS: the inspector checks the squad. Every trouser fly is shut. GOOD; finally, one competent unit.",
+      "rare_or_alternate": false,
+      "caveat": "Invented mnemonic; the story is not a claimed ancient etymology.",
+      "additional_notes": "sag₁₀ = sag[good]V/i, 192 instances; also rare/precious and inspection with other readings.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0073/o0001492/index.html"
+      ],
+      "osl_id": "o0001492",
+      "source_refs": [
+        "turn943970260search7"
+      ],
+      "order": 127,
+      "section": 13,
+      "section_title": "What an eye can do",
+      "component_keywords": {
+        "IGI": "EYE",
+        "ERIN₂": "TROOPS"
+      },
+      "verification_status": "verified",
+      "entry_type": "sign_complex",
+      "display_note": ""
+    },
+    {
+      "sign_name": "IGI.UR",
+      "glyph": "𒅆𒌨",
+      "keyword": "EVIL",
+      "selected_reading": "hulu",
+      "codepoints": [
+        "U+12146",
+        "U+12328"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN IGI",
+        "CUNEIFORM SIGN UR"
+      ],
+      "kind": "sequence",
+      "construction_type": "G",
+      "components": [
+        "IGI",
+        "UR"
+      ],
+      "prerequisites": [
+        47,
+        76
+      ],
+      "mnemonic": "EYE + DOG: the dog gives you the EVIL eye, then deliberately shits in your slippers.",
+      "rare_or_alternate": false,
+      "caveat": "Invented mnemonic; the story is not a claimed ancient etymology.",
+      "additional_notes": "hulu[bad]V/i, 24475 instances; EVIL is the course keyword for its bad/evil semantic range.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0073/o0001516/index.html",
+        "https://oracc.museum.upenn.edu/dcclt/cbd/sux/H.html"
+      ],
+      "osl_id": "o0001516",
+      "source_refs": [
+        "turn781190844search0",
+        "turn988986394search3"
+      ],
+      "order": 128,
+      "section": 13,
+      "section_title": "What an eye can do",
+      "component_keywords": {
+        "IGI": "EYE",
+        "UR": "DOG"
+      },
+      "verification_status": "verified",
+      "entry_type": "sign_complex",
+      "display_note": ""
+    },
+    {
+      "sign_name": "IGI.DUB",
+      "glyph": "𒅆𒁾",
+      "keyword": "OMEN",
+      "selected_reading": "ŋeškim",
+      "codepoints": [
+        "U+12146",
+        "U+1207E"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN IGI",
+        "CUNEIFORM SIGN DUB"
+      ],
+      "kind": "sequence",
+      "construction_type": "G",
+      "components": [
+        "IGI",
+        "DUB"
+      ],
+      "prerequisites": [
+        47,
+        95
+      ],
+      "mnemonic": "EYE + TABLET. Your clay tablet grows an eyeball and stares back. That is a bloody OMEN; even the accountant runs away.",
+      "rare_or_alternate": false,
+      "caveat": "Invented mnemonic; the story is not a claimed ancient etymology.",
+      "additional_notes": "ŋeškim[sign]N, 117 instances. Full ePSD gloss: sign, omen; trust, aid.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0073/o0001489/index.html",
+        "https://oracc.museum.upenn.edu/epsd2/cbd/sux/o0029450.html"
+      ],
+      "osl_id": "o0001489",
+      "source_refs": [
+        "turn781190844search1",
+        "turn988986394search2"
+      ],
+      "order": 129,
+      "section": 13,
+      "section_title": "What an eye can do",
+      "component_keywords": {
+        "IGI": "EYE",
+        "DUB": "TABLET"
+      },
+      "verification_status": "verified",
+      "entry_type": "sign_complex",
+      "display_note": ""
+    },
+    {
+      "sign_name": "IGI.E₂",
+      "glyph": "𒅆𒂍",
+      "keyword": "ADMIRATION",
+      "selected_reading": "u₆",
+      "codepoints": [
+        "U+12146",
+        "U+1208D"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN IGI",
+        "CUNEIFORM SIGN E2"
+      ],
+      "kind": "sequence",
+      "construction_type": "G",
+      "components": [
+        "IGI",
+        "E₂"
+      ],
+      "prerequisites": [
+        47,
+        92
+      ],
+      "mnemonic": "EYE + HOUSE. Your eye bulges at a house so magnificent that its toilet has a throne and a chandelier. Pure ADMIRATION.",
+      "rare_or_alternate": false,
+      "caveat": "Invented mnemonic; the story is not a claimed ancient etymology.",
+      "additional_notes": "u₆ = u[admiration]N, 265 instances; two-character complex.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0073/o0001496/index.html"
+      ],
+      "osl_id": "o0001496",
+      "source_refs": [
+        "turn714837022search0"
+      ],
+      "order": 130,
+      "section": 13,
+      "section_title": "What an eye can do",
+      "component_keywords": {
+        "IGI": "EYE",
+        "E₂": "HOUSE"
+      },
+      "verification_status": "verified",
+      "entry_type": "sign_complex",
+      "display_note": ""
+    },
+    {
+      "sign_name": "IGI.DU",
+      "glyph": "𒅆𒁺",
+      "keyword": "FOREMOST",
+      "selected_reading": "palil",
+      "codepoints": [
+        "U+12146",
+        "U+1207A"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN IGI",
+        "CUNEIFORM SIGN DU"
+      ],
+      "kind": "sequence",
+      "construction_type": "G",
+      "components": [
+        "IGI",
+        "DU"
+      ],
+      "prerequisites": [
+        47,
+        54
+      ],
+      "mnemonic": "EYE + GO: an enormous eyeball goes at the front of the parade, barging past everyone to be FOREMOST.",
+      "rare_or_alternate": false,
+      "caveat": "Invented mnemonic; the story is not a claimed ancient etymology.",
+      "additional_notes": "palil[foremost]AJ, 49 instances; two-character complex.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0073/o0001491/index.html"
+      ],
+      "osl_id": "o0001491",
+      "source_refs": [
+        "turn926407829search6"
+      ],
+      "order": 131,
+      "section": 13,
+      "section_title": "What an eye can do",
+      "component_keywords": {
+        "IGI": "EYE",
+        "DU": "GO"
+      },
+      "verification_status": "verified",
+      "entry_type": "sign_complex",
+      "display_note": ""
+    },
+    {
+      "sign_name": "IGI.IGI",
+      "glyph": "𒅆𒅆",
+      "keyword": "PLUNDERER",
+      "selected_reading": "lilib",
+      "codepoints": [
+        "U+12146",
+        "U+12146"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN IGI",
+        "CUNEIFORM SIGN IGI"
+      ],
+      "kind": "sequence",
+      "construction_type": "G",
+      "components": [
+        "IGI"
+      ],
+      "prerequisites": [
+        47
+      ],
+      "mnemonic": "Two EYES side by side: one watches the loot while the other watches for cops. The PLUNDERER has perfected multitasking.",
+      "rare_or_alternate": false,
+      "caveat": "Invented mnemonic; the story is not a claimed ancient etymology.",
+      "additional_notes": "lilib[plunderer]N; bilingual lexical equations include robber, thief, criminal. Two-character complex.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0073/o0001499/index.html",
+        "https://oracc.museum.upenn.edu/epsd2/cbd/sux/o0018953.html",
+        "https://oracc.museum.upenn.edu/dsst/cbd/sux/L.html"
+      ],
+      "osl_id": "o0001499",
+      "source_refs": [
+        "turn448441532search5"
+      ],
+      "order": 132,
+      "section": 13,
+      "section_title": "What an eye can do",
+      "component_keywords": {
+        "IGI": "EYE"
+      },
+      "verification_status": "verified",
+      "entry_type": "sign_complex",
+      "display_note": ""
+    },
+    {
+      "sign_name": "IGI.EŠ₂",
+      "glyph": "𒅆𒂠",
+      "keyword": "OLD",
+      "selected_reading": "libir",
+      "codepoints": [
+        "U+12146",
+        "U+120A0"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN IGI",
+        "CUNEIFORM SIGN ESH2"
+      ],
+      "kind": "sequence",
+      "construction_type": "G",
+      "components": [
+        "IGI",
+        "EŠ₂"
+      ],
+      "prerequisites": [
+        47,
+        114
+      ],
+      "mnemonic": "EYE + ROPE: the ancient wizard has to tie his drooping eyelid up with rope. That OLD bastard still refuses a nap.",
+      "rare_or_alternate": false,
+      "caveat": "Invented mnemonic; the story is not a claimed ancient etymology.",
+      "additional_notes": "libir[old]V/i, 1032 instances; two-character complex.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0073/o0001495/index.html"
+      ],
+      "osl_id": "o0001495",
+      "source_refs": [
+        "turn781190844search2"
+      ],
+      "order": 133,
+      "section": 13,
+      "section_title": "What an eye can do",
+      "component_keywords": {
+        "IGI": "EYE",
+        "EŠ₂": "ROPE"
+      },
+      "verification_status": "verified",
+      "entry_type": "sign_complex",
+      "display_note": ""
+    },
+    {
+      "sign_name": "SI",
+      "glyph": "𒋛",
+      "keyword": "HORN",
+      "selected_reading": "si",
+      "components": [],
+      "construction_type": "B",
+      "mnemonic": "New primitive: HORN. Give a bull an obscenely oversized trumpet-horn. One farting blast wakes the whole city and knocks its owner backward.",
+      "osl_id": "o0000525",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0083/o0000525/index.html"
+      ],
+      "source_refs": [
+        "turn182607269search29"
+      ],
+      "verified_meaning": "si[horn]N, 1285 attestations",
+      "rare_or_alternate": false,
+      "kind": "single_character",
+      "codepoints": [
+        "U+122DB"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN SI"
+      ],
+      "caveat": "Selected attested value; the sign has other readings.",
+      "verified": true,
+      "order": 134,
+      "section": 14,
+      "section_title": "Horns, hooves, and ridiculous animals",
+      "prerequisites": [],
+      "component_keywords": {},
+      "verification_status": "verified",
+      "entry_type": "single_sign",
+      "additional_notes": "",
+      "display_note": ""
+    },
+    {
+      "sign_name": "SI.A",
+      "glyph": "𒋛𒀀",
+      "keyword": "EXCEED",
+      "selected_reading": "dirig",
+      "components": [
+        "SI",
+        "A"
+      ],
+      "construction_type": "G",
+      "mnemonic": "HORN + WATER. You keep filling a drinking horn after it is full. Water floods your lap: you have EXCEEDED its capacity, you dripping idiot.",
+      "osl_id": "o0002337",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0083/o0002337/index.html"
+      ],
+      "source_refs": [
+        "turn135458227search0"
+      ],
+      "verified_meaning": "dirig[exceed]V/i, 4245 attestations",
+      "rare_or_alternate": false,
+      "kind": "sequence",
+      "codepoints": [
+        "U+122DB",
+        "U+12000"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN SI",
+        "CUNEIFORM SIGN A"
+      ],
+      "caveat": "Modern mnemonic; no historical derivation claimed.",
+      "verified": true,
+      "order": 135,
+      "section": 14,
+      "section_title": "Horns, hooves, and ridiculous animals",
+      "prerequisites": [
+        134,
+        5
+      ],
+      "component_keywords": {
+        "SI": "HORN",
+        "A": "WATER"
+      },
+      "verification_status": "verified",
+      "entry_type": "sign_complex",
+      "additional_notes": "",
+      "display_note": ""
+    },
+    {
+      "sign_name": "HU.SI",
+      "glyph": "𒄷𒋛",
+      "keyword": "RIDE",
+      "selected_reading": "u₅",
+      "components": [
+        "HU",
+        "SI"
+      ],
+      "construction_type": "G",
+      "mnemonic": "BIRD + HORN. Grab the horns of a giant bird and RIDE it like a feathered motorcycle. It shits on everyone beneath you.",
+      "osl_id": "o0001470",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0072/o0001470/index.html"
+      ],
+      "source_refs": [
+        "turn762848767search5"
+      ],
+      "verified_meaning": "u₅ = u[ride], lexical bilingual evidence",
+      "rare_or_alternate": false,
+      "kind": "sequence",
+      "codepoints": [
+        "U+12137",
+        "U+122DB"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN HU",
+        "CUNEIFORM SIGN SI"
+      ],
+      "caveat": "Modern mnemonic; no historical derivation claimed.",
+      "verified": true,
+      "order": 136,
+      "section": 14,
+      "section_title": "Horns, hooves, and ridiculous animals",
+      "prerequisites": [
+        82,
+        134
+      ],
+      "component_keywords": {
+        "HU": "BIRD",
+        "SI": "HORN"
+      },
+      "verification_status": "verified",
+      "entry_type": "sign_complex",
+      "additional_notes": "",
+      "display_note": ""
+    },
+    {
+      "sign_name": "ŠE.HU",
+      "glyph": "𒊻",
+      "keyword": "DUCK",
+      "selected_reading": "uz",
+      "components": [
+        "ŠE",
+        "HU"
+      ],
+      "construction_type": "G",
+      "mnemonic": "BARLEY + BIRD, fused together: a DUCK has wedged its entire head into your grain sack and refuses to give a single quack.",
+      "osl_id": "o0002714",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0352/o0002714/index.html"
+      ],
+      "source_refs": [
+        "turn408269450search3"
+      ],
+      "verified_meaning": "uz[duck]N, 139 attestations",
+      "rare_or_alternate": false,
+      "kind": "single_character",
+      "codepoints": [
+        "U+122BB"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN SHE HU"
+      ],
+      "caveat": "Modern mnemonic; no historical derivation claimed.",
+      "verified": true,
+      "order": 137,
+      "section": 14,
+      "section_title": "Horns, hooves, and ridiculous animals",
+      "prerequisites": [
+        28,
+        82
+      ],
+      "component_keywords": {
+        "ŠE": "BARLEY",
+        "HU": "BIRD"
+      },
+      "verification_status": "verified",
+      "entry_type": "single_sign",
+      "additional_notes": "",
+      "display_note": ""
+    },
+    {
+      "sign_name": "AB₂",
+      "glyph": "𒀖",
+      "keyword": "COW",
+      "selected_reading": "ab₂",
+      "components": [],
+      "construction_type": "B",
+      "mnemonic": "New primitive: COW. Give this shape an enormous udder and a deeply judgmental moo. Keep this milk-producing beast distinct from OX.",
+      "osl_id": "o0000090",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0065/o0000090/index.html"
+      ],
+      "source_refs": [
+        "turn408269450search7"
+      ],
+      "verified_meaning": "ab[cow]N, 8439 attestations",
+      "rare_or_alternate": false,
+      "kind": "single_character",
+      "codepoints": [
+        "U+12016"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN AB2"
+      ],
+      "caveat": "Selected attested value; the sign has other readings.",
+      "verified": true,
+      "order": 138,
+      "section": 14,
+      "section_title": "Horns, hooves, and ridiculous animals",
+      "prerequisites": [],
+      "component_keywords": {},
+      "verification_status": "verified",
+      "entry_type": "single_sign",
+      "additional_notes": "",
+      "display_note": ""
+    },
+    {
+      "sign_name": "ŠA₃",
+      "glyph": "𒊮",
+      "keyword": "HEART",
+      "selected_reading": "šag₄",
+      "components": [],
+      "construction_type": "B",
+      "mnemonic": "New primitive: HEART. A bloody heart pounds against this shape from inside. Remember the wet thump. Its interior sense also makes it useful later.",
+      "osl_id": "o0002828",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0352/o0002828/index.html"
+      ],
+      "source_refs": [
+        "turn723818836search3"
+      ],
+      "verified_meaning": "šag[heart]N, 21153 attestations",
+      "rare_or_alternate": false,
+      "kind": "single_character",
+      "codepoints": [
+        "U+122AE"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN SHA3"
+      ],
+      "caveat": "Selected attested value; the sign has other readings.",
+      "verified": true,
+      "additional_notes": "HEART is fixed primary keyword. Interior is an explicitly noted related semantic use; do not silently replace keyword.",
+      "order": 139,
+      "section": 14,
+      "section_title": "Horns, hooves, and ridiculous animals",
+      "prerequisites": [],
+      "component_keywords": {},
+      "verification_status": "verified",
+      "entry_type": "single_sign",
+      "display_note": ""
+    },
+    {
+      "sign_name": "AB₂×ŠA₃",
+      "glyph": "𒀚",
+      "keyword": "INNARDS",
+      "selected_reading": "lipiš",
+      "components": [
+        "AB₂",
+        "ŠA₃"
+      ],
+      "construction_type": "G",
+      "mnemonic": "HEART inside COW: the butcher opens the cow and its INNARDS tumble out in one revolting, steaming heap.",
+      "osl_id": "o0000771",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0065/o0000771/index.html"
+      ],
+      "source_refs": [
+        "turn408269450search0"
+      ],
+      "verified_meaning": "lipiš[innards]N, 120 attestations",
+      "rare_or_alternate": false,
+      "kind": "single_character",
+      "codepoints": [
+        "U+1201A"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN AB2 TIMES SHA3"
+      ],
+      "caveat": "Modern mnemonic; no historical derivation claimed.",
+      "verified": true,
+      "order": 140,
+      "section": 14,
+      "section_title": "Horns, hooves, and ridiculous animals",
+      "prerequisites": [
+        138,
+        139
+      ],
+      "component_keywords": {
+        "AB₂": "COW",
+        "ŠA₃": "HEART"
+      },
+      "verification_status": "verified",
+      "entry_type": "single_sign",
+      "additional_notes": "",
+      "display_note": ""
+    },
+    {
+      "sign_name": "AB₂×(ME.EN)",
+      "glyph": "𒀙",
+      "keyword": "DRUM",
+      "selected_reading": "meze",
+      "components": [
+        "AB₂",
+        "ME",
+        "EN"
+      ],
+      "construction_type": "G",
+      "mnemonic": "New chunk: BEING + LORD = LORDLY BEING. Trap that pompous creature inside a COW: he bangs the hide, shouting “I AM!” A DRUM.",
+      "osl_id": "o0000764",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0065/o0000764/index.html"
+      ],
+      "source_refs": [
+        "turn408269450search4"
+      ],
+      "verified_meaning": "meze[drum]N, 5 attestations",
+      "rare_or_alternate": true,
+      "kind": "single_character",
+      "codepoints": [
+        "U+12019"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN AB2 TIMES ME PLUS EN"
+      ],
+      "caveat": "Modern mnemonic; no historical derivation claimed.",
+      "verified": true,
+      "order": 141,
+      "section": 14,
+      "section_title": "Horns, hooves, and ridiculous animals",
+      "prerequisites": [
+        138,
+        43,
+        96
+      ],
+      "component_keywords": {
+        "AB₂": "COW",
+        "ME": "BEING",
+        "EN": "LORD"
+      },
+      "verification_status": "verified",
+      "entry_type": "single_sign",
+      "additional_notes": "",
+      "display_note": ""
+    },
+    {
+      "sign_name": "GUD×KUR",
+      "glyph": "𒄠",
+      "keyword": "WILD BULL",
+      "selected_reading": "am",
+      "components": [
+        "GUD",
+        "KUR"
+      ],
+      "construction_type": "G",
+      "mnemonic": "A MOUNTAIN lodged inside an OX makes it a WILD BULL. It is enormous, furious, and charges straight through your fucking fence.",
+      "osl_id": "o0001422",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0071/o0001422/index.html",
+        "https://oracc.museum.upenn.edu/epsd2/sux/o0023989"
+      ],
+      "source_refs": [
+        "turn182607269search12",
+        "turn637114338search3"
+      ],
+      "verified_meaning": "am[bull]N, 818 attestations",
+      "rare_or_alternate": false,
+      "kind": "single_character",
+      "codepoints": [
+        "U+12120"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN GUD TIMES KUR"
+      ],
+      "caveat": "Modern mnemonic; no historical derivation claimed.",
+      "verified": true,
+      "additional_notes": "Full ePSD entry explicitly gives wild bull and exact 𒄠 spelling; distinguishes old GUD=OX.",
+      "order": 142,
+      "section": 14,
+      "section_title": "Horns, hooves, and ridiculous animals",
+      "prerequisites": [
+        84,
+        14
+      ],
+      "component_keywords": {
+        "GUD": "OX",
+        "KUR": "MOUNTAIN"
+      },
+      "verification_status": "verified",
+      "entry_type": "single_sign",
+      "display_note": ""
+    },
+    {
+      "sign_name": "GIR₃×(A.IGI)",
+      "glyph": "𒄋",
+      "keyword": "BISON",
+      "selected_reading": "alim",
+      "codepoints": [
+        "U+1210B"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN GIR3 TIMES A PLUS IGI"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "GIR₃",
+        "A",
+        "IGI"
+      ],
+      "prerequisites": [
+        53,
+        5,
+        47
+      ],
+      "mnemonic": "WATER and EYE inside FOOT. A BISON’s hoof has an eyeball that squirts water whenever it stomps. The stupid hoof is crying.",
+      "rare_or_alternate": false,
+      "caveat": "Invented mnemonic; the story is not a claimed ancient etymology.",
+      "additional_notes": "alim[bison]N, 305 instances. The zoological label is the dictionary gloss, not a precise species identification.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0071/o0001349/index.html"
+      ],
+      "osl_id": "o0001349",
+      "source_refs": [
+        "turn398355291search0"
+      ],
+      "order": 143,
+      "section": 14,
+      "section_title": "Horns, hooves, and ridiculous animals",
+      "component_keywords": {
+        "GIR₃": "FOOT",
+        "A": "WATER",
+        "IGI": "EYE"
+      },
+      "verification_status": "verified",
+      "entry_type": "single_sign",
+      "display_note": ""
+    },
+    {
+      "sign_name": "GIR₃×(LU.IGI)",
+      "glyph": "𒄎",
+      "keyword": "STAG",
+      "selected_reading": "lulim",
+      "codepoints": [
+        "U+1210E"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN GIR3 TIMES LU PLUS IGI"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "GIR₃",
+        "LU",
+        "IGI"
+      ],
+      "prerequisites": [
+        53,
+        83,
+        47
+      ],
+      "mnemonic": "SHEEP and EYE inside FOOT. A STAG keeps a tiny sheep with a giant lookout eye in his hoof. It screams directions at him.",
+      "rare_or_alternate": false,
+      "caveat": "Invented mnemonic; the story is not a claimed ancient etymology.",
+      "additional_notes": "lulim[stag]N, 236 instances. LU is SHEEP, not LU₂ PERSON.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0071/o0001350/index.html"
+      ],
+      "osl_id": "o0001350",
+      "source_refs": [
+        "turn398355291search1"
+      ],
+      "order": 144,
+      "section": 14,
+      "section_title": "Horns, hooves, and ridiculous animals",
+      "component_keywords": {
+        "GIR₃": "FOOT",
+        "LU": "SHEEP",
+        "IGI": "EYE"
+      },
+      "verification_status": "verified",
+      "entry_type": "single_sign",
+      "display_note": ""
+    },
+    {
+      "sign_name": "NINDA₂",
+      "glyph": "𒉒",
+      "keyword": "SEED FUNNEL",
+      "selected_reading": "ninda₂",
+      "components": [],
+      "component_keywords": {},
+      "construction_type": "B",
+      "kind": "single_character",
+      "rare_or_alternate": false,
+      "mnemonic": "New primitive: SEED FUNNEL. Strap a giant funnel to a farmer’s crotch: seed showers down the furrow. Every later NINDA₂ keeps this funnel.",
+      "osl_id": "o0000483",
+      "codepoints": [
+        "U+12252"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN NINDA2"
+      ],
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0078/o0000483/"
+      ],
+      "source_refs": [
+        "turn284882537search1"
+      ],
+      "evidence": "ninda[seed-funnel]N (71×); also vessel, bull, and a rare bread reading. GAR retains BREAD from volume 1.",
+      "verification_status": "verified",
+      "caveat": "The linking story is a modern mnemonic, not an etymology.",
+      "order": 145,
+      "section": 15,
+      "section_title": "Seed funnels and precious metal",
+      "prerequisites": [],
+      "entry_type": "single_sign",
+      "additional_notes": "ninda[seed-funnel]N (71×); also vessel, bull, and a rare bread reading. GAR retains BREAD from volume 1.",
+      "display_note": ""
+    },
+    {
+      "sign_name": "NINDA₂×NE",
+      "glyph": "𒉘",
+      "keyword": "MEASURE",
+      "selected_reading": "aŋ₂",
+      "components": [
+        "NINDA₂",
+        "NE"
+      ],
+      "component_keywords": {
+        "NINDA₂": "SEED FUNNEL",
+        "NE": "FIRE"
+      },
+      "construction_type": "G",
+      "kind": "single_character",
+      "rare_or_alternate": false,
+      "mnemonic": "FIRE inside the SEED FUNNEL. An obsessive chef measures molten hell through it: “One drop too much and this whole fucking kitchen goes.”",
+      "osl_id": "o0002109",
+      "codepoints": [
+        "U+12258"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN NINDA2 TIMES NE"
+      ],
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0078/o0002109/"
+      ],
+      "source_refs": [
+        "turn101699889search1"
+      ],
+      "evidence": "aŋ[measure]V/t (1405×). This sign alone is not the full Sumerian expression for love.",
+      "verification_status": "verified",
+      "caveat": "The linking story is a modern mnemonic, not an etymology.",
+      "order": 146,
+      "section": 15,
+      "section_title": "Seed funnels and precious metal",
+      "prerequisites": [
+        145,
+        64
+      ],
+      "entry_type": "single_sign",
+      "additional_notes": "aŋ[measure]V/t (1405×). This sign alone is not the full Sumerian expression for love.",
+      "display_note": ""
+    },
+    {
+      "sign_name": "NINDA₂×ŠE",
+      "glyph": "𒉚",
+      "keyword": "BUY",
+      "selected_reading": "sa₁₀",
+      "components": [
+        "NINDA₂",
+        "ŠE"
+      ],
+      "component_keywords": {
+        "NINDA₂": "SEED FUNNEL",
+        "ŠE": "BARLEY"
+      },
+      "construction_type": "G",
+      "kind": "single_character",
+      "rare_or_alternate": false,
+      "mnemonic": "BARLEY inside the SEED FUNNEL: a shopkeeper makes you buy grain by shoving his payment funnel in your face. Pay up; then he stops pouring.",
+      "osl_id": "o0002118",
+      "codepoints": [
+        "U+1225A"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN NINDA2 TIMES SHE"
+      ],
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0078/o0002118/"
+      ],
+      "source_refs": [
+        "turn270931264search4"
+      ],
+      "evidence": "sa[pay for]V/t (1955×); sam₂ also price.",
+      "verification_status": "verified",
+      "caveat": "The linking story is a modern mnemonic, not an etymology.",
+      "order": 147,
+      "section": 15,
+      "section_title": "Seed funnels and precious metal",
+      "prerequisites": [
+        145,
+        28
+      ],
+      "entry_type": "single_sign",
+      "additional_notes": "sa[pay for]V/t (1955×); sam₂ also price.",
+      "display_note": ""
+    },
+    {
+      "sign_name": "NINDA₂×AŠ",
+      "glyph": "𒉔",
+      "keyword": "HALF",
+      "selected_reading": "šurum₇",
+      "components": [
+        "NINDA₂",
+        "AŠ"
+      ],
+      "component_keywords": {
+        "NINDA₂": "SEED FUNNEL",
+        "AŠ": "HORIZONTAL ONE"
+      },
+      "construction_type": "G",
+      "kind": "single_character",
+      "rare_or_alternate": true,
+      "mnemonic": "HORIZONTAL ONE cuts across the SEED FUNNEL. HALF the seed reaches the field; half goes down the farmer’s pants. He keeps hopping.",
+      "osl_id": "o0002096",
+      "codepoints": [
+        "U+12254"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN NINDA2 TIMES ASH"
+      ],
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0078/o0002096/"
+      ],
+      "source_refs": [
+        "turn284882537search11"
+      ],
+      "evidence": "sur[half]N (2×); not a general arithmetic rule for all inserted AŠ signs.",
+      "verification_status": "verified",
+      "caveat": "The linking story is a modern mnemonic, not an etymology.",
+      "order": 148,
+      "section": 15,
+      "section_title": "Seed funnels and precious metal",
+      "prerequisites": [
+        145,
+        1
+      ],
+      "entry_type": "single_sign",
+      "additional_notes": "sur[half]N (2×); not a general arithmetic rule for all inserted AŠ signs.",
+      "display_note": ""
+    },
+    {
+      "sign_name": "KU₃",
+      "glyph": "𒆬",
+      "keyword": "PRECIOUS METAL",
+      "selected_reading": "kug",
+      "components": [],
+      "construction_type": "B",
+      "mnemonic": "New primitive: PRECIOUS METAL. Imagine a gleaming ingot so valuable that the banker kisses it and refuses to kiss his spouse.",
+      "osl_id": "o0000296",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0075/o0000296/index.html"
+      ],
+      "source_refs": [
+        "turn805255147search0"
+      ],
+      "verified_meaning": "kug[metal]N, 6686 attestations; kug[pure]V/i also exists",
+      "rare_or_alternate": false,
+      "kind": "single_character",
+      "codepoints": [
+        "U+121AC"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN KU3"
+      ],
+      "caveat": "Selected attested value; the sign has other readings.",
+      "verified": true,
+      "order": 149,
+      "section": 15,
+      "section_title": "Seed funnels and precious metal",
+      "prerequisites": [],
+      "component_keywords": {},
+      "verification_status": "verified",
+      "entry_type": "single_sign",
+      "additional_notes": "",
+      "display_note": ""
+    },
+    {
+      "sign_name": "KU₃.UD",
+      "glyph": "𒆬𒌓",
+      "keyword": "SILVER",
+      "selected_reading": "kug-babbar",
+      "components": [
+        "KU₃",
+        "UD"
+      ],
+      "construction_type": "G",
+      "mnemonic": "PRECIOUS METAL + SUN, here read WHITE, babbar. Polish the SILVER until its white glare blinds the greedy bastard trying to steal it.",
+      "osl_id": "o0001769",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0075/o0001769/index.html",
+        "https://oracc.museum.upenn.edu/epsd2/o0032492"
+      ],
+      "source_refs": [
+        "turn135458227search6"
+      ],
+      "verified_meaning": "kugbabbar[silver]N; exact 𒆬𒌓 spelling shown",
+      "rare_or_alternate": false,
+      "kind": "sequence",
+      "codepoints": [
+        "U+121AC",
+        "U+12313"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN KU3",
+        "CUNEIFORM SIGN UD"
+      ],
+      "caveat": "Modern mnemonic; no historical derivation claimed.",
+      "verified": true,
+      "additional_notes": "Introduce WHITE as a real additional value of UD, already acknowledged in original entry 9; SUN remains its primary primitive keyword.",
+      "order": 150,
+      "section": 15,
+      "section_title": "Seed funnels and precious metal",
+      "prerequisites": [
+        149,
+        9
+      ],
+      "component_keywords": {
+        "KU₃": "PRECIOUS METAL",
+        "UD": "SUN"
+      },
+      "verification_status": "verified",
+      "entry_type": "sign_complex",
+      "display_note": ""
+    },
+    {
+      "sign_name": "KU₃.GI",
+      "glyph": "𒆬𒄀",
+      "keyword": "GOLD",
+      "selected_reading": "kug-sig₁₇",
+      "components": [
+        "KU₃",
+        "GI"
+      ],
+      "construction_type": "G",
+      "mnemonic": "PRECIOUS METAL + REED. Every reed in the marsh is solid GOLD. You try harvesting one and throw your back out. Suddenly reeds are heavy.",
+      "osl_id": "o0001768",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0075/o0001768/index.html",
+        "https://oracc.museum.upenn.edu/epsd2/o0032521"
+      ],
+      "source_refs": [
+        "turn508673880search0"
+      ],
+      "verified_meaning": "kugsig[gold]N; exact 𒆬𒄀 spelling shown",
+      "rare_or_alternate": false,
+      "kind": "sequence",
+      "codepoints": [
+        "U+121AC",
+        "U+12100"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN KU3",
+        "CUNEIFORM SIGN GI"
+      ],
+      "caveat": "Modern mnemonic; no historical derivation claimed.",
+      "verified": true,
+      "additional_notes": "GI is graphically REED; here its selected word reading is sig₁₇. No claim that historical gold literally means reed metal.",
+      "order": 151,
+      "section": 15,
+      "section_title": "Seed funnels and precious metal",
+      "prerequisites": [
+        149,
+        24
+      ],
+      "component_keywords": {
+        "KU₃": "PRECIOUS METAL",
+        "GI": "REED"
+      },
+      "verification_status": "verified",
+      "entry_type": "sign_complex",
+      "display_note": ""
+    },
+    {
+      "sign_name": "URUDA",
+      "glyph": "𒍏",
+      "keyword": "COPPER",
+      "selected_reading": "urud",
+      "components": [],
+      "construction_type": "B",
+      "mnemonic": "New primitive: COPPER. Imagine this as a red copper plumbing fitting, spraying the plumber in the face.",
+      "osl_id": "o0000584",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0085/o0000584/index.html"
+      ],
+      "source_refs": [
+        "turn723818836search1"
+      ],
+      "verified_meaning": "urud[copper]N, 1815 attestations",
+      "rare_or_alternate": false,
+      "kind": "single_character",
+      "codepoints": [
+        "U+1234F"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN URUDA"
+      ],
+      "caveat": "Selected attested value; the sign has other readings.",
+      "verified": true,
+      "order": 152,
+      "section": 15,
+      "section_title": "Seed funnels and precious metal",
+      "prerequisites": [],
+      "component_keywords": {},
+      "verification_status": "verified",
+      "entry_type": "single_sign",
+      "additional_notes": "",
+      "display_note": ""
+    },
+    {
+      "sign_name": "GA₂×DUB",
+      "glyph": "𒃆",
+      "keyword": "TABLET BOX",
+      "selected_reading": "ŋadub",
+      "components": [
+        "GA₂",
+        "DUB"
+      ],
+      "component_keywords": {
+        "GA₂": "BASKET",
+        "DUB": "TABLET"
+      },
+      "construction_type": "G",
+      "kind": "single_character",
+      "rare_or_alternate": true,
+      "mnemonic": "TABLET inside BASKET: your TABLET BOX. Throw your clay-tablet porn collection in there before the visiting priest sees it. The lid will not close.",
+      "osl_id": "o0001296",
+      "codepoints": [
+        "U+120C6"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN GA2 TIMES DUB"
+      ],
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0071/o0001296/"
+      ],
+      "source_refs": [
+        "turn290667793search1"
+      ],
+      "evidence": "ŋadub[tablet box]N (2×).",
+      "verification_status": "verified",
+      "caveat": "The linking story is a modern mnemonic, not an etymology.",
+      "order": 153,
+      "section": 16,
+      "section_title": "A basket for every bad decision",
+      "prerequisites": [
+        35,
+        95
+      ],
+      "entry_type": "single_sign",
+      "additional_notes": "ŋadub[tablet box]N (2×).",
+      "display_note": ""
+    },
+    {
+      "sign_name": "GA₂×GAR",
+      "glyph": "𒃌",
+      "keyword": "FORETHOUGHT",
+      "selected_reading": "ŋalga",
+      "components": [
+        "GA₂",
+        "GAR"
+      ],
+      "component_keywords": {
+        "GA₂": "BASKET",
+        "GAR": "BREAD"
+      },
+      "construction_type": "G",
+      "kind": "single_character",
+      "rare_or_alternate": false,
+      "mnemonic": "BREAD inside the BASKET. Drunk-you remembers to pack tomorrow-you’s breakfast. For once, the bastard has forethought.",
+      "osl_id": "o0001303",
+      "codepoints": [
+        "U+120CC"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN GA2 TIMES GAR"
+      ],
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0071/o0001303/"
+      ],
+      "source_refs": [
+        "turn284882537search16"
+      ],
+      "evidence": "ŋalga[forethought]N (63×); ancient lexical list also advice and reason.",
+      "verification_status": "verified",
+      "caveat": "The linking story is a modern mnemonic, not an etymology.",
+      "order": 154,
+      "section": 16,
+      "section_title": "A basket for every bad decision",
+      "prerequisites": [
+        35,
+        40
+      ],
+      "entry_type": "single_sign",
+      "additional_notes": "ŋalga[forethought]N (63×); ancient lexical list also advice and reason.",
+      "display_note": ""
+    },
+    {
+      "sign_name": "GA₂×(ME.EN)",
+      "glyph": "𒃞",
+      "keyword": "TIARA",
+      "selected_reading": "men",
+      "components": [
+        "GA₂",
+        "ME",
+        "EN"
+      ],
+      "component_keywords": {
+        "GA₂": "BASKET",
+        "ME": "BEING",
+        "EN": "LORD"
+      },
+      "construction_type": "G",
+      "kind": "single_character",
+      "rare_or_alternate": false,
+      "mnemonic": "LORDLY BEING inside BASKET. The same BEING + LORD creature wears the basket as his TIARA. “It is ceremonial, you ignorant peasants!”",
+      "osl_id": "o0001271",
+      "codepoints": [
+        "U+120DE"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN GA2 TIMES ME PLUS EN"
+      ],
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0071/o0001271/"
+      ],
+      "source_refs": [
+        "turn567643057search4"
+      ],
+      "evidence": "men[tiara]N (129×).",
+      "verification_status": "verified",
+      "caveat": "The linking story is a modern mnemonic, not an etymology.",
+      "order": 155,
+      "section": 16,
+      "section_title": "A basket for every bad decision",
+      "prerequisites": [
+        35,
+        43,
+        96
+      ],
+      "entry_type": "single_sign",
+      "additional_notes": "men[tiara]N (129×).",
+      "display_note": ""
+    },
+    {
+      "sign_name": "GA₂×MI",
+      "glyph": "𒃟",
+      "keyword": "SHRINE",
+      "selected_reading": "itima",
+      "components": [
+        "GA₂",
+        "MI"
+      ],
+      "component_keywords": {
+        "GA₂": "BASKET",
+        "MI": "NIGHT"
+      },
+      "construction_type": "G",
+      "kind": "single_character",
+      "rare_or_alternate": false,
+      "mnemonic": "NIGHT inside a BASKET: a tiny pitch-black shrine. The god lives in a laundry hamper and still demands your best beer.",
+      "osl_id": "o0001316",
+      "codepoints": [
+        "U+120DF"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN GA2 TIMES MI"
+      ],
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0071/o0001316/"
+      ],
+      "source_refs": [
+        "turn270931264search0"
+      ],
+      "evidence": "itima[shrine]N (41×).",
+      "verification_status": "verified",
+      "caveat": "The linking story is a modern mnemonic, not an etymology.",
+      "order": 156,
+      "section": 16,
+      "section_title": "A basket for every bad decision",
+      "prerequisites": [
+        35,
+        12
+      ],
+      "entry_type": "single_sign",
+      "additional_notes": "itima[shrine]N (41×).",
+      "display_note": ""
+    },
+    {
+      "sign_name": "GA₂×(NUN&NUN)",
+      "glyph": "𒃡",
+      "keyword": "ROOF",
+      "selected_reading": "ur₃",
+      "components": [
+        "GA₂",
+        "NUN"
+      ],
+      "component_keywords": {
+        "GA₂": "BASKET",
+        "NUN": "PRINCE"
+      },
+      "construction_type": "G",
+      "kind": "single_character",
+      "rare_or_alternate": false,
+      "mnemonic": "Two PRINCES stacked inside a BASKET. Their enormous egos hold up the roof; remove either prince and the whole bloody palace caves in.",
+      "osl_id": "o0001319",
+      "codepoints": [
+        "U+120E1"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN GA2 TIMES NUN OVER NUN"
+      ],
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0071/o0001319/"
+      ],
+      "source_refs": [
+        "turn284882537search17"
+      ],
+      "evidence": "ur[roof]N (249×); ŋušur also beam (1250×). Graphic: GA₂ containing NUN over NUN.",
+      "verification_status": "verified",
+      "caveat": "The linking story is a modern mnemonic, not an etymology.",
+      "order": 157,
+      "section": 16,
+      "section_title": "A basket for every bad decision",
+      "prerequisites": [
+        35,
+        45
+      ],
+      "entry_type": "single_sign",
+      "additional_notes": "ur[roof]N (249×); ŋušur also beam (1250×). Graphic: GA₂ containing NUN over NUN.",
+      "display_note": ""
+    },
+    {
+      "sign_name": "GA₂×(A.DA.HA)",
+      "glyph": "𒂸",
+      "keyword": "SOUP",
+      "selected_reading": "edakua",
+      "components": [
+        "GA₂",
+        "A",
+        "DA",
+        "HA"
+      ],
+      "component_keywords": {
+        "GA₂": "BASKET",
+        "A": "WATER",
+        "DA": "SIDE",
+        "HA": "FISH"
+      },
+      "construction_type": "G",
+      "kind": "single_character",
+      "rare_or_alternate": true,
+      "mnemonic": "WATER, a SIDE of FISH, all inside a BASKET. “Soup!” screams the chef, as it leaks down his trousers. Buy a pot, you idiot.",
+      "osl_id": "o0001246",
+      "codepoints": [
+        "U+120B8"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN GA2 TIMES A PLUS DA PLUS HA"
+      ],
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0071/o0001246/"
+      ],
+      "source_refs": [
+        "turn567643057search11"
+      ],
+      "evidence": "edakua[soup]N (9×). All three interior components are already learned.",
+      "verification_status": "verified",
+      "caveat": "The linking story is a modern mnemonic, not an etymology.",
+      "order": 158,
+      "section": 16,
+      "section_title": "A basket for every bad decision",
+      "prerequisites": [
+        35,
+        5,
+        49,
+        80
+      ],
+      "entry_type": "single_sign",
+      "additional_notes": "edakua[soup]N (9×). All three interior components are already learned.",
+      "display_note": ""
+    },
+    {
+      "sign_name": "GA₂×BAD",
+      "glyph": "𒂿",
+      "keyword": "CLOUD",
+      "selected_reading": "tilhar",
+      "components": [
+        "GA₂",
+        "BAD"
+      ],
+      "component_keywords": {
+        "GA₂": "BASKET",
+        "BAD": "OPEN"
+      },
+      "construction_type": "G",
+      "kind": "single_character",
+      "rare_or_alternate": true,
+      "mnemonic": "OPEN the BASKET and a cloud billows out. Someone has been keeping their farts in there for a very long time.",
+      "osl_id": "o0001288",
+      "codepoints": [
+        "U+120BF"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN GA2 TIMES BAD"
+      ],
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0071/o0001288/"
+      ],
+      "source_refs": [
+        "turn567643057search1"
+      ],
+      "evidence": "tilhar[cloud]N (2×); do not infer SPIDER from the Akkadian-looking phonetic value eṭutu.",
+      "verification_status": "verified",
+      "caveat": "The linking story is a modern mnemonic, not an etymology.",
+      "order": 159,
+      "section": 16,
+      "section_title": "A basket for every bad decision",
+      "prerequisites": [
+        35,
+        61
+      ],
+      "entry_type": "single_sign",
+      "additional_notes": "tilhar[cloud]N (2×); do not infer SPIDER from the Akkadian-looking phonetic value eṭutu.",
+      "display_note": ""
+    },
+    {
+      "sign_name": "GA₂×UD",
+      "glyph": "𒃫",
+      "keyword": "HEAP",
+      "selected_reading": "karam",
+      "components": [
+        "GA₂",
+        "UD"
+      ],
+      "component_keywords": {
+        "GA₂": "BASKET",
+        "UD": "SUN"
+      },
+      "construction_type": "G",
+      "kind": "single_character",
+      "rare_or_alternate": true,
+      "mnemonic": "SUN inside BASKET. The sun collapses all your shopping into one steaming HEAP. You proudly unpack it, then realize your trousers are on fire.",
+      "osl_id": "o0001326",
+      "codepoints": [
+        "U+120EB"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN GA2 TIMES UD"
+      ],
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0071/o0001326/"
+      ],
+      "source_refs": [
+        "turn101699889search0"
+      ],
+      "evidence": "karam[heap]N (2×).",
+      "verification_status": "verified",
+      "caveat": "The linking story is a modern mnemonic, not an etymology.",
+      "order": 160,
+      "section": 16,
+      "section_title": "A basket for every bad decision",
+      "prerequisites": [
+        35,
+        9
+      ],
+      "entry_type": "single_sign",
+      "additional_notes": "karam[heap]N (2×).",
+      "display_note": ""
+    },
+    {
+      "sign_name": "GEŠTIN",
+      "glyph": "𒃾",
+      "keyword": "VINE",
+      "selected_reading": "ŋeštin",
+      "components": [],
+      "construction_type": "B",
+      "mnemonic": "New primitive: VINE. Imagine a grapevine strangling your wine glass while you drunkenly insist it is your emotional-support plant.",
+      "osl_id": "o0000208",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0071/o0000208/index.html"
+      ],
+      "source_refs": [
+        "turn408269450search1"
+      ],
+      "verified_meaning": "ŋeštin[vine]N, 1203 attestations",
+      "rare_or_alternate": false,
+      "kind": "single_character",
+      "codepoints": [
+        "U+120FE"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN GESHTIN"
+      ],
+      "caveat": "Selected attested value; the sign has other readings.",
+      "verified": true,
+      "order": 161,
+      "section": 17,
+      "section_title": "Plants, smells, and terrible clothing",
+      "prerequisites": [],
+      "component_keywords": {},
+      "verification_status": "verified",
+      "entry_type": "single_sign",
+      "additional_notes": "",
+      "display_note": ""
+    },
+    {
+      "sign_name": "GEŠTIN×KUR",
+      "glyph": "𒃿",
+      "keyword": "POPLAR",
+      "selected_reading": "ildag₄",
+      "components": [
+        "GEŠTIN",
+        "KUR"
+      ],
+      "construction_type": "G",
+      "mnemonic": "MOUNTAIN inside VINE: the vine bulks up to mountain size and turns into a towering POPLAR, with grapes still hanging off it like ridiculous earrings.",
+      "osl_id": "o0001333",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0071/o0001333/index.html"
+      ],
+      "source_refs": [
+        "turn408269450search2"
+      ],
+      "verified_meaning": "ildag[poplar]N, 32 attestations",
+      "rare_or_alternate": true,
+      "kind": "single_character",
+      "codepoints": [
+        "U+120FF"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN GESHTIN TIMES KUR"
+      ],
+      "caveat": "Modern mnemonic; no historical derivation claimed.",
+      "verified": true,
+      "order": 162,
+      "section": 17,
+      "section_title": "Plants, smells, and terrible clothing",
+      "prerequisites": [
+        161,
+        14
+      ],
+      "component_keywords": {
+        "GEŠTIN": "VINE",
+        "KUR": "MOUNTAIN"
+      },
+      "verification_status": "verified",
+      "entry_type": "single_sign",
+      "additional_notes": "",
+      "display_note": ""
+    },
+    {
+      "sign_name": "SIK₂",
+      "glyph": "𒋠",
+      "keyword": "WOOL",
+      "selected_reading": "siki",
+      "components": [],
+      "construction_type": "B",
+      "mnemonic": "New primitive: WOOL. This shaggy clump is the sheep’s entire sweater, ripped off in one piece while the naked sheep swears at you.",
+      "osl_id": "o0000529",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0083/o0000529/index.html",
+        "https://oracc.museum.upenn.edu/epsd2/admin/ur3/cbd/sux/S.html",
+        "https://oracc.museum.upenn.edu/osl/signlist/selpages/o0000529-lex.html"
+      ],
+      "source_refs": [
+        "turn762848767search1",
+        "turn508673880search2"
+      ],
+      "verified_meaning": "siki[hair], wool/fleece sense; SIK₂ lexical mapping verified separately",
+      "rare_or_alternate": false,
+      "kind": "single_character",
+      "codepoints": [
+        "U+122E0"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN SIK2"
+      ],
+      "caveat": "Selected attested value; the sign has other readings.",
+      "verified": true,
+      "order": 163,
+      "section": 17,
+      "section_title": "Plants, smells, and terrible clothing",
+      "prerequisites": [],
+      "component_keywords": {},
+      "verification_status": "verified",
+      "entry_type": "single_sign",
+      "additional_notes": "",
+      "display_note": ""
+    },
+    {
+      "sign_name": "SUM",
+      "glyph": "𒋧",
+      "keyword": "GARLIC",
+      "selected_reading": "šum₂",
+      "components": [],
+      "construction_type": "B",
+      "mnemonic": "New primitive: GARLIC. Crush a clove and make the smell so powerful it punches the vampire clean through the wall.",
+      "osl_id": "o0000536",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0083/o0000536/index.html"
+      ],
+      "source_refs": [
+        "turn805255147search2"
+      ],
+      "verified_meaning": "šum[garlic]N, 16359 attestations",
+      "rare_or_alternate": false,
+      "kind": "single_character",
+      "codepoints": [
+        "U+122E7"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN SUM"
+      ],
+      "caveat": "Selected attested value; the sign has other readings.",
+      "verified": true,
+      "order": 164,
+      "section": 17,
+      "section_title": "Plants, smells, and terrible clothing",
+      "prerequisites": [],
+      "component_keywords": {},
+      "verification_status": "verified",
+      "entry_type": "single_sign",
+      "additional_notes": "",
+      "display_note": ""
+    },
+    {
+      "sign_name": "GAD",
+      "glyph": "𒃰",
+      "keyword": "FLAX",
+      "selected_reading": "gada",
+      "components": [],
+      "construction_type": "B",
+      "mnemonic": "New primitive: FLAX. Picture scratchy flax fibers being spun into the world’s least comfortable underpants.",
+      "osl_id": "o0000193",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0071/o0000193/index.html"
+      ],
+      "source_refs": [
+        "turn176100915search5"
+      ],
+      "verified_meaning": "gada[flax]N, 1376 attestations",
+      "rare_or_alternate": false,
+      "kind": "single_character",
+      "codepoints": [
+        "U+120F0"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN GAD"
+      ],
+      "caveat": "Selected attested value; the sign has other readings.",
+      "verified": true,
+      "additional_notes": "Gada covers flax/linen; primary keyword FLAX preserves distinction from old TUG₂=CLOTH and new SIK₂=WOOL.",
+      "order": 165,
+      "section": 17,
+      "section_title": "Plants, smells, and terrible clothing",
+      "prerequisites": [],
+      "component_keywords": {},
+      "verification_status": "verified",
+      "entry_type": "single_sign",
+      "display_note": ""
+    },
+    {
+      "sign_name": "ŠIM",
+      "glyph": "𒋆",
+      "keyword": "AROMATICS",
+      "selected_reading": "šim",
+      "components": [],
+      "construction_type": "B",
+      "mnemonic": "New primitive: AROMATICS. Imagine a perfume pot whose smell is so strong it makes the sewer smell expensive.",
+      "osl_id": "o0002838",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0352/o0002838/index.html"
+      ],
+      "source_refs": [
+        "turn192173678search3"
+      ],
+      "verified_meaning": "šim[aromatics]N, 1028 attestations",
+      "rare_or_alternate": false,
+      "kind": "single_character",
+      "codepoints": [
+        "U+122C6"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN SHIM"
+      ],
+      "caveat": "Selected attested value; the sign has other readings.",
+      "verified": true,
+      "order": 166,
+      "section": 17,
+      "section_title": "Plants, smells, and terrible clothing",
+      "prerequisites": [],
+      "component_keywords": {},
+      "verification_status": "verified",
+      "entry_type": "single_sign",
+      "additional_notes": "",
+      "display_note": ""
+    },
+    {
+      "sign_name": "ŠIM×GAR",
+      "glyph": "𒋋",
+      "keyword": "BREWER",
+      "selected_reading": "lunga₃",
+      "components": [
+        "ŠIM",
+        "GAR"
+      ],
+      "construction_type": "G",
+      "mnemonic": "BREAD inside AROMATICS: a BREWER stuffs loaves into the fragrant vat and proudly offers you his disgusting-looking, delicious-smelling beer.",
+      "osl_id": "o0002752",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0352/o0002752/index.html"
+      ],
+      "source_refs": [
+        "turn175648647search1"
+      ],
+      "verified_meaning": "lungak[brewer]N, 191 attestations",
+      "rare_or_alternate": false,
+      "kind": "single_character",
+      "codepoints": [
+        "U+122CB"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN SHIM TIMES GAR"
+      ],
+      "caveat": "Modern mnemonic; no historical derivation claimed.",
+      "verified": true,
+      "order": 167,
+      "section": 17,
+      "section_title": "Plants, smells, and terrible clothing",
+      "prerequisites": [
+        166,
+        40
+      ],
+      "component_keywords": {
+        "ŠIM": "AROMATICS",
+        "GAR": "BREAD"
+      },
+      "verification_status": "verified",
+      "entry_type": "single_sign",
+      "additional_notes": "",
+      "display_note": ""
+    },
+    {
+      "sign_name": "GIŠ%GIŠ",
+      "glyph": "𒄒",
+      "keyword": "CONTEST",
+      "selected_reading": "adamin₃",
+      "components": [
+        "GIŠ"
+      ],
+      "construction_type": "G",
+      "mnemonic": "Two TREES crossed like clubs: rival lumberjacks hold a completely unreasonable dick-measuring CONTEST with entire trees.",
+      "osl_id": "o0001363",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0071/o0001363/index.html"
+      ],
+      "source_refs": [
+        "turn176100915search8"
+      ],
+      "verified_meaning": "adamin[contest]N, 3 attestations",
+      "rare_or_alternate": true,
+      "kind": "single_character",
+      "codepoints": [
+        "U+12112"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN GISH CROSSING GISH"
+      ],
+      "caveat": "Modern mnemonic; no historical derivation claimed.",
+      "verified": true,
+      "order": 168,
+      "section": 17,
+      "section_title": "Plants, smells, and terrible clothing",
+      "prerequisites": [
+        26
+      ],
+      "component_keywords": {
+        "GIŠ": "TREE"
+      },
+      "verification_status": "verified",
+      "entry_type": "single_sign",
+      "additional_notes": "",
+      "display_note": ""
+    },
+    {
+      "sign_name": "HI",
+      "glyph": "𒄭",
+      "keyword": "MIX",
+      "selected_reading": "hi",
+      "components": [],
+      "construction_type": "B",
+      "mnemonic": "New primitive: MIX. Use a MIXING BOWL as its fixed picture: cake batter, engine oil, and one horrified goldfish. Turn the mixer on.",
+      "osl_id": "o0000237",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0072/o0000237/index.html"
+      ],
+      "source_refs": [
+        "turn789268306search0"
+      ],
+      "verified_meaning": "hi[mix]V/t, 5106 attestations",
+      "rare_or_alternate": false,
+      "kind": "single_character",
+      "codepoints": [
+        "U+1212D"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN HI"
+      ],
+      "caveat": "Selected attested value; the sign has other readings.",
+      "verified": true,
+      "additional_notes": "Mixing bowl is a declared mnemonic shape image, not a new lexical value or historical pictograph claim.",
+      "order": 169,
+      "section": 18,
+      "section_title": "The mixing bowl from hell",
+      "prerequisites": [],
+      "component_keywords": {},
+      "verification_status": "verified",
+      "entry_type": "single_sign",
+      "display_note": ""
+    },
+    {
+      "sign_name": "AŠ₂",
+      "glyph": "𒀾",
+      "keyword": "CURSE",
+      "selected_reading": "aš₂",
+      "components": [],
+      "construction_type": "B",
+      "mnemonic": "New primitive: CURSE. Picture the wedges as a furious little swarm of “FUCK! SHIT! BASTARD!” launched at your enemy.",
+      "osl_id": "o0000110",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0065/o0000110/index.html"
+      ],
+      "source_refs": [
+        "turn192173678search2"
+      ],
+      "verified_meaning": "aš[curse]N, 109 attestations",
+      "rare_or_alternate": false,
+      "kind": "single_character",
+      "codepoints": [
+        "U+1203E"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN ASH2"
+      ],
+      "caveat": "Selected attested value; the sign has other readings.",
+      "verified": true,
+      "order": 170,
+      "section": 18,
+      "section_title": "The mixing bowl from hell",
+      "prerequisites": [],
+      "component_keywords": {},
+      "verification_status": "verified",
+      "entry_type": "single_sign",
+      "additional_notes": "",
+      "display_note": ""
+    },
+    {
+      "sign_name": "HI×AŠ₂",
+      "glyph": "𒄯",
+      "keyword": "RING",
+      "selected_reading": "har",
+      "components": [
+        "HI",
+        "AŠ₂"
+      ],
+      "construction_type": "G",
+      "mnemonic": "CURSE inside the MIXING BOWL. The witch stirs her curses into a wedding RING. It screams insults whenever the couple holds hands.",
+      "osl_id": "o0001452",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0072/o0001452/index.html"
+      ],
+      "source_refs": [
+        "turn789268306search5"
+      ],
+      "verified_meaning": "har[ring]N, 721 attestations",
+      "rare_or_alternate": false,
+      "kind": "single_character",
+      "codepoints": [
+        "U+1212F"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN HI TIMES ASH2"
+      ],
+      "caveat": "Modern mnemonic; no historical derivation claimed.",
+      "verified": true,
+      "order": 171,
+      "section": 18,
+      "section_title": "The mixing bowl from hell",
+      "prerequisites": [
+        169,
+        170
+      ],
+      "component_keywords": {
+        "HI": "MIX",
+        "AŠ₂": "CURSE"
+      },
+      "verification_status": "verified",
+      "entry_type": "single_sign",
+      "additional_notes": "",
+      "display_note": ""
+    },
+    {
+      "sign_name": "HI×NUN",
+      "glyph": "𒄴",
+      "keyword": "INSECT",
+      "selected_reading": "eh",
+      "components": [
+        "HI",
+        "NUN"
+      ],
+      "construction_type": "G",
+      "mnemonic": "PRINCE inside the MIXING BOWL. Mix him until he becomes an INSECT. His tiny crown still costs more than your house.",
+      "osl_id": "o0001462",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0072/o0001462/index.html"
+      ],
+      "source_refs": [
+        "turn789268306search2"
+      ],
+      "verified_meaning": "eh[insect]N, 241 attestations",
+      "rare_or_alternate": false,
+      "kind": "single_character",
+      "codepoints": [
+        "U+12134"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN HI TIMES NUN"
+      ],
+      "caveat": "Modern mnemonic; no historical derivation claimed.",
+      "verified": true,
+      "order": 172,
+      "section": 18,
+      "section_title": "The mixing bowl from hell",
+      "prerequisites": [
+        169,
+        45
+      ],
+      "component_keywords": {
+        "HI": "MIX",
+        "NUN": "PRINCE"
+      },
+      "verification_status": "verified",
+      "entry_type": "single_sign",
+      "additional_notes": "",
+      "display_note": ""
+    },
+    {
+      "sign_name": "HI×ŠE",
+      "glyph": "𒄵",
+      "keyword": "SCATTER",
+      "selected_reading": "bir",
+      "components": [
+        "HI",
+        "ŠE"
+      ],
+      "construction_type": "G",
+      "mnemonic": "BARLEY inside the MIXING BOWL. Switch on the blender without its lid: grain SCATTERS across the ceiling, your hair, and your open mouth.",
+      "osl_id": "o0001464",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0072/o0001464/index.html"
+      ],
+      "source_refs": [
+        "turn789268306search4"
+      ],
+      "verified_meaning": "bir[scatter]V/t, 78 attestations",
+      "rare_or_alternate": false,
+      "kind": "single_character",
+      "codepoints": [
+        "U+12135"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN HI TIMES SHE"
+      ],
+      "caveat": "Modern mnemonic; no historical derivation claimed.",
+      "verified": true,
+      "order": 173,
+      "section": 18,
+      "section_title": "The mixing bowl from hell",
+      "prerequisites": [
+        169,
+        28
+      ],
+      "component_keywords": {
+        "HI": "MIX",
+        "ŠE": "BARLEY"
+      },
+      "verification_status": "verified",
+      "entry_type": "single_sign",
+      "additional_notes": "",
+      "display_note": ""
+    },
+    {
+      "sign_name": "KIN",
+      "glyph": "𒆥",
+      "keyword": "SICKLE",
+      "selected_reading": "kin",
+      "components": [],
+      "construction_type": "B",
+      "mnemonic": "New primitive: SICKLE. Imagine a harvesting blade with a handle so slippery that every swing threatens your own balls.",
+      "osl_id": "o0000282",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0075/o0000282/index.html"
+      ],
+      "source_refs": [
+        "turn192173678search4"
+      ],
+      "verified_meaning": "kin[sickle]N, 431 attestations",
+      "rare_or_alternate": false,
+      "kind": "single_character",
+      "codepoints": [
+        "U+121A5"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN KIN"
+      ],
+      "caveat": "Selected attested value; the sign has other readings.",
+      "verified": true,
+      "order": 174,
+      "section": 18,
+      "section_title": "The mixing bowl from hell",
+      "prerequisites": [],
+      "component_keywords": {},
+      "verification_status": "verified",
+      "entry_type": "single_sign",
+      "additional_notes": "",
+      "display_note": ""
+    },
+    {
+      "sign_name": "HI×KIN",
+      "glyph": "𒄳",
+      "keyword": "TOTALITY",
+      "selected_reading": "gukin₂",
+      "components": [
+        "HI",
+        "KIN"
+      ],
+      "construction_type": "G",
+      "mnemonic": "SICKLE inside the MIXING BOWL. The blender chops up the TOTALITY of your crop, bag, wallet, and trousers. Absolutely everything goes in.",
+      "osl_id": "o0001456",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0072/o0001456/index.html"
+      ],
+      "source_refs": [
+        "turn192173678search0"
+      ],
+      "verified_meaning": "gukin[totality]N, 7 attestations",
+      "rare_or_alternate": true,
+      "kind": "single_character",
+      "codepoints": [
+        "U+12133"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN HI TIMES KIN"
+      ],
+      "caveat": "Modern mnemonic; no historical derivation claimed.",
+      "verified": true,
+      "order": 175,
+      "section": 18,
+      "section_title": "The mixing bowl from hell",
+      "prerequisites": [
+        169,
+        174
+      ],
+      "component_keywords": {
+        "HI": "MIX",
+        "KIN": "SICKLE"
+      },
+      "verification_status": "verified",
+      "entry_type": "single_sign",
+      "additional_notes": "",
+      "display_note": ""
+    },
+    {
+      "sign_name": "HI×GAD",
+      "glyph": "𒄲",
+      "keyword": "WORLD",
+      "selected_reading": "šargad",
+      "components": [
+        "HI",
+        "GAD"
+      ],
+      "construction_type": "G",
+      "mnemonic": "FLAX inside the MIXING BOWL. Mix the whole WORLD until every continent is tangled in one gigantic pair of flax underpants.",
+      "osl_id": "o0001455",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0072/o0001455/index.html"
+      ],
+      "source_refs": [
+        "turn192173678search1"
+      ],
+      "verified_meaning": "šargad[world]N, 6 attestations",
+      "rare_or_alternate": true,
+      "kind": "single_character",
+      "codepoints": [
+        "U+12132"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN HI TIMES GAD"
+      ],
+      "caveat": "Modern mnemonic; no historical derivation claimed.",
+      "verified": true,
+      "order": 176,
+      "section": 18,
+      "section_title": "The mixing bowl from hell",
+      "prerequisites": [
+        169,
+        165
+      ],
+      "component_keywords": {
+        "HI": "MIX",
+        "GAD": "FLAX"
+      },
+      "verification_status": "verified",
+      "entry_type": "single_sign",
+      "additional_notes": "",
+      "display_note": ""
+    },
+    {
+      "sign_name": "LAGAB×BAD",
+      "glyph": "𒇀",
+      "keyword": "CHARIOT",
+      "selected_reading": "gigir",
+      "components": [
+        "LAGAB",
+        "BAD"
+      ],
+      "component_keywords": {
+        "LAGAB": "ENCLOSURE",
+        "BAD": "OPEN"
+      },
+      "construction_type": "G",
+      "kind": "single_character",
+      "rare_or_alternate": false,
+      "mnemonic": "An OPEN ENCLOSURE on wheels: a chariot. The driver forgot the door and takes every corner screaming, “Hold on to your arse!”",
+      "osl_id": "o0001804",
+      "codepoints": [
+        "U+121C0"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN LAGAB TIMES BAD"
+      ],
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0076/o0001804/"
+      ],
+      "source_refs": [
+        "turn605473350search2"
+      ],
+      "evidence": "gigir[chariot]N (726×); selected common value.",
+      "verification_status": "verified",
+      "caveat": "The linking story is a modern mnemonic, not an etymology.",
+      "order": 177,
+      "section": 19,
+      "section_title": "Enclosures with things trapped inside",
+      "prerequisites": [
+        15,
+        61
+      ],
+      "entry_type": "single_sign",
+      "additional_notes": "gigir[chariot]N (726×); selected common value.",
+      "display_note": ""
+    },
+    {
+      "sign_name": "LAGAB×GAR",
+      "glyph": "𒇅",
+      "keyword": "OVEN",
+      "selected_reading": "ninindu",
+      "components": [
+        "LAGAB",
+        "GAR"
+      ],
+      "component_keywords": {
+        "LAGAB": "ENCLOSURE",
+        "GAR": "BREAD"
+      },
+      "construction_type": "G",
+      "kind": "single_character",
+      "rare_or_alternate": true,
+      "mnemonic": "BREAD inside the ENCLOSURE: an oven. The baker locks himself in with the loaf to prove he is “really committed.”",
+      "osl_id": "o0001808",
+      "codepoints": [
+        "U+121C5"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN LAGAB TIMES GAR"
+      ],
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0076/o0001808/"
+      ],
+      "source_refs": [
+        "turn605473350search7"
+      ],
+      "evidence": "ninindu = immindu[oven]N (3×); the ancient lexical list also gives bread-container meanings.",
+      "verification_status": "verified",
+      "caveat": "The linking story is a modern mnemonic, not an etymology.",
+      "order": 178,
+      "section": 19,
+      "section_title": "Enclosures with things trapped inside",
+      "prerequisites": [
+        15,
+        40
+      ],
+      "entry_type": "single_sign",
+      "additional_notes": "ninindu = immindu[oven]N (3×); the ancient lexical list also gives bread-container meanings.",
+      "display_note": ""
+    },
+    {
+      "sign_name": "LAGAB×GUD",
+      "glyph": "𒇆",
+      "keyword": "PASS",
+      "selected_reading": "dib₅",
+      "components": [
+        "LAGAB",
+        "GUD"
+      ],
+      "component_keywords": {
+        "LAGAB": "ENCLOSURE",
+        "GUD": "OX"
+      },
+      "construction_type": "G",
+      "kind": "single_character",
+      "rare_or_alternate": false,
+      "mnemonic": "An OX inside the ENCLOSURE wants to pass through. You stand in the doorway until it politely moves you with its fucking head.",
+      "osl_id": "o0001811",
+      "codepoints": [
+        "U+121C6"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN LAGAB TIMES GUD"
+      ],
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0076/o0001811/"
+      ],
+      "source_refs": [
+        "turn605473350search0"
+      ],
+      "evidence": "dib[pass]V/t (35×). Selected verb, not a claim about the origin of the graphic.",
+      "verification_status": "verified",
+      "caveat": "The linking story is a modern mnemonic, not an etymology.",
+      "order": 179,
+      "section": 19,
+      "section_title": "Enclosures with things trapped inside",
+      "prerequisites": [
+        15,
+        84
+      ],
+      "entry_type": "single_sign",
+      "additional_notes": "dib[pass]V/t (35×). Selected verb, not a claim about the origin of the graphic.",
+      "display_note": ""
+    },
+    {
+      "sign_name": "LAGAB×(GUD&GUD)",
+      "glyph": "𒇇",
+      "keyword": "EWE",
+      "selected_reading": "u₈",
+      "components": [
+        "LAGAB",
+        "GUD"
+      ],
+      "component_keywords": {
+        "LAGAB": "ENCLOSURE",
+        "GUD": "OX"
+      },
+      "construction_type": "G",
+      "kind": "single_character",
+      "rare_or_alternate": false,
+      "mnemonic": "Two OXEN stacked inside an ENCLOSURE, wearing one sheep costume. “Nothing to see here; definitely a ewe.” The bottom ox is furious.",
+      "osl_id": "o0001778",
+      "codepoints": [
+        "U+121C7"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN LAGAB TIMES GUD PLUS GUD"
+      ],
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0076/o0001778/",
+        "https://oracc.museum.upenn.edu/epsd2/cbd/sux/o0040744.html"
+      ],
+      "source_refs": [
+        "turn746113979search0"
+      ],
+      "evidence": "u[ewe]N (7085×). Also ganam₄ and lahar. Story deliberately absurd; no cow-to-sheep etymology.",
+      "verification_status": "verified",
+      "caveat": "The linking story is a modern mnemonic, not an etymology.",
+      "order": 180,
+      "section": 19,
+      "section_title": "Enclosures with things trapped inside",
+      "prerequisites": [
+        15,
+        84
+      ],
+      "entry_type": "single_sign",
+      "additional_notes": "u[ewe]N (7085×). Also ganam₄ and lahar. Story deliberately absurd; no cow-to-sheep etymology.",
+      "display_note": ""
+    },
+    {
+      "sign_name": "LAGAB×(U.A)",
+      "glyph": "𒇦",
+      "keyword": "PIT",
+      "selected_reading": "umun₅",
+      "components": [
+        "LAGAB",
+        "U",
+        "A"
+      ],
+      "component_keywords": {
+        "LAGAB": "ENCLOSURE",
+        "U": "TEN",
+        "A": "WATER"
+      },
+      "construction_type": "G",
+      "kind": "single_character",
+      "rare_or_alternate": true,
+      "mnemonic": "HOLE and WATER inside ENCLOSURE. Jump the fence and land waist-deep in the PIT. That was not a shortcut; your shoes are gone.",
+      "osl_id": "o0001786",
+      "codepoints": [
+        "U+121E6"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN LAGAB TIMES U PLUS A"
+      ],
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0076/o0001786/"
+      ],
+      "source_refs": [
+        "turn707072351search3"
+      ],
+      "evidence": "umun[pit]N (9×). U uses its established HOLE alias from volume 1 WELL; also contains A.",
+      "verification_status": "verified",
+      "caveat": "The linking story is a modern mnemonic, not an etymology.",
+      "component_aliases": {
+        "U": "HOLE, already introduced in volume 1 at WELL; primary keyword remains TEN."
+      },
+      "order": 181,
+      "section": 19,
+      "section_title": "Enclosures with things trapped inside",
+      "prerequisites": [
+        15,
+        4,
+        5
+      ],
+      "entry_type": "single_sign",
+      "additional_notes": "umun[pit]N (9×). U uses its established HOLE alias from volume 1 WELL; also contains A.",
+      "display_note": ""
+    },
+    {
+      "sign_name": "LAGAB×SUM",
+      "glyph": "𒇡",
+      "keyword": "SHEAF",
+      "selected_reading": "zar",
+      "components": [
+        "LAGAB",
+        "SUM"
+      ],
+      "component_keywords": {
+        "LAGAB": "ENCLOSURE",
+        "SUM": "GARLIC"
+      },
+      "construction_type": "G",
+      "kind": "single_character",
+      "rare_or_alternate": false,
+      "mnemonic": "GARLIC inside an ENCLOSURE: a tightly bundled sheaf of garlic, fenced off because its breath could strip paint.",
+      "osl_id": "o0001832",
+      "codepoints": [
+        "U+121E1"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN LAGAB TIMES SUM"
+      ],
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0076/o0001832/"
+      ],
+      "source_refs": [
+        "turn707072351search2"
+      ],
+      "evidence": "zar[sheaf]N (107×).",
+      "verification_status": "verified",
+      "caveat": "The linking story is a modern mnemonic, not an etymology.",
+      "order": 182,
+      "section": 19,
+      "section_title": "Enclosures with things trapped inside",
+      "prerequisites": [
+        15,
+        164
+      ],
+      "entry_type": "single_sign",
+      "additional_notes": "zar[sheaf]N (107×).",
+      "display_note": ""
+    },
+    {
+      "sign_name": "LAGAB×KU₃",
+      "glyph": "𒇑",
+      "keyword": "MEADOW",
+      "selected_reading": "ŋarim",
+      "components": [
+        "LAGAB",
+        "KU₃"
+      ],
+      "component_keywords": {
+        "LAGAB": "ENCLOSURE",
+        "KU₃": "PRECIOUS METAL"
+      },
+      "construction_type": "G",
+      "kind": "single_character",
+      "rare_or_alternate": false,
+      "mnemonic": "PRECIOUS METAL inside an ENCLOSURE: a meadow whose cows shit gold. The farmer has finally found a reason to enjoy mucking out.",
+      "osl_id": "o0001822",
+      "codepoints": [
+        "U+121D1"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN LAGAB TIMES KU3"
+      ],
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0076/o0001822/"
+      ],
+      "source_refs": [
+        "turn707072351search4"
+      ],
+      "evidence": "ŋarim[meadow]N (33×).",
+      "verification_status": "verified",
+      "caveat": "The linking story is a modern mnemonic, not an etymology.",
+      "order": 183,
+      "section": 19,
+      "section_title": "Enclosures with things trapped inside",
+      "prerequisites": [
+        15,
+        149
+      ],
+      "entry_type": "single_sign",
+      "additional_notes": "ŋarim[meadow]N (33×).",
+      "display_note": ""
+    },
+    {
+      "sign_name": "MUŠ",
+      "glyph": "𒈲",
+      "keyword": "SNAKE",
+      "selected_reading": "muš",
+      "components": [],
+      "construction_type": "B",
+      "mnemonic": "New primitive: SNAKE. Picture this long, barbed shape slithering out of your trousers at the worst possible moment.",
+      "osl_id": "o0000463",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0077/o0000463/index.html"
+      ],
+      "source_refs": [
+        "turn805255147search3"
+      ],
+      "verified_meaning": "muš[snake]N, 675 attestations",
+      "rare_or_alternate": false,
+      "kind": "single_character",
+      "codepoints": [
+        "U+12232"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN MUSH"
+      ],
+      "caveat": "Selected attested value; the sign has other readings.",
+      "verified": true,
+      "order": 184,
+      "section": 19,
+      "section_title": "Enclosures with things trapped inside",
+      "prerequisites": [],
+      "component_keywords": {},
+      "verification_status": "verified",
+      "entry_type": "single_sign",
+      "additional_notes": "",
+      "display_note": ""
+    },
+    {
+      "sign_name": "LAGAB×MUŠ",
+      "glyph": "𒇚",
+      "keyword": "RAVENOUS HUNGER",
+      "selected_reading": "muššagana",
+      "components": [
+        "LAGAB",
+        "MUŠ"
+      ],
+      "component_keywords": {
+        "LAGAB": "ENCLOSURE",
+        "MUŠ": "SNAKE"
+      },
+      "construction_type": "G",
+      "kind": "single_character",
+      "rare_or_alternate": true,
+      "mnemonic": "A SNAKE trapped inside the ENCLOSURE has eaten everything, including its own furniture. Now its ravenous hunger is your problem.",
+      "osl_id": "o0001830",
+      "codepoints": [
+        "U+121DA"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN LAGAB TIMES MUSH"
+      ],
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0076/o0001830/",
+        "https://oracc.museum.upenn.edu/dcclt/signlists/Q000153",
+        "https://oracc.museum.upenn.edu/epsd2/earlylit/cbd/sux/summaries.html"
+      ],
+      "source_refs": [
+        "turn702287226search15",
+        "turn746113979search17",
+        "turn746113979search20"
+      ],
+      "evidence": "Ancient Ea 01 lexical entry 124 explicitly glosses muššagana, written LAGAB×MUŠ, as ravenous hunger (hunger of the wolf). Source is DCCLT, not speculative English decomposition. ePSD2 earlylit glossary independently gives muššagana: hunger pangs, ravenous hunger (1×).",
+      "verification_status": "verified",
+      "caveat": "The linking story is a modern mnemonic, not an etymology.",
+      "order": 185,
+      "section": 19,
+      "section_title": "Enclosures with things trapped inside",
+      "prerequisites": [
+        15,
+        184
+      ],
+      "entry_type": "single_sign",
+      "additional_notes": "Ancient Ea 01 lexical entry 124 explicitly glosses muššagana, written LAGAB×MUŠ, as ravenous hunger (hunger of the wolf). Source is DCCLT, not speculative English decomposition. ePSD2 earlylit glossary independently gives muššagana: hunger pangs, ravenous hunger (1×).",
+      "display_note": ""
+    },
+    {
+      "sign_name": "LAGAB×(U.U.U)",
+      "glyph": "𒇧",
+      "keyword": "BLOW",
+      "selected_reading": "bul",
+      "components": [
+        "LAGAB",
+        "U"
+      ],
+      "component_keywords": {
+        "LAGAB": "ENCLOSURE",
+        "U": "TEN"
+      },
+      "construction_type": "G",
+      "kind": "single_character",
+      "rare_or_alternate": false,
+      "mnemonic": "Three HOLES inside ENCLOSURE. BLOW into all three like the world’s least dignified instrument; your cheeks balloon until you resemble a furious hamster.",
+      "osl_id": "o0001788",
+      "codepoints": [
+        "U+121E7"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN LAGAB TIMES U PLUS U PLUS U"
+      ],
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0076/o0001788/"
+      ],
+      "source_refs": [
+        "turn702287226search12"
+      ],
+      "evidence": "bul[blow]V/t (61×). U uses the HOLE alias established at WELL; graph contains three U signs.",
+      "verification_status": "verified",
+      "caveat": "The linking story is a modern mnemonic, not an etymology.",
+      "component_aliases": {
+        "U": "HOLE, already introduced in volume 1 at WELL; primary keyword remains TEN."
+      },
+      "order": 186,
+      "section": 19,
+      "section_title": "Enclosures with things trapped inside",
+      "prerequisites": [
+        15,
+        4
+      ],
+      "entry_type": "single_sign",
+      "additional_notes": "bul[blow]V/t (61×). U uses the HOLE alias established at WELL; graph contains three U signs.",
+      "display_note": ""
+    },
+    {
+      "sign_name": "LAGAB×LU",
+      "glyph": "𒇖",
+      "keyword": "BLADDER",
+      "selected_reading": "ellamkuš₂",
+      "components": [
+        "LAGAB",
+        "LU"
+      ],
+      "component_keywords": {
+        "LAGAB": "ENCLOSURE",
+        "LU": "SHEEP"
+      },
+      "construction_type": "G",
+      "kind": "single_character",
+      "rare_or_alternate": true,
+      "mnemonic": "A SHEEP inside an ENCLOSURE, desperately needing a piss. The whole enclosure swells into one enormous bladder.",
+      "osl_id": "o0001828",
+      "codepoints": [
+        "U+121D6"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN LAGAB TIMES LU"
+      ],
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0076/o0001828/"
+      ],
+      "source_refs": [
+        "turn309620831search0"
+      ],
+      "evidence": "ellamkuš[bladder]N (3×). LU is SHEEP, not LU₂ PERSON.",
+      "verification_status": "verified",
+      "caveat": "The linking story is a modern mnemonic, not an etymology.",
+      "order": 187,
+      "section": 19,
+      "section_title": "Enclosures with things trapped inside",
+      "prerequisites": [
+        15,
+        83
+      ],
+      "entry_type": "single_sign",
+      "additional_notes": "ellamkuš[bladder]N (3×). LU is SHEEP, not LU₂ PERSON.",
+      "display_note": ""
+    },
+    {
+      "sign_name": "4×LAGAB",
+      "glyph": "𒇫",
+      "keyword": "FRUIT",
+      "selected_reading": "gurun₄",
+      "components": [
+        "LAGAB"
+      ],
+      "component_keywords": {
+        "LAGAB": "ENCLOSURE"
+      },
+      "construction_type": "G",
+      "kind": "single_character",
+      "rare_or_alternate": true,
+      "mnemonic": "Four ENCLOSURES packed into a square. Every prisoner gets a cell; every seed gets a fruit. Imagine biting the fruit and hearing four tiny inmates scream.",
+      "osl_id": "o0000650",
+      "codepoints": [
+        "U+121EB"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN LAGAB SQUARED"
+      ],
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0076/o0000650/"
+      ],
+      "source_refs": [
+        "turn309620831search1"
+      ],
+      "evidence": "gurun[fruit]N (7×); graphic is four LAGAB signs, Unicode LAGAB SQUARED.",
+      "verification_status": "verified",
+      "caveat": "The linking story is a modern mnemonic, not an etymology.",
+      "order": 188,
+      "section": 19,
+      "section_title": "Enclosures with things trapped inside",
+      "prerequisites": [
+        15
+      ],
+      "entry_type": "single_sign",
+      "additional_notes": "gurun[fruit]N (7×); graphic is four LAGAB signs, Unicode LAGAB SQUARED.",
+      "display_note": ""
+    },
+    {
+      "sign_name": "URU",
+      "glyph": "𒌷",
+      "keyword": "CITY",
+      "selected_reading": "iri",
+      "components": [],
+      "mnemonic": "New primitive: CITY. Make the whole frame a cramped city block: everybody can hear everybody else having a shit.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0085/o0000582/"
+      ],
+      "source_refs": [
+        "turn827288144search23"
+      ],
+      "rare_or_alternate": false,
+      "construction_type": "B",
+      "kind": "single_character",
+      "osl_id": "o0000582",
+      "codepoints": [
+        "U+12337"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN URU"
+      ],
+      "caveat": "The linking story is a modern mnemonic, not an etymology.",
+      "verification_status": "verified",
+      "order": 189,
+      "section": 20,
+      "section_title": "Cities, parties, and scribes",
+      "prerequisites": [],
+      "component_keywords": {},
+      "entry_type": "single_sign",
+      "additional_notes": "",
+      "display_note": ""
+    },
+    {
+      "sign_name": "BAR",
+      "glyph": "𒁇",
+      "keyword": "OUTSIDE",
+      "selected_reading": "bar",
+      "components": [],
+      "mnemonic": "New primitive: OUTSIDE. Imagine the long stroke barging outside its little fence, stark naked and entirely unapologetic.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0066/o0000120/index.html"
+      ],
+      "source_refs": [
+        "turn723933116search5"
+      ],
+      "rare_or_alternate": false,
+      "construction_type": "B",
+      "kind": "single_character",
+      "osl_id": "o0000120",
+      "codepoints": [
+        "U+12047"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN BAR"
+      ],
+      "caveat": "The linking story is a modern mnemonic, not an etymology.",
+      "verification_status": "verified",
+      "order": 190,
+      "section": 20,
+      "section_title": "Cities, parties, and scribes",
+      "prerequisites": [],
+      "component_keywords": {},
+      "entry_type": "single_sign",
+      "additional_notes": "",
+      "display_note": ""
+    },
+    {
+      "sign_name": "URU×BAR",
+      "glyph": "𒌺",
+      "keyword": "ASSEMBLY",
+      "selected_reading": "unkin",
+      "components": [
+        "URU",
+        "BAR"
+      ],
+      "mnemonic": "OUTSIDE inside CITY: the citizens all come outside for the assembly. Every balcony has a shouting bastard on it.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0085/o0002555/"
+      ],
+      "source_refs": [
+        "turn723933116search4"
+      ],
+      "rare_or_alternate": false,
+      "construction_type": "G",
+      "kind": "single_character",
+      "osl_id": "o0002555",
+      "codepoints": [
+        "U+1233A"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN URU TIMES BAR"
+      ],
+      "caveat": "The linking story is a modern mnemonic, not an etymology.",
+      "verification_status": "verified",
+      "order": 191,
+      "section": 20,
+      "section_title": "Cities, parties, and scribes",
+      "prerequisites": [
+        189,
+        190
+      ],
+      "component_keywords": {
+        "URU": "CITY",
+        "BAR": "OUTSIDE"
+      },
+      "entry_type": "single_sign",
+      "additional_notes": "",
+      "display_note": ""
+    },
+    {
+      "sign_name": "URU×A",
+      "glyph": "𒌸",
+      "keyword": "FLOOD",
+      "selected_reading": "uru₁₈",
+      "components": [
+        "URU",
+        "A"
+      ],
+      "mnemonic": "WATER inside CITY. The flood has reached the mayor’s bedroom; his expensive mattress sails past with him still swearing on it.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0085/o0002553/"
+      ],
+      "source_refs": [
+        "turn720061923search1"
+      ],
+      "rare_or_alternate": true,
+      "construction_type": "G",
+      "kind": "single_character",
+      "osl_id": "o0002553",
+      "codepoints": [
+        "U+12338"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN URU TIMES A"
+      ],
+      "caveat": "The linking story is a modern mnemonic, not an etymology.",
+      "verification_status": "verified",
+      "order": 192,
+      "section": 20,
+      "section_title": "Cities, parties, and scribes",
+      "prerequisites": [
+        189,
+        5
+      ],
+      "component_keywords": {
+        "URU": "CITY",
+        "A": "WATER"
+      },
+      "entry_type": "single_sign",
+      "additional_notes": "",
+      "display_note": ""
+    },
+    {
+      "sign_name": "URU×GA",
+      "glyph": "𒌼",
+      "keyword": "CHURN",
+      "selected_reading": "šakir₃",
+      "components": [
+        "URU",
+        "GA"
+      ],
+      "mnemonic": "MILK inside CITY. Shake the entire city like a churn until butter clogs every alley and the residents skid naked through the streets.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0085/o0002563/"
+      ],
+      "source_refs": [
+        "turn892668260search2"
+      ],
+      "rare_or_alternate": false,
+      "construction_type": "G",
+      "kind": "single_character",
+      "osl_id": "o0002563",
+      "codepoints": [
+        "U+1233C"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN URU TIMES GA"
+      ],
+      "caveat": "The linking story is a modern mnemonic, not an etymology.",
+      "verification_status": "verified",
+      "order": 193,
+      "section": 20,
+      "section_title": "Cities, parties, and scribes",
+      "prerequisites": [
+        189,
+        88
+      ],
+      "component_keywords": {
+        "URU": "CITY",
+        "GA": "MILK"
+      },
+      "entry_type": "single_sign",
+      "additional_notes": "",
+      "display_note": ""
+    },
+    {
+      "sign_name": "URU×MIN",
+      "glyph": "𒍇",
+      "keyword": "STATION",
+      "selected_reading": "ŋišgal",
+      "components": [
+        "URU",
+        "MIN"
+      ],
+      "mnemonic": "TWO inside CITY: two impatient passengers planted at their station, arguing over which idiot has the tickets. Give each upright wedge one furious passenger.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0085/o0002572/index.html"
+      ],
+      "source_refs": [
+        "turn892668260search3"
+      ],
+      "rare_or_alternate": false,
+      "construction_type": "G",
+      "kind": "single_character",
+      "osl_id": "o0002572",
+      "codepoints": [
+        "U+12347"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN URU TIMES MIN"
+      ],
+      "caveat": "The linking story is a modern mnemonic, not an etymology.",
+      "verification_status": "verified",
+      "order": 194,
+      "section": 20,
+      "section_title": "Cities, parties, and scribes",
+      "prerequisites": [
+        189,
+        3
+      ],
+      "component_keywords": {
+        "URU": "CITY",
+        "MIN": "TWO"
+      },
+      "entry_type": "single_sign",
+      "additional_notes": "",
+      "display_note": ""
+    },
+    {
+      "sign_name": "URU×URUDA",
+      "glyph": "𒍎",
+      "keyword": "TABLE",
+      "selected_reading": "banšur",
+      "components": [
+        "URU",
+        "URUDA"
+      ],
+      "mnemonic": "COPPER inside CITY becomes a table big enough for everyone. The diners hammer the copper tabletop until the whole city has a headache.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0085/o0002578/"
+      ],
+      "source_refs": [
+        "turn723933116search3"
+      ],
+      "rare_or_alternate": false,
+      "construction_type": "G",
+      "kind": "single_character",
+      "osl_id": "o0002578",
+      "codepoints": [
+        "U+1234E"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN URU TIMES URUDA"
+      ],
+      "caveat": "The linking story is a modern mnemonic, not an etymology.",
+      "verification_status": "verified",
+      "order": 195,
+      "section": 20,
+      "section_title": "Cities, parties, and scribes",
+      "prerequisites": [
+        189,
+        152
+      ],
+      "component_keywords": {
+        "URU": "CITY",
+        "URUDA": "COPPER"
+      },
+      "entry_type": "single_sign",
+      "additional_notes": "",
+      "display_note": ""
+    },
+    {
+      "sign_name": "KASKAL",
+      "glyph": "𒆜",
+      "keyword": "JOURNEY",
+      "selected_reading": "kaskal",
+      "components": [],
+      "construction_type": "B",
+      "mnemonic": "New primitive: JOURNEY. These crossing tracks are every wrong turn on a road trip with someone yelling “I TOLD YOU!”",
+      "osl_id": "o0000275",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0075/o0000275/index.html"
+      ],
+      "source_refs": [
+        "turn805255147search1"
+      ],
+      "verified_meaning": "kaskal[way]N, 1362 attestations",
+      "rare_or_alternate": false,
+      "kind": "single_character",
+      "codepoints": [
+        "U+1219C"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN KASKAL"
+      ],
+      "caveat": "Selected attested value; the sign has other readings.",
+      "verified": true,
+      "order": 196,
+      "section": 20,
+      "section_title": "Cities, parties, and scribes",
+      "prerequisites": [],
+      "component_keywords": {},
+      "verification_status": "verified",
+      "entry_type": "single_sign",
+      "additional_notes": "",
+      "display_note": ""
+    },
+    {
+      "sign_name": "EZEN×A",
+      "glyph": "𒂢",
+      "keyword": "JOY",
+      "selected_reading": "asila₃",
+      "components": [
+        "EZEN",
+        "A"
+      ],
+      "component_keywords": {
+        "EZEN": "FESTIVAL",
+        "A": "WATER"
+      },
+      "construction_type": "G",
+      "kind": "single_character",
+      "rare_or_alternate": false,
+      "mnemonic": "WATER inside the FESTIVAL: someone turns the whole party into a naked splash fight. Everyone’s joy is immediate; the priest’s robes are ruined.",
+      "osl_id": "o0001102",
+      "codepoints": [
+        "U+120A2"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN EZEN TIMES A"
+      ],
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0069/o0001102/"
+      ],
+      "source_refs": [
+        "turn874182061search5"
+      ],
+      "evidence": "asila₃ = asilala[joy]N (10×), additional related spellings under asil₃.",
+      "verification_status": "verified",
+      "caveat": "The linking story is a modern mnemonic, not an etymology.",
+      "order": 197,
+      "section": 20,
+      "section_title": "Cities, parties, and scribes",
+      "prerequisites": [
+        93,
+        5
+      ],
+      "entry_type": "single_sign",
+      "additional_notes": "asila₃ = asilala[joy]N (10×), additional related spellings under asil₃.",
+      "display_note": ""
+    },
+    {
+      "sign_name": "EZEN×KASKAL",
+      "glyph": "𒂬",
+      "keyword": "PROTECTION",
+      "selected_reading": "ubara",
+      "components": [
+        "EZEN",
+        "KASKAL"
+      ],
+      "component_keywords": {
+        "EZEN": "FESTIVAL",
+        "KASKAL": "JOURNEY"
+      },
+      "construction_type": "G",
+      "kind": "single_character",
+      "rare_or_alternate": true,
+      "mnemonic": "A JOURNEY inside the FESTIVAL grounds. Your huge friend escorts you safely through the drunken crowd: personal protection with a beer belly.",
+      "osl_id": "o0001111",
+      "codepoints": [
+        "U+120AC"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN EZEN TIMES KASKAL"
+      ],
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0069/o0001111/"
+      ],
+      "source_refs": [
+        "turn874182061search0"
+      ],
+      "evidence": "ubara[protection]N (3×).",
+      "verification_status": "verified",
+      "caveat": "The linking story is a modern mnemonic, not an etymology.",
+      "order": 198,
+      "section": 20,
+      "section_title": "Cities, parties, and scribes",
+      "prerequisites": [
+        93,
+        196
+      ],
+      "entry_type": "single_sign",
+      "additional_notes": "ubara[protection]N (3×).",
+      "display_note": ""
+    },
+    {
+      "sign_name": "DUB.SAR",
+      "glyph": "𒁾𒊬",
+      "keyword": "SCRIBE",
+      "selected_reading": "dub-sar",
+      "components": [
+        "DUB",
+        "SAR"
+      ],
+      "construction_type": "G",
+      "mnemonic": "TABLET + GARDEN. The SCRIBE weeds a garden of clay tablets. SAR also really means WRITE: a tablet-writer, with filthy fingernails.",
+      "osl_id": null,
+      "sources": [
+        "https://oracc.museum.upenn.edu/epsd2/cbd/sux/o0026174.html"
+      ],
+      "source_refs": [
+        "turn637114338search0"
+      ],
+      "verified_meaning": "scribe",
+      "rare_or_alternate": false,
+      "kind": "sequence",
+      "codepoints": [
+        "U+1207E",
+        "U+122AC"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN DUB",
+        "CUNEIFORM SIGN SAR"
+      ],
+      "caveat": "A transparent written word in two signs, not one new cuneiform character.",
+      "verified": true,
+      "order": 199,
+      "section": 20,
+      "section_title": "Cities, parties, and scribes",
+      "prerequisites": [
+        95,
+        34
+      ],
+      "component_keywords": {
+        "DUB": "TABLET",
+        "SAR": "GARDEN"
+      },
+      "verification_status": "verified",
+      "entry_type": "word",
+      "additional_notes": "",
+      "display_note": ""
+    },
+    {
+      "sign_name": "E₂.GAL",
+      "glyph": "𒂍𒃲",
+      "keyword": "PALACE",
+      "selected_reading": "e₂-gal",
+      "components": [
+        "E₂",
+        "GAL"
+      ],
+      "construction_type": "G",
+      "mnemonic": "HOUSE + BIG. The king demands a house so BIG that he needs a guide to find the toilet. PALACE. The guide is on strike.",
+      "osl_id": null,
+      "sources": [
+        "https://oracc.museum.upenn.edu/epsd2/sux/o0026716"
+      ],
+      "source_refs": [
+        "turn637114338search2"
+      ],
+      "verified_meaning": "palace",
+      "rare_or_alternate": false,
+      "kind": "sequence",
+      "codepoints": [
+        "U+1208D",
+        "U+120F2"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN E2",
+        "CUNEIFORM SIGN GAL"
+      ],
+      "caveat": "A transparent written word in two signs, not one new cuneiform character.",
+      "verified": true,
+      "order": 200,
+      "section": 20,
+      "section_title": "Cities, parties, and scribes",
+      "prerequisites": [
+        92,
+        59
+      ],
+      "component_keywords": {
+        "E₂": "HOUSE",
+        "GAL": "BIG"
+      },
+      "verification_status": "verified",
+      "entry_type": "word",
+      "additional_notes": "",
+      "display_note": ""
+    }
+  ],
+  "reference_notes": [
+    "<b>LORDLY BEING, #141.</b> The recurring ME.EN cluster consists of ME = BEING (#43) and EN = LORD (#96). LORDLY BEING is an invented mnemonic nickname, not a translation of a Sumerian expression. It returns in TIARA, #155.",
+    "<b>BRISTLES, #120.</b> The added gunu hatching on HEAD gets a small, stable picture-name. The modifier @g describes a graphic alteration; BRISTLES is not an ancient reading.",
+    "<b>MIX / MIXING BOWL, #169.</b> HI keeps MIX as its keyword. Its recurring image is a MIXING BOWL. Each HI compound places the next ingredient inside the same bowl.",
+    "<b>TEN / HOLE, #4 and #17.</b> U remains TEN. The earlier WELL entry introduced HOLE as a specific component alias. PIT and BLOW reuse that picture in the LAGAB family; this does not make hole a general lexical meaning of U.",
+    "<b>SUN / WHITE, #9.</b> UD remains SUN. Its attested WHITE reading babbar appears in kug-babbar, SILVER. The form stays the same. GOLD uses GI, remembered as REED, with the reading sig₁₇ in kug-sig₁₇.",
+    "<b>GARDEN / WRITE, #34.</b> SAR remains GARDEN as a primitive. Its genuine WRITE value helps explain dub-sar, SCRIBE; no replacement card is needed.",
+    "<b>BREAD versus SEED FUNNEL.</b> GAR 𒃻 (#40) stays BREAD. NINDA₂ 𒉒 (#145) receives SEED FUNNEL, an attested ninda₂ value. Their similar names do not make them the same shape.",
+    "<b>Animal names.</b> BISON follows the dictionary gloss for alim, without asserting a precise modern zoological species. WILD BULL is an explicit dictionary sense of am. DUCK is the selected uz gloss; its ŠE.HU composition is encoded as one character.",
+    "<b>Station.</b> STATION renders the attested word ŋišgal. The impatient passengers in its story are a modern image; the entry does not assert the existence of ancient railway stations."
+  ],
+  "scope_paragraphs": [
+    "<b>A continuation, not a new numbering scheme.</b> These entries extend the earlier 100 with identical existing keywords, explicitly defined new primitives, and prerequisites that always point backward.",
+    "<b>A keyword is a handle.</b> Each sign can have more than one reading or meaning. This course selects one useful association for recalling its form; it does not equate one English word with the complete Sumerian lexical range.",
+    "<b>Graphic constructions and stories.</b> × means containment or conjunction, & stacks components, % crosses them, and a dot places them alongside each other. A dot can occur in the name of a single encoded sign: DUCK is the example here. Words such as SCRIBE and PALACE are explicitly marked as sequences.",
+    "<b>Rarity.</b> Uncommon or alternate refers to the selected spelling or reading, not necessarily to every use of the sign. These items are retained where component reuse makes them useful.",
+    "<b>Historical scope.</b> Normalized Unicode shapes are displayed in Noto Sans Cuneiform. They are a pedagogical cross-period selection. The stories do not claim to reconstruct the thoughts of ancient scribes.",
+    "<b>Checking an entry.</b> The short source link beside every keyword opens its OSL or ePSD2 record. The companion JSON preserves readings, codepoints, components, prerequisites, evidence notes, and source links."
+  ],
+  "general_sources": [
+    {
+      "title": "Oracc Sign List: sign forms, components and readings",
+      "url": "https://oracc.museum.upenn.edu/osl/signlist/overview/"
+    },
+    {
+      "title": "OSL machine-readable sign inventory (CC0)",
+      "url": "https://raw.githubusercontent.com/oracc/osl/master/00lib/osl.asl"
+    },
+    {
+      "title": "Electronic Pennsylvania Sumerian Dictionary, ePSD2",
+      "url": "https://oracc.museum.upenn.edu/epsd2/"
+    },
+    {
+      "title": "Unicode Technical Report 56: Unicode Cuneiform Sign Lists",
+      "url": "https://www.unicode.org/reports/tr56/"
+    },
+    {
+      "title": "Oracc ATF: graphical compound operators",
+      "url": "https://oracc.museum.upenn.edu/doc/help/editinginatf/primer/inlinetutorial/index.html"
+    },
+    {
+      "title": "DCCLT: ancient lexical evidence",
+      "url": "https://oracc.museum.upenn.edu/dcclt/signlists/"
+    }
+  ]
+}

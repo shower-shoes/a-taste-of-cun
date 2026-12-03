@@ -1,0 +1,3062 @@
+{
+  "title": "Remembering Sumerian: a Heisig-inspired ordering",
+  "version": "1.0",
+  "prepared_date": "2026-12-02",
+  "scope": "100 learning entries: reusable primitives, complex signs, and explicitly marked linear sign complexes. A curated foundation, not the complete Sumerian sign inventory.",
+  "visual_scope": "Normalized Unicode forms shown in Noto Sans Cuneiform. This is a cross-period pedagogical selection, not a claim that every shape and spelling coexisted in a single scribal school. Choose a period-specific model for handwriting.",
+  "method": "Learn a keyword and a form first. Reuse already learned components. Separate attested meanings from modern mnemonic explanations. Add readings and grammar in a second pass.",
+  "construction_types": {
+    "B": "Base primitive: selected attested value or explicitly truth-inspired nickname; no internal semantic derivation claimed.",
+    "H": "A semantic or historical relationship explicitly explained in the cited scholarly source; not a claim of universal palaeographic identity.",
+    "G": "Graphic construction and selected value verified; connecting story is a modern mnemonic.",
+    "P": "A component cues sound. Its English primitive keyword does not explain the compound etymologically."
+  },
+  "notation": {
+    "×": "component contained in or conjoined with a frame",
+    "%": "crossing",
+    "&": "one above the other",
+    "@": "opposing in LU₂@LU₂",
+    ".": "adjacent components; often a linear complex, though some combinations have a dedicated fused sign"
+  },
+  "notes": [
+    "Sign name, Unicode character name, selected Sumerian reading and English keyword are separate fields.",
+    "BREAD is GAR 𒃻, the sign used in EAT 𒅥; it is not Unicode NINDA2 𒉒.",
+    "MOTHER uses a deliberately invented cradle/star story; no mother-goddess etymology is asserted.",
+    "FEMALE WORKER does not mean that all geme₂ workers had one legal status.",
+    "A few uncommon spellings are retained because component reuse, not frequency, governs this course.",
+    "The same sign can have multiple readings. Learning 100 keywords is not equivalent to reading Sumerian texts."
+  ],
+  "general_sources": [
+    {
+      "title": "Daniel A. Foxvog, Introduction to Sumerian Grammar (2016), printed pp. 8-13",
+      "url": "https://cdli.earth/articles/cdlp/2.0.pdf"
+    },
+    {
+      "title": "Oracc Sign List",
+      "url": "https://oracc.museum.upenn.edu/osl/signlist/Overview/index.html"
+    },
+    {
+      "title": "DCCLT: Introduction to Cuneiform Sign Lists",
+      "url": "https://oracc.museum.upenn.edu/dcclt/signlists/signlists/"
+    },
+    {
+      "title": "Unicode Technical Report 56: Unicode Cuneiform Sign Lists",
+      "url": "https://www.unicode.org/reports/tr56/"
+    },
+    {
+      "title": "Unicode 17.0, chapter 11, section 11.1",
+      "url": "https://www.unicode.org/versions/Unicode17.0.0/core-spec/chapter-11/"
+    },
+    {
+      "title": "Oxford ETCSL: Cuneiform writing",
+      "url": "https://etcsl.orinst.ox.ac.uk/edition2/cuneiformwriting.php"
+    }
+  ],
+  "sections": [
+    {
+      "number": 1,
+      "first": 1,
+      "last": 14,
+      "title": "Wedges, water, sky and ground"
+    },
+    {
+      "number": 2,
+      "first": 15,
+      "last": 23,
+      "title": "Enclosures and the movement of water"
+    },
+    {
+      "number": 3,
+      "first": 24,
+      "last": 37,
+      "title": "Plants, fields and containers"
+    },
+    {
+      "number": 4,
+      "first": 38,
+      "last": 48,
+      "title": "Head, mouth and speech"
+    },
+    {
+      "number": 5,
+      "first": 49,
+      "last": 57,
+      "title": "Limbs, movement and strength"
+    },
+    {
+      "number": 6,
+      "first": 58,
+      "last": 65,
+      "title": "People, power and conflict"
+    },
+    {
+      "number": 7,
+      "first": 66,
+      "last": 75,
+      "title": "Women and the household"
+    },
+    {
+      "number": 8,
+      "first": 76,
+      "last": 86,
+      "title": "Animals and disappearance"
+    },
+    {
+      "number": 9,
+      "first": 87,
+      "last": 95,
+      "title": "Provisions, buildings and writing"
+    },
+    {
+      "number": 10,
+      "first": 96,
+      "last": 100,
+      "title": "Abstract roots for the next volume"
+    }
+  ],
+  "entries": [
+    {
+      "order": 1,
+      "section": 1,
+      "section_title": "Wedges, water, sky and ground",
+      "glyph": "𒀸",
+      "sign_name": "AŠ",
+      "keyword": "HORIZONTAL ONE",
+      "selected_reading": "aš",
+      "codepoints": [
+        "U+12038"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN ASH"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "One horizontal wedge; a real numerical value.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0065/o0000106/"
+      ],
+      "osl_id": "o0000106"
+    },
+    {
+      "order": 2,
+      "section": 1,
+      "section_title": "Wedges, water, sky and ground",
+      "glyph": "𒁹",
+      "sign_name": "DIŠ",
+      "keyword": "VERTICAL ONE",
+      "selected_reading": "diš",
+      "codepoints": [
+        "U+12079"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN DISH"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "One upright wedge; a real numerical value.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0068/o0000145/"
+      ],
+      "osl_id": "o0000145"
+    },
+    {
+      "order": 3,
+      "section": 1,
+      "section_title": "Wedges, water, sky and ground",
+      "glyph": "𒈫",
+      "sign_name": "MIN",
+      "keyword": "TWO",
+      "selected_reading": "min",
+      "codepoints": [
+        "U+1222B"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN MIN"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "DIŠ"
+      ],
+      "prerequisites": [
+        2
+      ],
+      "mnemonic": "Two upright one-wedges.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0077/o0000456/"
+      ],
+      "osl_id": "o0000456"
+    },
+    {
+      "order": 4,
+      "section": 1,
+      "section_title": "Wedges, water, sky and ground",
+      "glyph": "𒌋",
+      "sign_name": "U",
+      "keyword": "TEN",
+      "selected_reading": "u",
+      "codepoints": [
+        "U+1230B"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN U"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "The corner wedge used for ten. Add HOLE as a special component alias at WELL.",
+      "rare_or_alternate": false,
+      "caveat": "TEN is the first keyword. The HOLE alias is separately taught for WELL; numerical values otherwise depend on notation and context.",
+      "additional_notes": "Selected numeric value; other readings exist.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0085/o0000561/index.html"
+      ],
+      "osl_id": "o0000561"
+    },
+    {
+      "order": 5,
+      "section": 1,
+      "section_title": "Wedges, water, sky and ground",
+      "glyph": "𒀀",
+      "sign_name": "A",
+      "keyword": "WATER",
+      "selected_reading": "a",
+      "codepoints": [
+        "U+12000"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN A"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "New primitive: water.",
+      "rare_or_alternate": false,
+      "caveat": "Selected attested value, not the sign's only meaning.",
+      "additional_notes": "Also represents other words and phonetic values.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0065/o0000087/"
+      ],
+      "osl_id": "o0000087"
+    },
+    {
+      "order": 6,
+      "section": 1,
+      "section_title": "Wedges, water, sky and ground",
+      "glyph": "𒀭",
+      "sign_name": "AN",
+      "keyword": "SKY",
+      "selected_reading": "an",
+      "codepoints": [
+        "U+1202D"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN AN"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "New primitive: sky. Keep STAR for the compound below; DEITY is another real value of AN.",
+      "rare_or_alternate": false,
+      "caveat": "The same sign also writes diŋir, deity.",
+      "additional_notes": "Also diŋir, deity; also used as a divine determinative.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0065/o0000099/index.html"
+      ],
+      "osl_id": "o0000099"
+    },
+    {
+      "order": 7,
+      "section": 1,
+      "section_title": "Wedges, water, sky and ground",
+      "glyph": "𒀯",
+      "sign_name": "3×AN",
+      "keyword": "STAR",
+      "selected_reading": "mul",
+      "codepoints": [
+        "U+1202F"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN AN THREE TIMES"
+      ],
+      "kind": "single_character",
+      "construction_type": "H",
+      "components": [
+        "AN"
+      ],
+      "prerequisites": [
+        6
+      ],
+      "mnemonic": "Three SKY marks form the star sign.",
+      "rare_or_alternate": false,
+      "caveat": "Foxvog p.10 explicitly discusses tripling AN to produce mul, noting AN's early star drawing.",
+      "additional_notes": "",
+      "sources": [
+        "https://cdli.earth/articles/cdlp/2.0.pdf"
+      ],
+      "osl_id": null
+    },
+    {
+      "order": 8,
+      "section": 1,
+      "section_title": "Wedges, water, sky and ground",
+      "glyph": "𒀀𒀭",
+      "sign_name": "A.AN",
+      "keyword": "RAIN",
+      "selected_reading": "šeŋ₃",
+      "codepoints": [
+        "U+12000",
+        "U+1202D"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN A",
+        "CUNEIFORM SIGN AN"
+      ],
+      "kind": "sequence",
+      "construction_type": "H",
+      "components": [
+        "A",
+        "AN"
+      ],
+      "prerequisites": [
+        5,
+        6
+      ],
+      "mnemonic": "WATER + SKY.",
+      "rare_or_alternate": false,
+      "caveat": "Linear sign complex, encoded as two Unicode characters. Traditional reading šeĝ₃.",
+      "additional_notes": "",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0065/o0000655/index.html",
+        "https://cdli.earth/articles/cdlp/2.0.pdf"
+      ],
+      "osl_id": "o0000655"
+    },
+    {
+      "order": 9,
+      "section": 1,
+      "section_title": "Wedges, water, sky and ground",
+      "glyph": "𒌓",
+      "sign_name": "UD",
+      "keyword": "SUN",
+      "selected_reading": "ud",
+      "codepoints": [
+        "U+12313"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN UD"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "New primitive: sun. DAY is an actual related value used in MONTH.",
+      "rare_or_alternate": false,
+      "caveat": "Day, sun, white and other values coexist; this is one selected keyword.",
+      "additional_notes": "Also day, conventionally transliterated u₄; babbar, white, is another reading.",
+      "sources": [
+        "https://oracc2.museum.upenn.edu/osl/signlist/l0085/o0000565/"
+      ],
+      "osl_id": "o0000565"
+    },
+    {
+      "order": 10,
+      "section": 1,
+      "section_title": "Wedges, water, sky and ground",
+      "glyph": "𒌗",
+      "sign_name": "UD×(U.U.U)",
+      "keyword": "MONTH",
+      "selected_reading": "iti / itud",
+      "codepoints": [
+        "U+12317"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN UD TIMES U PLUS U PLUS U"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "UD",
+        "U"
+      ],
+      "prerequisites": [
+        9,
+        4
+      ],
+      "mnemonic": "DAY containing three TENS: remember a schematic thirty-day month.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "Also moon; iti/itud are conventional readings. Graphic composition contains UD and three U signs.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0085/o0002520/index.html"
+      ],
+      "osl_id": "o0002520"
+    },
+    {
+      "order": 11,
+      "section": 1,
+      "section_title": "Wedges, water, sky and ground",
+      "glyph": "𒌓𒌓",
+      "sign_name": "UD.UD",
+      "keyword": "BRIGHT",
+      "selected_reading": "dadag",
+      "codepoints": [
+        "U+12313",
+        "U+12313"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN UD",
+        "CUNEIFORM SIGN UD"
+      ],
+      "kind": "sequence",
+      "construction_type": "G",
+      "components": [
+        "UD"
+      ],
+      "prerequisites": [
+        9
+      ],
+      "mnemonic": "Doubled SUN: dazzling light.",
+      "rare_or_alternate": false,
+      "caveat": "Also babbar₂, white. UD alone already has white/bright readings; repetition is not a universal meaning-building rule.",
+      "additional_notes": "",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0085/o0002512/index.html"
+      ],
+      "osl_id": "o0002512"
+    },
+    {
+      "order": 12,
+      "section": 1,
+      "section_title": "Wedges, water, sky and ground",
+      "glyph": "𒈪",
+      "sign_name": "MI",
+      "keyword": "NIGHT",
+      "selected_reading": "ŋi₆",
+      "codepoints": [
+        "U+1222A"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN MI"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "New primitive: night; darkness is a related value.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "Also written ĝi₆; black and dark are other readings of this same form.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0077/o0000455/index.html"
+      ],
+      "osl_id": "o0000455"
+    },
+    {
+      "order": 13,
+      "section": 1,
+      "section_title": "Wedges, water, sky and ground",
+      "glyph": "𒆠",
+      "sign_name": "KI",
+      "keyword": "EARTH",
+      "selected_reading": "ki",
+      "codepoints": [
+        "U+121A0"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN KI"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "New primitive: earth/place.",
+      "rare_or_alternate": false,
+      "caveat": "Selected attested value; earth is also an appropriate semantic association.",
+      "additional_notes": "Also earth/ground; place is the selected mnemonic keyword.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0075/o0000279/index.html"
+      ],
+      "osl_id": "o0000279"
+    },
+    {
+      "order": 14,
+      "section": 1,
+      "section_title": "Wedges, water, sky and ground",
+      "glyph": "𒆳",
+      "sign_name": "KUR",
+      "keyword": "MOUNTAIN",
+      "selected_reading": "kur",
+      "codepoints": [
+        "U+121B3"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN KUR"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "New primitive: mountain; foreign land is a real further association.",
+      "rare_or_alternate": false,
+      "caveat": "Do not assume repeated KUR signs have the new sign meaning mountain range.",
+      "additional_notes": "Selected lexical value; the sign has additional readings and uses.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0075/o0000294/index.html"
+      ],
+      "osl_id": "o0000294"
+    },
+    {
+      "order": 15,
+      "section": 2,
+      "section_title": "Enclosures and the movement of water",
+      "glyph": "𒆸",
+      "sign_name": "LAGAB",
+      "keyword": "ENCLOSURE",
+      "selected_reading": "niŋin₂",
+      "codepoints": [
+        "U+121B8"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN LAGAB"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "A frame primitive, grounded in niŋin₂, encircle. The reading lagab itself means block.",
+      "rare_or_alternate": false,
+      "caveat": "niŋin₂ genuinely means encircle; the sign-name reading lagab means block. Ring is a mnemonic noun, not an exhaustive gloss.",
+      "additional_notes": "",
+      "sources": [
+        "https://build-oracc.museum.upenn.edu/osl/signlist/l0076/o0000306/"
+      ],
+      "osl_id": "o0000306"
+    },
+    {
+      "order": 16,
+      "section": 2,
+      "section_title": "Enclosures and the movement of water",
+      "glyph": "𒆹",
+      "sign_name": "LAGAB×A",
+      "keyword": "MARSH",
+      "selected_reading": "sug / ambar",
+      "codepoints": [
+        "U+121B9"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN LAGAB TIMES A"
+      ],
+      "kind": "single_character",
+      "construction_type": "H",
+      "components": [
+        "LAGAB",
+        "A"
+      ],
+      "prerequisites": [
+        15,
+        5
+      ],
+      "mnemonic": "WATER enclosed in low ground.",
+      "rare_or_alternate": false,
+      "caveat": "Foxvog uses NIĜIN for the encircled-area frame. OSL also lists abbar as a reading; ambar is the traditional selected value.",
+      "additional_notes": "",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0076/o0001800/",
+        "https://cdli.earth/articles/cdlp/2.0.pdf"
+      ],
+      "osl_id": "o0001800"
+    },
+    {
+      "order": 17,
+      "section": 2,
+      "section_title": "Enclosures and the movement of water",
+      "glyph": "𒇥",
+      "sign_name": "LAGAB×U",
+      "keyword": "WELL",
+      "selected_reading": "pu₂",
+      "codepoints": [
+        "U+121E5"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN LAGAB TIMES U"
+      ],
+      "kind": "single_character",
+      "construction_type": "H",
+      "components": [
+        "LAGAB",
+        "U"
+      ],
+      "prerequisites": [
+        15,
+        4
+      ],
+      "mnemonic": "An enclosed HOLE. Here use the hole component alias of U, not a claim that ten means hole.",
+      "rare_or_alternate": false,
+      "caveat": "Foxvog describes NIĜIN×BÙR as enclosure plus hole. OSL calls the inserted graph U: do not imply every U/TEN graph means hole.",
+      "additional_notes": "",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0076/o0001838/index.html",
+        "https://cdli.earth/articles/cdlp/2.0.pdf"
+      ],
+      "osl_id": "o0001838"
+    },
+    {
+      "order": 18,
+      "section": 2,
+      "section_title": "Enclosures and the movement of water",
+      "glyph": "𒅎",
+      "sign_name": "IM",
+      "keyword": "WIND",
+      "selected_reading": "tumu",
+      "codepoints": [
+        "U+1214E"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN IM"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "New primitive: wind, read tumu. CLAY, read im, is another real value of this sign.",
+      "rare_or_alternate": false,
+      "caveat": "IM also genuinely writes im, clay; do not invent an etymology to unite the senses.",
+      "additional_notes": "Other readings/uses include im, rain, and tumu, wind.",
+      "sources": [
+        "https://build-oracc.museum.upenn.edu/osl/signlist/l0073/o0000254/"
+      ],
+      "osl_id": "o0000254"
+    },
+    {
+      "order": 19,
+      "section": 2,
+      "section_title": "Enclosures and the movement of water",
+      "glyph": "𒅐",
+      "sign_name": "IM%IM",
+      "keyword": "STORM",
+      "selected_reading": "dalhamun₆",
+      "codepoints": [
+        "U+12150"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN IM CROSSING IM"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "IM"
+      ],
+      "prerequisites": [
+        18
+      ],
+      "mnemonic": "Crossed WINDS collide.",
+      "rare_or_alternate": true,
+      "caveat": "Uncommon or alternate writing, deliberately included for its compositional value. Rare alternate writing: OSL gives five corpus attestations for dalhamun₆, with additional rainstorm values. Story is modern.",
+      "additional_notes": "",
+      "sources": [
+        "https://build-oracc.museum.upenn.edu/osl/signlist/l0073/o0001529/"
+      ],
+      "osl_id": "o0001529"
+    },
+    {
+      "order": 20,
+      "section": 2,
+      "section_title": "Enclosures and the movement of water",
+      "glyph": "𒇌",
+      "sign_name": "LAGAB×IM",
+      "keyword": "BELLOWS",
+      "selected_reading": "bun",
+      "codepoints": [
+        "U+121CC"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN LAGAB TIMES IM"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "LAGAB",
+        "IM"
+      ],
+      "prerequisites": [
+        15,
+        18
+      ],
+      "mnemonic": "WIND held in an ENCLOSURE.",
+      "rare_or_alternate": true,
+      "caveat": "Uncommon or alternate writing, deliberately included for its compositional value. Rare alternate: bun bellows five attestations; duruna₂ oven seven and dilim₃ oven six. Choose BELLOWS or OVEN as one front keyword. Stories are modern.",
+      "additional_notes": "",
+      "sources": [
+        "https://build.oracc.org/osl/signlist/l0076/o0001818/"
+      ],
+      "osl_id": "o0001818"
+    },
+    {
+      "order": 21,
+      "section": 2,
+      "section_title": "Enclosures and the movement of water",
+      "glyph": "𒄬",
+      "sign_name": "HAL",
+      "keyword": "DIVIDE",
+      "selected_reading": "hal",
+      "codepoints": [
+        "U+1212C"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN HAL"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "New primitive: divide.",
+      "rare_or_alternate": false,
+      "caveat": "Selected attested value; HAL also writes basket and pot.",
+      "additional_notes": "",
+      "sources": [
+        "https://oracc2.museum.upenn.edu/osl/signlist/l0072/o0000236/"
+      ],
+      "osl_id": "o0000236"
+    },
+    {
+      "order": 22,
+      "section": 2,
+      "section_title": "Enclosures and the movement of water",
+      "glyph": "𒇉",
+      "sign_name": "LAGAB×HAL",
+      "keyword": "DEEP WATERS",
+      "selected_reading": "engur",
+      "codepoints": [
+        "U+121C9"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN LAGAB TIMES HAL"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "LAGAB",
+        "HAL"
+      ],
+      "prerequisites": [
+        15,
+        21
+      ],
+      "mnemonic": "A divided enclosure beneath the ground, holding the deep waters. The story is invented.",
+      "rare_or_alternate": false,
+      "caveat": "More arbitrary modern mnemonic. engur waters and id₃ river are verified. The ancient Ea lexical list glosses engur as cosmic underground water.",
+      "additional_notes": "",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0076/o0001814/index.html"
+      ],
+      "osl_id": "o0001814"
+    },
+    {
+      "order": 23,
+      "section": 2,
+      "section_title": "Enclosures and the movement of water",
+      "glyph": "𒀀𒇉",
+      "sign_name": "A.LAGAB×HAL",
+      "keyword": "RIVER",
+      "selected_reading": "id₂",
+      "codepoints": [
+        "U+12000",
+        "U+121C9"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN A",
+        "CUNEIFORM SIGN LAGAB TIMES HAL"
+      ],
+      "kind": "sequence",
+      "construction_type": "G",
+      "components": [
+        "A",
+        "LAGAB×HAL"
+      ],
+      "prerequisites": [
+        5,
+        22
+      ],
+      "mnemonic": "WATER flowing from the DEEP WATERS.",
+      "rare_or_alternate": false,
+      "caveat": "Linear compound encoded as two characters; common spelling. The flow story is a modern mnemonic.",
+      "additional_notes": "",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0065/o0000697/index.html"
+      ],
+      "osl_id": "o0000697"
+    },
+    {
+      "order": 24,
+      "section": 3,
+      "section_title": "Plants, fields and containers",
+      "glyph": "𒄀",
+      "sign_name": "GI",
+      "keyword": "REED",
+      "selected_reading": "gi",
+      "codepoints": [
+        "U+12100"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN GI"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "New primitive: reed.",
+      "rare_or_alternate": false,
+      "caveat": "Selected attested value.",
+      "additional_notes": "Selected lexical meaning.",
+      "sources": [
+        "https://build-oracc.museum.upenn.edu/osl/signlist/l0071/o0000210/"
+      ],
+      "osl_id": "o0000210"
+    },
+    {
+      "order": 25,
+      "section": 3,
+      "section_title": "Plants, fields and containers",
+      "glyph": "𒄃",
+      "sign_name": "GI%GI",
+      "keyword": "CROSS",
+      "selected_reading": "gilim",
+      "codepoints": [
+        "U+12103"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN GI CROSSING GI"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "GI"
+      ],
+      "prerequisites": [
+        24
+      ],
+      "mnemonic": "Two REEDS cross and intertwine.",
+      "rare_or_alternate": false,
+      "caveat": "Also writes gilim, rope. Composition and values verified; the story is modern.",
+      "additional_notes": "",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0071/o0001335/"
+      ],
+      "osl_id": "o0001335"
+    },
+    {
+      "order": 26,
+      "section": 3,
+      "section_title": "Plants, fields and containers",
+      "glyph": "𒄑",
+      "sign_name": "GIŠ",
+      "keyword": "TREE",
+      "selected_reading": "ŋeš",
+      "codepoints": [
+        "U+12111"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN GISH"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "New primitive: tree/wood. It also serves as a classifier for wooden things.",
+      "rare_or_alternate": false,
+      "caveat": "Do not import Chinese tree-plus-tree arithmetic: crossed GIŠ does not simply mean forest.",
+      "additional_notes": "Also conventionally transliterated ĝeš; wood/tree domain.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0071/o0000217/index.html"
+      ],
+      "osl_id": "o0000217"
+    },
+    {
+      "order": 27,
+      "section": 3,
+      "section_title": "Plants, fields and containers",
+      "glyph": "𒉺",
+      "sign_name": "PA",
+      "keyword": "BRANCH",
+      "selected_reading": "pa",
+      "codepoints": [
+        "U+1227A"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN PA"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "New primitive: branch.",
+      "rare_or_alternate": false,
+      "caveat": "The same sign writes ŋidru, scepter, and ugula, overseer, among other values.",
+      "additional_notes": "",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0080/o0000497/index.html"
+      ],
+      "osl_id": "o0000497"
+    },
+    {
+      "order": 28,
+      "section": 3,
+      "section_title": "Plants, fields and containers",
+      "glyph": "𒊺",
+      "sign_name": "ŠE",
+      "keyword": "BARLEY",
+      "selected_reading": "še",
+      "codepoints": [
+        "U+122BA"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN SHE"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "New primitive: barley.",
+      "rare_or_alternate": false,
+      "caveat": "Selected attested value.",
+      "additional_notes": "Selected lexical meaning.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0352/o0002831/index.html"
+      ],
+      "osl_id": "o0002831"
+    },
+    {
+      "order": 29,
+      "section": 3,
+      "section_title": "Plants, fields and containers",
+      "glyph": "𒉺𒊺",
+      "sign_name": "PA.ŠE",
+      "keyword": "STALK",
+      "selected_reading": "isin",
+      "codepoints": [
+        "U+1227A",
+        "U+122BA"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN PA",
+        "CUNEIFORM SIGN SHE"
+      ],
+      "kind": "sequence",
+      "construction_type": "G",
+      "components": [
+        "PA",
+        "ŠE"
+      ],
+      "prerequisites": [
+        27,
+        28
+      ],
+      "mnemonic": "The BRANCH carrying the BARLEY.",
+      "rare_or_alternate": false,
+      "caveat": "Linear compound; OSL gives 29 attestations. Story is modern.",
+      "additional_notes": "",
+      "sources": [
+        "https://oracc2.museum.upenn.edu/osl/signlist/l0080/o0002214/"
+      ],
+      "osl_id": "o0002214"
+    },
+    {
+      "order": 30,
+      "section": 3,
+      "section_title": "Plants, fields and containers",
+      "glyph": "𒌑",
+      "sign_name": "U₂",
+      "keyword": "GRASS",
+      "selected_reading": "u₂",
+      "codepoints": [
+        "U+12311"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN U2"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "New primitive: grass/herb. Keep it distinct from U, TEN.",
+      "rare_or_alternate": false,
+      "caveat": "U₂ differs from U, the ten sign.",
+      "additional_notes": "Grass is the selected lexical value; also used as a plant determinative.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0085/o0000599/"
+      ],
+      "osl_id": "o0000599"
+    },
+    {
+      "order": 31,
+      "section": 3,
+      "section_title": "Plants, fields and containers",
+      "glyph": "𒃷",
+      "sign_name": "GAN₂",
+      "keyword": "FIELD",
+      "selected_reading": "gana₂",
+      "codepoints": [
+        "U+120F7"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN GAN2"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "New primitive: field.",
+      "rare_or_alternate": false,
+      "caveat": "Also writes ašag, field; distinguish its slanted and crossed forms.",
+      "additional_notes": "Also ašag, field, and iku, an area unit.",
+      "sources": [
+        "https://build-oracc.museum.upenn.edu/osl/signlist/l0071/o0000199/"
+      ],
+      "osl_id": "o0000199"
+    },
+    {
+      "order": 32,
+      "section": 3,
+      "section_title": "Plants, fields and containers",
+      "glyph": "𒃺",
+      "sign_name": "GAN₂%GAN₂",
+      "keyword": "CULTIVATION",
+      "selected_reading": "alal₄",
+      "codepoints": [
+        "U+120FA"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN GAN2 CROSSING GAN2"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "GAN₂"
+      ],
+      "prerequisites": [
+        31
+      ],
+      "mnemonic": "Crossed FIELDS: worked farmland. An uncommon alternate writing.",
+      "rare_or_alternate": true,
+      "caveat": "Uncommon or alternate writing, deliberately included for its compositional value. Rare alternate: five corpus attestations for alal₄. A mnemonic, not proof of the sign's origin.",
+      "additional_notes": "",
+      "sources": [
+        "https://build-oracc.museum.upenn.edu/osl/signlist/l0071/o0001216/"
+      ],
+      "osl_id": "o0001216"
+    },
+    {
+      "order": 33,
+      "section": 3,
+      "section_title": "Plants, fields and containers",
+      "glyph": "𒀳",
+      "sign_name": "APIN",
+      "keyword": "PLOW",
+      "selected_reading": "apin",
+      "codepoints": [
+        "U+12033"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN APIN"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "New primitive: plow.",
+      "rare_or_alternate": false,
+      "caveat": "Selected attested value.",
+      "additional_notes": "The same sign is also read engar, farmer, and uru₄, sow.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0065/o0000102/index.html"
+      ],
+      "osl_id": "o0000102"
+    },
+    {
+      "order": 34,
+      "section": 3,
+      "section_title": "Plants, fields and containers",
+      "glyph": "𒊬",
+      "sign_name": "SAR",
+      "keyword": "GARDEN",
+      "selected_reading": "sar",
+      "codepoints": [
+        "U+122AC"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN SAR"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "New primitive: garden. WRITE is another actual value of the same sign.",
+      "rare_or_alternate": false,
+      "caveat": "This sign itself also writes kiri₆, orchard; no invented tree-plus-tree derivation needed.",
+      "additional_notes": "Also sar, write; mu₂, grow; kiri₆, orchard. One form, several values.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0083/o0000524/index.html"
+      ],
+      "osl_id": "o0000524"
+    },
+    {
+      "order": 35,
+      "section": 3,
+      "section_title": "Plants, fields and containers",
+      "glyph": "𒂷",
+      "sign_name": "GA₂",
+      "keyword": "BASKET",
+      "selected_reading": "bisaŋ",
+      "codepoints": [
+        "U+120B7"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN GA2"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "New frame primitive: basket/container, grounded in the bisaŋ value.",
+      "rare_or_alternate": false,
+      "caveat": "The same sign also writes ŋa₂, house. Container is a mnemonic generalization.",
+      "additional_notes": "",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0071/o0000206/"
+      ],
+      "osl_id": "o0000206"
+    },
+    {
+      "order": 36,
+      "section": 3,
+      "section_title": "Plants, fields and containers",
+      "glyph": "𒃥",
+      "sign_name": "GA₂×ŠE",
+      "keyword": "STOREHOUSE",
+      "selected_reading": "arah₃",
+      "codepoints": [
+        "U+120E5"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN GA2 TIMES SHE"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "GA₂",
+        "ŠE"
+      ],
+      "prerequisites": [
+        35,
+        28
+      ],
+      "mnemonic": "BARLEY stored inside a BASKET-like container.",
+      "rare_or_alternate": true,
+      "caveat": "Uncommon or alternate writing, deliberately included for its compositional value. Also arah₃, storehouse. Uncommon alternate values: esaŋ₂ fifteen attestations, arah₃ four. Story is modern.",
+      "additional_notes": "",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0071/o0001330/"
+      ],
+      "osl_id": "o0001330"
+    },
+    {
+      "order": 37,
+      "section": 3,
+      "section_title": "Plants, fields and containers",
+      "glyph": "𒃍",
+      "sign_name": "GA₂×GI",
+      "keyword": "REED BASKET",
+      "selected_reading": "gurdub",
+      "codepoints": [
+        "U+120CD"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN GA2 TIMES GI"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "GA₂",
+        "GI"
+      ],
+      "prerequisites": [
+        35,
+        24
+      ],
+      "mnemonic": "REED inside BASKET. The lexical gloss is basket; REED BASKET is our mnemonic refinement.",
+      "rare_or_alternate": false,
+      "caveat": "Source gloss: basket. REED BASKET is a mnemonic refinement, not an independently established material specification.",
+      "additional_notes": "",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0071/o0001305/index.html"
+      ],
+      "osl_id": "o0001305"
+    },
+    {
+      "order": 38,
+      "section": 4,
+      "section_title": "Head, mouth and speech",
+      "glyph": "𒊕",
+      "sign_name": "SAG",
+      "keyword": "HEAD",
+      "selected_reading": "saŋ",
+      "codepoints": [
+        "U+12295"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN SAG"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "New primitive: head.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "Also conventionally transliterated sag.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0083/o0000518/index.html"
+      ],
+      "osl_id": "o0000518"
+    },
+    {
+      "order": 39,
+      "section": 4,
+      "section_title": "Head, mouth and speech",
+      "glyph": "𒅗",
+      "sign_name": "KA",
+      "keyword": "MOUTH",
+      "selected_reading": "ka",
+      "codepoints": [
+        "U+12157"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN KA"
+      ],
+      "kind": "single_character",
+      "construction_type": "H",
+      "components": [
+        "SAG"
+      ],
+      "prerequisites": [
+        38
+      ],
+      "mnemonic": "Historically, marks identify the mouth area of HEAD. Learn KA as its own settled shape.",
+      "rare_or_alternate": false,
+      "caveat": "Historical head-to-mouth marking is not an instruction to substitute the distinct modern sign SAG@g.",
+      "additional_notes": "Other readings include inim, word; dug₄, speak; gu₃, voice; zu₂, tooth; kiri₃, nose.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0075/o0000260/index.html",
+        "https://cdli.earth/articles/cdlp/2.0.pdf"
+      ],
+      "osl_id": "o0000260"
+    },
+    {
+      "order": 40,
+      "section": 4,
+      "section_title": "Head, mouth and speech",
+      "glyph": "𒃻",
+      "sign_name": "GAR",
+      "keyword": "BREAD",
+      "selected_reading": "ninda",
+      "codepoints": [
+        "U+120FB"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN GAR"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "The ninda BREAD sign. Its Unicode name is GAR, not NINDA2.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "Also ŋar, place, and niŋ₂/nig₂, thing. This is the usual bread sign; Unicode NINDA2 is a different form.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0071/o0000202/index.html"
+      ],
+      "osl_id": "o0000202"
+    },
+    {
+      "order": 41,
+      "section": 4,
+      "section_title": "Head, mouth and speech",
+      "glyph": "𒅥",
+      "sign_name": "KA×GAR",
+      "keyword": "EAT",
+      "selected_reading": "gu₇",
+      "codepoints": [
+        "U+12165"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN KA TIMES GAR"
+      ],
+      "kind": "single_character",
+      "construction_type": "H",
+      "components": [
+        "KA",
+        "GAR"
+      ],
+      "prerequisites": [
+        39,
+        40
+      ],
+      "mnemonic": "BREAD inside MOUTH.",
+      "rare_or_alternate": false,
+      "caveat": "Traditional KA×NINDA refers to GAR 𒃻 with ninda value, not Unicode NINDA₂ 𒉒. Foxvog explicitly explains the semantic combination.",
+      "additional_notes": "",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0075/o0001627/",
+        "https://cdli.earth/articles/cdlp/2.0.pdf"
+      ],
+      "osl_id": "o0001627"
+    },
+    {
+      "order": 42,
+      "section": 4,
+      "section_title": "Head, mouth and speech",
+      "glyph": "𒅘",
+      "sign_name": "KA×A",
+      "keyword": "DRINK",
+      "selected_reading": "naŋ (also written nag / naĝ)",
+      "codepoints": [
+        "U+12158"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN KA TIMES A"
+      ],
+      "kind": "single_character",
+      "construction_type": "H",
+      "components": [
+        "KA",
+        "A"
+      ],
+      "prerequisites": [
+        39,
+        5
+      ],
+      "mnemonic": "WATER inside MOUTH.",
+      "rare_or_alternate": false,
+      "caveat": "Traditional transliteration naĝ/nag. Foxvog explicitly presents this semantic combination.",
+      "additional_notes": "",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0075/o0001611/index.html",
+        "https://cdli.earth/articles/cdlp/2.0.pdf"
+      ],
+      "osl_id": "o0001611"
+    },
+    {
+      "order": 43,
+      "section": 4,
+      "section_title": "Head, mouth and speech",
+      "glyph": "𒈨",
+      "sign_name": "ME",
+      "keyword": "BEING",
+      "selected_reading": "me",
+      "codepoints": [
+        "U+12228"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN ME"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "New primitive: being/be, selected from real me values. Its sound is used in the next sign.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "Ancient lexical equations attest me, Being, and me, be; do not assume one English word exhausts the noun.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0077/o0000453/index.html"
+      ],
+      "osl_id": "o0000453"
+    },
+    {
+      "order": 44,
+      "section": 4,
+      "section_title": "Head, mouth and speech",
+      "glyph": "𒅴",
+      "sign_name": "KA×ME",
+      "keyword": "TONGUE",
+      "selected_reading": "eme",
+      "codepoints": [
+        "U+12174"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN KA TIMES ME"
+      ],
+      "kind": "single_character",
+      "construction_type": "P",
+      "components": [
+        "KA",
+        "ME"
+      ],
+      "prerequisites": [
+        39,
+        43
+      ],
+      "mnemonic": "MOUTH + the sound me, pointing to eme.",
+      "rare_or_alternate": false,
+      "caveat": "Foxvog identifies ME here as a phonetic component. Do not present mouth plus divine powers as historical etymology.",
+      "additional_notes": "",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0075/o0001648/",
+        "https://cdli.earth/articles/cdlp/2.0.pdf"
+      ],
+      "osl_id": "o0001648"
+    },
+    {
+      "order": 45,
+      "section": 4,
+      "section_title": "Head, mouth and speech",
+      "glyph": "𒉣",
+      "sign_name": "NUN",
+      "keyword": "PRINCE",
+      "selected_reading": "nun",
+      "codepoints": [
+        "U+12263"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN NUN"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "New primitive: prince. Its sound is used in the next sign.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0078/o0000488/"
+      ],
+      "osl_id": "o0000488"
+    },
+    {
+      "order": 46,
+      "section": 4,
+      "section_title": "Head, mouth and speech",
+      "glyph": "𒅻",
+      "sign_name": "KA×NUN",
+      "keyword": "LIP",
+      "selected_reading": "nundum",
+      "codepoints": [
+        "U+1217B"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN KA TIMES NUN"
+      ],
+      "kind": "single_character",
+      "construction_type": "P",
+      "components": [
+        "KA",
+        "NUN"
+      ],
+      "prerequisites": [
+        39,
+        45
+      ],
+      "mnemonic": "MOUTH + the sound nun, pointing to nundum.",
+      "rare_or_alternate": false,
+      "caveat": "Foxvog identifies NUN here as a phonetic component, irrespective of the standalone PRINCE keyword.",
+      "additional_notes": "",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0075/o0001651/",
+        "https://cdli.earth/articles/cdlp/2.0.pdf"
+      ],
+      "osl_id": "o0001651"
+    },
+    {
+      "order": 47,
+      "section": 4,
+      "section_title": "Head, mouth and speech",
+      "glyph": "𒅆",
+      "sign_name": "IGI",
+      "keyword": "EYE",
+      "selected_reading": "igi",
+      "codepoints": [
+        "U+12146"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN IGI"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "New primitive: eye; face is another real value.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "Face is another lexical meaning.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0073/o0000247/index.html"
+      ],
+      "osl_id": "o0000247"
+    },
+    {
+      "order": 48,
+      "section": 4,
+      "section_title": "Head, mouth and speech",
+      "glyph": "𒀅",
+      "sign_name": "A×IGI",
+      "keyword": "TEARS",
+      "selected_reading": "ir₆",
+      "codepoints": [
+        "U+12005"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN A TIMES IGI"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "A",
+        "IGI"
+      ],
+      "prerequisites": [
+        5,
+        47
+      ],
+      "mnemonic": "EYE in WATER: eye-water. An uncommon alternate writing.",
+      "rare_or_alternate": true,
+      "caveat": "Uncommon or alternate writing, deliberately included for its compositional value. Rare alternate spelling: ir₆ one attestation, šeš₃ weep three, isiš₃ tears two. Introduce IGI before this entry.",
+      "additional_notes": "",
+      "sources": [
+        "https://build-oracc.museum.upenn.edu/osl/signlist/l0065/o0000849/index.html"
+      ],
+      "osl_id": "o0000849"
+    },
+    {
+      "order": 49,
+      "section": 5,
+      "section_title": "Limbs, movement and strength",
+      "glyph": "𒁕",
+      "sign_name": "DA",
+      "keyword": "SIDE",
+      "selected_reading": "da",
+      "codepoints": [
+        "U+12055"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN DA"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "New primitive: side. Foxvog describes the early picture as shoulder, arm and hand.",
+      "rare_or_alternate": false,
+      "caveat": "OSL gives da = dag[side]; Foxvog p.10 uses the side drawing to explain A₂.",
+      "additional_notes": "",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0068/o0000132/index.html"
+      ],
+      "osl_id": "o0000132"
+    },
+    {
+      "order": 50,
+      "section": 5,
+      "section_title": "Limbs, movement and strength",
+      "glyph": "𒀉",
+      "sign_name": "A₂",
+      "keyword": "ARM",
+      "selected_reading": "a₂",
+      "codepoints": [
+        "U+12009"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN A2"
+      ],
+      "kind": "single_character",
+      "construction_type": "H",
+      "components": [
+        "DA"
+      ],
+      "prerequisites": [
+        49
+      ],
+      "mnemonic": "Historically, hatch the arm area of SIDE. This is not A, WATER.",
+      "rare_or_alternate": false,
+      "caveat": "Foxvog p.10 describes DA to A₂ through arm-specific hatching; selected arm value is not exhaustive.",
+      "additional_notes": "Distinct sign from A, water.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0065/o0000112/index.html",
+        "https://cdli.earth/articles/cdlp/2.0.pdf"
+      ],
+      "osl_id": "o0000112"
+    },
+    {
+      "order": 51,
+      "section": 5,
+      "section_title": "Limbs, movement and strength",
+      "glyph": "𒋗",
+      "sign_name": "ŠU",
+      "keyword": "HAND",
+      "selected_reading": "šu",
+      "codepoints": [
+        "U+122D7"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN SHU"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "New primitive: hand.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "Selected lexical meaning.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0352/o0002845/index.html"
+      ],
+      "osl_id": "o0002845"
+    },
+    {
+      "order": 52,
+      "section": 5,
+      "section_title": "Limbs, movement and strength",
+      "glyph": "𒆃",
+      "sign_name": "KA×ŠU",
+      "keyword": "PRAYER",
+      "selected_reading": "šud₃",
+      "codepoints": [
+        "U+12183"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN KA TIMES SHU"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "KA",
+        "ŠU"
+      ],
+      "prerequisites": [
+        39,
+        51
+      ],
+      "mnemonic": "A HAND at the MOUTH in prayer. The gesture is our mnemonic.",
+      "rare_or_alternate": false,
+      "caveat": "Graph and prayer reading verified; hand-at-mouth historical gesture is not established by this source. Story is mnemonic.",
+      "additional_notes": "",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0075/o0001676/index.html"
+      ],
+      "osl_id": "o0001676"
+    },
+    {
+      "order": 53,
+      "section": 5,
+      "section_title": "Limbs, movement and strength",
+      "glyph": "𒄊",
+      "sign_name": "GIR₃",
+      "keyword": "FOOT",
+      "selected_reading": "ŋiri₃",
+      "codepoints": [
+        "U+1210A"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN GIR3"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "New primitive: foot.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "Also conventionally transliterated ĝiri₃.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0071/o0000215/index.html"
+      ],
+      "osl_id": "o0000215"
+    },
+    {
+      "order": 54,
+      "section": 5,
+      "section_title": "Limbs, movement and strength",
+      "glyph": "𒁺",
+      "sign_name": "DU",
+      "keyword": "GO",
+      "selected_reading": "du",
+      "codepoints": [
+        "U+1207A"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN DU"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "New primitive: go. Standing and carrying readings belong to this same shape.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "The same sign also has gub, stand, and ŋen, go.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0068/o0000149/index.html"
+      ],
+      "osl_id": "o0000149"
+    },
+    {
+      "order": 55,
+      "section": 5,
+      "section_title": "Limbs, movement and strength",
+      "glyph": "𒁻",
+      "sign_name": "DU&DU",
+      "keyword": "GO (PLURAL)",
+      "selected_reading": "su₈(b)",
+      "codepoints": [
+        "U+1207B"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN DU OVER DU"
+      ],
+      "kind": "single_character",
+      "construction_type": "H",
+      "components": [
+        "DU"
+      ],
+      "prerequisites": [
+        54
+      ],
+      "mnemonic": "One GO above another: a plural stem of go, su₈(b), not a noun meaning two journeys.",
+      "rare_or_alternate": false,
+      "caveat": "A plural verb stem, not a general noun meaning journeys. Foxvog p.10 explicitly explains the doubled form.",
+      "additional_notes": "",
+      "sources": [
+        "https://oracc2.museum.upenn.edu/osl/signlist/selpages/h002722.html",
+        "https://cdli.earth/articles/cdlp/2.0.pdf"
+      ],
+      "osl_id": "o0000989"
+    },
+    {
+      "order": 56,
+      "section": 5,
+      "section_title": "Limbs, movement and strength",
+      "glyph": "𒆗",
+      "sign_name": "KAL",
+      "keyword": "STRONG",
+      "selected_reading": "kalag",
+      "codepoints": [
+        "U+12197"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN KAL"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "New primitive: strong.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "Selected verbal/adjectival meaning.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0075/o0000270/index.html"
+      ],
+      "osl_id": "o0000270"
+    },
+    {
+      "order": 57,
+      "section": 5,
+      "section_title": "Limbs, movement and strength",
+      "glyph": "𒀉𒆗",
+      "sign_name": "A₂.KAL",
+      "keyword": "STRENGTH",
+      "selected_reading": "usu",
+      "codepoints": [
+        "U+12009",
+        "U+12197"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN A2",
+        "CUNEIFORM SIGN KAL"
+      ],
+      "kind": "sequence",
+      "construction_type": "H",
+      "components": [
+        "A₂",
+        "KAL"
+      ],
+      "prerequisites": [
+        50,
+        56
+      ],
+      "mnemonic": "ARM + STRONG, read usu as a compound logogram.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "Foxvog, printed p. 13: compound logogram A₂.KALAG, read usu.",
+      "sources": [
+        "https://cdli.earth/articles/cdlp/2.0.pdf"
+      ],
+      "osl_id": null
+    },
+    {
+      "order": 58,
+      "section": 6,
+      "section_title": "People, power and conflict",
+      "glyph": "𒇽",
+      "sign_name": "LU₂",
+      "keyword": "PERSON",
+      "selected_reading": "lu₂",
+      "codepoints": [
+        "U+121FD"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN LU2"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "New primitive: person. Keep it distinct from LU, SHEEP.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "Distinct from LU, whose common Sumerian reading udu means sheep.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0076/o0000439/index.html"
+      ],
+      "osl_id": "o0000439"
+    },
+    {
+      "order": 59,
+      "section": 6,
+      "section_title": "People, power and conflict",
+      "glyph": "𒃲",
+      "sign_name": "GAL",
+      "keyword": "BIG",
+      "selected_reading": "gal",
+      "codepoints": [
+        "U+120F2"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN GAL"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "New primitive: big.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "Selected verbal/adjectival meaning.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0071/o0000194/index.html"
+      ],
+      "osl_id": "o0000194"
+    },
+    {
+      "order": 60,
+      "section": 6,
+      "section_title": "People, power and conflict",
+      "glyph": "𒈗",
+      "sign_name": "LUGAL",
+      "keyword": "KING",
+      "selected_reading": "lugal",
+      "codepoints": [
+        "U+12217"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN LUGAL"
+      ],
+      "kind": "single_character",
+      "construction_type": "H",
+      "components": [
+        "GAL",
+        "LU₂"
+      ],
+      "prerequisites": [
+        59,
+        58
+      ],
+      "mnemonic": "BIG + PERSON, fused into a ligature. Graphic order is not the spoken order.",
+      "rare_or_alternate": false,
+      "caveat": "Foxvog p.8 identifies GAL+LÚ as the ligature. Graphic order can differ from pronunciation order.",
+      "additional_notes": "An independent encoded sign; place after its selected curriculum components rather than treating as an elementary root.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0076/o0000434/index.html",
+        "https://cdli.earth/articles/cdlp/2.0.pdf"
+      ],
+      "osl_id": "o0000434"
+    },
+    {
+      "order": 61,
+      "section": 6,
+      "section_title": "People, power and conflict",
+      "glyph": "𒁁",
+      "sign_name": "BAD",
+      "keyword": "OPEN",
+      "selected_reading": "bad",
+      "codepoints": [
+        "U+12041"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN BAD"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "New primitive: open. Its bad sound will also help with CITY WALL.",
+      "rare_or_alternate": false,
+      "caveat": "Selected attested reading. Do not treat OPEN as the semantic contribution in every compound.",
+      "additional_notes": "",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0066/o0000114/index.html"
+      ],
+      "osl_id": "o0000114"
+    },
+    {
+      "order": 62,
+      "section": 6,
+      "section_title": "People, power and conflict",
+      "glyph": "𒇿",
+      "sign_name": "LU₂×BAD",
+      "keyword": "CORPSE",
+      "selected_reading": "adda",
+      "codepoints": [
+        "U+121FF"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN LU2 TIMES BAD"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "LU₂",
+        "BAD"
+      ],
+      "prerequisites": [
+        58,
+        61
+      ],
+      "mnemonic": "An OPENed-up PERSON: a modern dissection-table story, not an asserted ancient etymology.",
+      "rare_or_alternate": false,
+      "caveat": "Graph and corpse reading verified. The open-and-lifeless story uses the selected OPEN primitive and is invented, not historical etymology.",
+      "additional_notes": "",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0076/o0001967/"
+      ],
+      "osl_id": "o0001967"
+    },
+    {
+      "order": 63,
+      "section": 6,
+      "section_title": "People, power and conflict",
+      "glyph": "𒈓",
+      "sign_name": "LU₂@LU₂",
+      "keyword": "CONFLICT",
+      "selected_reading": "inbir",
+      "codepoints": [
+        "U+12213"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN LU2 OPPOSING LU2"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "LU₂"
+      ],
+      "prerequisites": [
+        58
+      ],
+      "mnemonic": "Two PEOPLE facing in opposition.",
+      "rare_or_alternate": false,
+      "caveat": "OSL also gives adamin contest. Select one keyword; opposing-people story is a graphic mnemonic, not a demonstrated original etymology.",
+      "additional_notes": "",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0076/o0001953/"
+      ],
+      "osl_id": "o0001953"
+    },
+    {
+      "order": 64,
+      "section": 6,
+      "section_title": "People, power and conflict",
+      "glyph": "𒉈",
+      "sign_name": "NE",
+      "keyword": "FIRE",
+      "selected_reading": "izi",
+      "codepoints": [
+        "U+12248"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN NE"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "New primitive: fire, read izi.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "NE is the sign name; izi is the selected reading.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0078/o0000477/index.html"
+      ],
+      "osl_id": "o0000477"
+    },
+    {
+      "order": 65,
+      "section": 6,
+      "section_title": "People, power and conflict",
+      "glyph": "𒈌",
+      "sign_name": "LU₂×NE",
+      "keyword": "COMBAT",
+      "selected_reading": "du₁₄",
+      "codepoints": [
+        "U+1220C"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN LU2 TIMES NE"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "LU₂",
+        "NE"
+      ],
+      "prerequisites": [
+        58,
+        64
+      ],
+      "mnemonic": "A PERSON with FIRE inside: ready to fight.",
+      "rare_or_alternate": false,
+      "caveat": "Graph and combat reading verified; the person/fire connection is explicitly a modern mnemonic.",
+      "additional_notes": "",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0076/o0001981/index.html"
+      ],
+      "osl_id": "o0001981"
+    },
+    {
+      "order": 66,
+      "section": 7,
+      "section_title": "Women and the household",
+      "glyph": "𒊩",
+      "sign_name": "SAL",
+      "keyword": "WOMAN",
+      "selected_reading": "munus",
+      "codepoints": [
+        "U+122A9"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN SAL"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "New primitive: woman, read munus. Use FEMALE in animal compounds.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "SAL is the sign name; munus is the selected reading. sal, thin, is another value.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0083/o0000522/index.html"
+      ],
+      "osl_id": "o0000522"
+    },
+    {
+      "order": 67,
+      "section": 7,
+      "section_title": "Women and the household",
+      "glyph": "𒌆",
+      "sign_name": "TUG₂",
+      "keyword": "CLOTH",
+      "selected_reading": "tug₂",
+      "codepoints": [
+        "U+12306"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN TUG2"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "New primitive: cloth/garment.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "Textile/garment is the selected lexical domain.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0084/o0000557/index.html"
+      ],
+      "osl_id": "o0000557"
+    },
+    {
+      "order": 68,
+      "section": 7,
+      "section_title": "Women and the household",
+      "glyph": "𒎏",
+      "sign_name": "SAL.TUG₂",
+      "keyword": "LADY",
+      "selected_reading": "nin",
+      "codepoints": [
+        "U+1238F"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN NIN"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "SAL",
+        "TUG₂"
+      ],
+      "prerequisites": [
+        66,
+        67
+      ],
+      "mnemonic": "A WOMAN in ceremonial CLOTH. Verified parts; invented robe story.",
+      "rare_or_alternate": false,
+      "caveat": "Graph and lady value verified. Robe story is a mnemonic; not a proven origin. A single encoded sign despite the component-style sign name.",
+      "additional_notes": "",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0083/o0002323/index.html"
+      ],
+      "osl_id": "o0002323"
+    },
+    {
+      "order": 69,
+      "section": 7,
+      "section_title": "Women and the household",
+      "glyph": "𒆪",
+      "sign_name": "KU",
+      "keyword": "SIT",
+      "selected_reading": "tuš",
+      "codepoints": [
+        "U+121AA"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN KU"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "New primitive: sit, read tuš. This is KU, not the different precious-metal sign KU₃.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0075/o0000289/index.html"
+      ],
+      "osl_id": "o0000289"
+    },
+    {
+      "order": 70,
+      "section": 7,
+      "section_title": "Women and the household",
+      "glyph": "𒎐",
+      "sign_name": "SAL.KU",
+      "keyword": "SISTER",
+      "selected_reading": "nin₉",
+      "codepoints": [
+        "U+12390"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN NIN9"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "SAL",
+        "KU"
+      ],
+      "prerequisites": [
+        66,
+        69
+      ],
+      "mnemonic": "The WOMAN who SITs beside you: your sister. A memory story only.",
+      "rare_or_alternate": false,
+      "caveat": "Graph and sister value verified. Seated-sister story is invented from KU's tuš/SIT keyword. Distinguish from NIN=SAL.TUG₂.",
+      "additional_notes": "",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0083/o0002305/index.html"
+      ],
+      "osl_id": "o0002305"
+    },
+    {
+      "order": 71,
+      "section": 7,
+      "section_title": "Women and the household",
+      "glyph": "𒊩𒆳",
+      "sign_name": "SAL.KUR",
+      "keyword": "FEMALE WORKER",
+      "selected_reading": "geme₂",
+      "codepoints": [
+        "U+122A9",
+        "U+121B3"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN SAL",
+        "CUNEIFORM SIGN KUR"
+      ],
+      "kind": "sequence",
+      "construction_type": "G",
+      "components": [
+        "SAL",
+        "KUR"
+      ],
+      "prerequisites": [
+        66,
+        14
+      ],
+      "mnemonic": "WOMAN + MOUNTAIN/foreign land. Worker/servant/slave varies with context; the keyword makes no universal claim about legal status.",
+      "rare_or_alternate": false,
+      "caveat": "Linear complex. Female worker, servant, and slave are attested senses; do not assume every occurrence denotes an enslaved person. Mountain/foreign-land explanation is traditional, not universal proof.",
+      "additional_notes": "",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0083/o0002304/index.html"
+      ],
+      "osl_id": "o0002304"
+    },
+    {
+      "order": 72,
+      "section": 7,
+      "section_title": "Women and the household",
+      "glyph": "𒂼",
+      "sign_name": "GA₂×AN",
+      "keyword": "MOTHER",
+      "selected_reading": "ama",
+      "codepoints": [
+        "U+120BC"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN GA2 TIMES AN"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "GA₂",
+        "AN"
+      ],
+      "prerequisites": [
+        35,
+        6
+      ],
+      "mnemonic": "A little SKY tucked into a BASKET cradle. A deliberate mnemonic; no mother-goddess etymology is claimed.",
+      "rare_or_alternate": false,
+      "caveat": "The later MOTHER reading and components are secure. The cradle/star story is modern; historical origin is not established by the decomposition.",
+      "additional_notes": "",
+      "sources": [
+        "https://oracc.museum.upenn.edu/epsd2/signlist/l0071/o0001286/index.html"
+      ],
+      "osl_id": "o0001286"
+    },
+    {
+      "order": 73,
+      "section": 7,
+      "section_title": "Women and the household",
+      "glyph": "𒃣",
+      "sign_name": "GA₂×SAL",
+      "keyword": "WOMB",
+      "selected_reading": "arhuš",
+      "codepoints": [
+        "U+120E3"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN GA2 TIMES SAL"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "GA₂",
+        "SAL"
+      ],
+      "prerequisites": [
+        35,
+        66
+      ],
+      "mnemonic": "The WOMAN-containing BASKET/chamber.",
+      "rare_or_alternate": false,
+      "caveat": "Requires SAL first. Also ama₅ chamber/household. Composition and values verified; mnemonic is not a proven origin.",
+      "additional_notes": "",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0071/o0001322/"
+      ],
+      "osl_id": "o0001322"
+    },
+    {
+      "order": 74,
+      "section": 7,
+      "section_title": "Women and the household",
+      "glyph": "𒌉",
+      "sign_name": "TUR",
+      "keyword": "CHILD",
+      "selected_reading": "dumu",
+      "codepoints": [
+        "U+12309"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN TUR"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "Read dumu for child. SMALL, read tur, is another value of the same sign.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "The same sign is also read tur, small; do not count DUMU and TUR as separate form cards.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0084/o0000560/index.html"
+      ],
+      "osl_id": "o0000560"
+    },
+    {
+      "order": 75,
+      "section": 7,
+      "section_title": "Women and the household",
+      "glyph": "𒁮",
+      "sign_name": "DAM",
+      "keyword": "SPOUSE",
+      "selected_reading": "dam",
+      "codepoints": [
+        "U+1206E"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN DAM"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "New primitive: spouse; not restricted to wife.",
+      "rare_or_alternate": false,
+      "caveat": "Do not force it into the SAL family or restrict it to wife.",
+      "additional_notes": "",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0068/o0000134/index.html"
+      ],
+      "osl_id": "o0000134"
+    },
+    {
+      "order": 76,
+      "section": 8,
+      "section_title": "Animals and disappearance",
+      "glyph": "𒌨",
+      "sign_name": "UR",
+      "keyword": "DOG",
+      "selected_reading": "ur",
+      "codepoints": [
+        "U+12328"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN UR"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "New primitive: dog.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "Selected lexical meaning.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0085/o0000576/index.html"
+      ],
+      "osl_id": "o0000576"
+    },
+    {
+      "order": 77,
+      "section": 8,
+      "section_title": "Animals and disappearance",
+      "glyph": "𒊩𒌨",
+      "sign_name": "SAL.UR",
+      "keyword": "FEMALE DOG",
+      "selected_reading": "nig",
+      "codepoints": [
+        "U+122A9",
+        "U+12328"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN SAL",
+        "CUNEIFORM SIGN UR"
+      ],
+      "kind": "sequence",
+      "construction_type": "H",
+      "components": [
+        "SAL",
+        "UR"
+      ],
+      "prerequisites": [
+        66,
+        76
+      ],
+      "mnemonic": "FEMALE + DOG.",
+      "rare_or_alternate": false,
+      "caveat": "Linear sign complex; Foxvog p.11 explicitly explains it as a semantic combination.",
+      "additional_notes": "",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0083/o0002327/index.html",
+        "https://cdli.earth/articles/cdlp/2.0.pdf"
+      ],
+      "osl_id": "o0002327"
+    },
+    {
+      "order": 78,
+      "section": 8,
+      "section_title": "Animals and disappearance",
+      "glyph": "𒀲",
+      "sign_name": "ANŠE",
+      "keyword": "DONKEY",
+      "selected_reading": "anše",
+      "codepoints": [
+        "U+12032"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN ANSHE"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "New primitive: donkey.",
+      "rare_or_alternate": false,
+      "caveat": "Broader equid use also occurs; donkey is the selected concrete keyword.",
+      "additional_notes": "",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0065/o0000101/index.html"
+      ],
+      "osl_id": "o0000101"
+    },
+    {
+      "order": 79,
+      "section": 8,
+      "section_title": "Animals and disappearance",
+      "glyph": "𒊩𒀲",
+      "sign_name": "SAL.ANŠE",
+      "keyword": "FEMALE DONKEY",
+      "selected_reading": "eme₃",
+      "codepoints": [
+        "U+122A9",
+        "U+12032"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN SAL",
+        "CUNEIFORM SIGN ANSHE"
+      ],
+      "kind": "sequence",
+      "construction_type": "G",
+      "components": [
+        "SAL",
+        "ANŠE"
+      ],
+      "prerequisites": [
+        66,
+        78
+      ],
+      "mnemonic": "FEMALE + DONKEY.",
+      "rare_or_alternate": false,
+      "caveat": "Linear sign complex. Animal sex specification is also explicitly discussed in ISAC animal-classification scholarship.",
+      "additional_notes": "",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0083/o0002295/index.html"
+      ],
+      "osl_id": "o0002295"
+    },
+    {
+      "order": 80,
+      "section": 8,
+      "section_title": "Animals and disappearance",
+      "glyph": "𒄩",
+      "sign_name": "HA",
+      "keyword": "FISH",
+      "selected_reading": "ku₆",
+      "codepoints": [
+        "U+12129"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN HA"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "New primitive: fish, read ku₆. Unicode calls the sign HA.",
+      "rare_or_alternate": false,
+      "caveat": "HA is the sign name; ku₆ is the selected reading for fish.",
+      "additional_notes": "HA is the sign name; ku₆ is the selected Sumerian reading.",
+      "sources": [
+        "https://build-oracc.museum.upenn.edu/osl/signlist/l0072/o0000232/"
+      ],
+      "osl_id": "o0000232"
+    },
+    {
+      "order": 81,
+      "section": 8,
+      "section_title": "Animals and disappearance",
+      "glyph": "𒀄",
+      "sign_name": "A×HA",
+      "keyword": "DISAPPEAR",
+      "selected_reading": "zah₃",
+      "codepoints": [
+        "U+12004"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN A TIMES HA"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "A",
+        "HA"
+      ],
+      "prerequisites": [
+        5,
+        80
+      ],
+      "mnemonic": "A FISH vanishes into WATER.",
+      "rare_or_alternate": false,
+      "caveat": "Graphic composition and disappear reading verified; story is a modern mnemonic, not a proven historical etymology.",
+      "additional_notes": "",
+      "sources": [
+        "https://oracc2.museum.upenn.edu/osl/signlist/l0065/o0000848/index.html"
+      ],
+      "osl_id": "o0000848"
+    },
+    {
+      "order": 82,
+      "section": 8,
+      "section_title": "Animals and disappearance",
+      "glyph": "𒄷",
+      "sign_name": "HU",
+      "keyword": "BIRD",
+      "selected_reading": "mušen",
+      "codepoints": [
+        "U+12137"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN HU"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "New primitive: bird, read mušen. Unicode calls the sign HU.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "HU is the sign name; mušen is the selected reading.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0072/o0000239/index.html"
+      ],
+      "osl_id": "o0000239"
+    },
+    {
+      "order": 83,
+      "section": 8,
+      "section_title": "Animals and disappearance",
+      "glyph": "𒇻",
+      "sign_name": "LU",
+      "keyword": "SHEEP",
+      "selected_reading": "udu",
+      "codepoints": [
+        "U+121FB"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN LU"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "New primitive: sheep, read udu. Distinct from LU₂, PERSON.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "Distinct from LU₂, person.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0076/o0000433/index.html"
+      ],
+      "osl_id": "o0000433"
+    },
+    {
+      "order": 84,
+      "section": 8,
+      "section_title": "Animals and disappearance",
+      "glyph": "𒄞",
+      "sign_name": "GUD",
+      "keyword": "OX",
+      "selected_reading": "gud",
+      "codepoints": [
+        "U+1211E"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN GUD"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "New primitive: ox/bull, often transliterated gu₄.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "Also conventionally transliterated gu₄.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0071/o0000222/index.html"
+      ],
+      "osl_id": "o0000222"
+    },
+    {
+      "order": 85,
+      "section": 8,
+      "section_title": "Animals and disappearance",
+      "glyph": "𒈧",
+      "sign_name": "MAŠ₂",
+      "keyword": "GOAT",
+      "selected_reading": "maš₂",
+      "codepoints": [
+        "U+12227"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN MASH2"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "New primitive: goat.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "Also maš₂, interest.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0077/o0000451/index.html"
+      ],
+      "osl_id": "o0000451"
+    },
+    {
+      "order": 86,
+      "section": 8,
+      "section_title": "Animals and disappearance",
+      "glyph": "𒂄",
+      "sign_name": "DUN",
+      "keyword": "PIG",
+      "selected_reading": "šah₂",
+      "codepoints": [
+        "U+12084"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN DUN"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "New primitive: pig, read šah₂. DUN also has a dig value.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "Also dun, dig. Distinct from ŠUBUR.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0068/o0000158/index.html"
+      ],
+      "osl_id": "o0000158"
+    },
+    {
+      "order": 87,
+      "section": 9,
+      "section_title": "Provisions, buildings and writing",
+      "glyph": "𒂁",
+      "sign_name": "DUG",
+      "keyword": "POT",
+      "selected_reading": "dug",
+      "codepoints": [
+        "U+12081"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN DUG"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "New primitive: pot.",
+      "rare_or_alternate": false,
+      "caveat": "Selected attested value.",
+      "additional_notes": "A vessel; dug₄, speak, belongs to a different usual sign, KA.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0068/o0000155/"
+      ],
+      "osl_id": "o0000155"
+    },
+    {
+      "order": 88,
+      "section": 9,
+      "section_title": "Provisions, buildings and writing",
+      "glyph": "𒂵",
+      "sign_name": "GA",
+      "keyword": "MILK",
+      "selected_reading": "ga",
+      "codepoints": [
+        "U+120B5"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN GA"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "New primitive: milk. Different from GA₂, BASKET.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "Selected lexical meaning.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0071/o0000187/index.html"
+      ],
+      "osl_id": "o0000187"
+    },
+    {
+      "order": 89,
+      "section": 9,
+      "section_title": "Provisions, buildings and writing",
+      "glyph": "𒁉",
+      "sign_name": "BI",
+      "keyword": "BEER",
+      "selected_reading": "kaš",
+      "codepoints": [
+        "U+12049"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN BI"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "New primitive: beer, read kaš.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "BI is the sign name; kaš is the selected Sumerian reading.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0066/o0000122/index.html"
+      ],
+      "osl_id": "o0000122"
+    },
+    {
+      "order": 90,
+      "section": 9,
+      "section_title": "Provisions, buildings and writing",
+      "glyph": "𒉌",
+      "sign_name": "NI",
+      "keyword": "OIL",
+      "selected_reading": "i₃",
+      "codepoints": [
+        "U+1224C"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN NI"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "New primitive: oil, read i₃. Unicode calls the sign NI.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "NI is the sign name; i₃ is the selected reading. This is not Unicode I.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0078/o0000479/index.html"
+      ],
+      "osl_id": "o0000479"
+    },
+    {
+      "order": 91,
+      "section": 9,
+      "section_title": "Provisions, buildings and writing",
+      "glyph": "𒋢",
+      "sign_name": "SU",
+      "keyword": "SKIN",
+      "selected_reading": "kuš",
+      "codepoints": [
+        "U+122E2"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN SU"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "New primitive: skin, read kuš; su is also associated with flesh/body.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "The reading su can mean flesh; kuš, skin, is the selected reading.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0083/o0000531/index.html"
+      ],
+      "osl_id": "o0000531"
+    },
+    {
+      "order": 92,
+      "section": 9,
+      "section_title": "Provisions, buildings and writing",
+      "glyph": "𒂍",
+      "sign_name": "E₂",
+      "keyword": "HOUSE",
+      "selected_reading": "e₂",
+      "codepoints": [
+        "U+1208D"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN E2"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "New primitive: house.",
+      "rare_or_alternate": false,
+      "caveat": "Selected attested value.",
+      "additional_notes": "The house/temple semantic domain.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0069/o0000180/index.html"
+      ],
+      "osl_id": "o0000180"
+    },
+    {
+      "order": 93,
+      "section": 9,
+      "section_title": "Provisions, buildings and writing",
+      "glyph": "𒂡",
+      "sign_name": "EZEN",
+      "keyword": "FESTIVAL",
+      "selected_reading": "ezem",
+      "codepoints": [
+        "U+120A1"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN EZEN"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "New primitive: festival. Its enclosure-like frame is used in CITY WALL.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0069/o0000177/index.html"
+      ],
+      "osl_id": "o0000177"
+    },
+    {
+      "order": 94,
+      "section": 9,
+      "section_title": "Provisions, buildings and writing",
+      "glyph": "𒂦",
+      "sign_name": "EZEN×BAD",
+      "keyword": "CITY WALL",
+      "selected_reading": "bad₃",
+      "codepoints": [
+        "U+120A6"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN EZEN TIMES BAD"
+      ],
+      "kind": "single_character",
+      "construction_type": "P",
+      "components": [
+        "EZEN",
+        "BAD"
+      ],
+      "prerequisites": [
+        93,
+        61
+      ],
+      "mnemonic": "An enclosure frame + the sound bad, pointing to bad₃. Not festival + open as a semantic equation.",
+      "rare_or_alternate": false,
+      "caveat": "Foxvog explicitly identifies BAD as phonetic here. The standalone EZEN keyword FESTIVAL and BAD keyword OPEN do not explain the historical meaning.",
+      "additional_notes": "",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0069/o0001104/index.html",
+        "https://cdli.earth/articles/cdlp/2.0.pdf"
+      ],
+      "osl_id": "o0001104"
+    },
+    {
+      "order": 95,
+      "section": 9,
+      "section_title": "Provisions, buildings and writing",
+      "glyph": "𒁾",
+      "sign_name": "DUB",
+      "keyword": "TABLET",
+      "selected_reading": "dub",
+      "codepoints": [
+        "U+1207E"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN DUB"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "New primitive: tablet. With SAR in its WRITE value, this unlocks dub-sar, scribe.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "Also kišib₃, seal.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0068/o0000153/index.html"
+      ],
+      "osl_id": "o0000153"
+    },
+    {
+      "order": 96,
+      "section": 10,
+      "section_title": "Abstract roots for the next volume",
+      "glyph": "𒂗",
+      "sign_name": "EN",
+      "keyword": "LORD",
+      "selected_reading": "en",
+      "codepoints": [
+        "U+12097"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN EN"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "New primitive: lord; also the en priestly office.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "Also the en-priest.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0069/o0000173/index.html"
+      ],
+      "osl_id": "o0000173"
+    },
+    {
+      "order": 97,
+      "section": 10,
+      "section_title": "Abstract roots for the next volume",
+      "glyph": "𒍪",
+      "sign_name": "ZU",
+      "keyword": "KNOW",
+      "selected_reading": "zu",
+      "codepoints": [
+        "U+1236A"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN ZU"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "New primitive: know. The common TOOTH reading zu₂ belongs to KA, not a new tooth component here.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "The selected meaning is know; tooth is normally written with KA read zu₂.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0090/o0000614/index.html"
+      ],
+      "osl_id": "o0000614"
+    },
+    {
+      "order": 98,
+      "section": 10,
+      "section_title": "Abstract roots for the next volume",
+      "glyph": "𒉆",
+      "sign_name": "NAM",
+      "keyword": "FATE",
+      "selected_reading": "nam",
+      "codepoints": [
+        "U+12246"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN NAM"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "New primitive: fate; the sign also participates in abstract noun formation.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "Selected lexical meaning.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0078/o0000474/index.html"
+      ],
+      "osl_id": "o0000474"
+    },
+    {
+      "order": 99,
+      "section": 10,
+      "section_title": "Abstract roots for the next volume",
+      "glyph": "𒈬",
+      "sign_name": "MU",
+      "keyword": "NAME",
+      "selected_reading": "mu",
+      "codepoints": [
+        "U+1222C"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN MU"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "New primitive: name. YEAR and the mu- verbal prefix are later readings/functions.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "Year is another common lexical meaning of the same sign.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0077/o0000457/index.html"
+      ],
+      "osl_id": "o0000457"
+    },
+    {
+      "order": 100,
+      "section": 10,
+      "section_title": "Abstract roots for the next volume",
+      "glyph": "𒋾",
+      "sign_name": "TI",
+      "keyword": "ARROW",
+      "selected_reading": "ti",
+      "codepoints": [
+        "U+122FE"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN TI"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "New primitive: arrow. RIB and LIVE are useful later readings reached by sound association.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "Also ti, rib, and til₃, live. Arrow is the selected mnemonic keyword.",
+      "sources": [
+        "https://oracc.museum.upenn.edu/osl/signlist/l0084/o0000553/index.html"
+      ],
+      "osl_id": "o0000553"
+    }
+  ]
+}

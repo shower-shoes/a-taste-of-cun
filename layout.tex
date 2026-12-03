@@ -1,0 +1,113 @@
+\usepackage[
+  paperwidth=7in,paperheight=10in,
+  inner=.8in,outer=.45in,top=.55in,bottom=.8in,
+  headheight=14pt,headsep=10pt,footskip=28pt
+]{geometry}
+\usepackage{fontspec,microtype}
+\usepackage{needspace,graphicx,multicol,xcolor,fancyhdr}
+\usepackage{emptypage}
+\usepackage[hidelinks,unicode]{hyperref}
+\usepackage{bookmark}
+
+\setmainfont{FreeSerif}
+\setsansfont{Noto Sans}
+\newfontfamily\Cun{NotoSansCuneiform-Regular.ttf}[Path=fonts/]
+\newcommand{\cuneiform}[1]{{\Cun #1}}
+
+\definecolor{MutedColor}{HTML}{6E6E6E}
+\definecolor{ReferenceColor}{HTML}{0046AA}
+\definecolor{MnemonicColor}{HTML}{820000}
+\newcommand{\muted}[1]{\textcolor{MutedColor}{#1}}
+\newcommand{\blue}[1]{\textcolor{ReferenceColor}{#1}}
+\newcommand{\red}[1]{\textcolor{MnemonicColor}{#1}}
+
+\hypersetup{pdftitle={Remembering Sumerian},linktoc=all}
+\renewcommand{\contentsname}{The learning order}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{.55em}
+\setlength{\emergencystretch}{1.5em}
+\raggedbottom
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyhead[LE,RO]{\sffamily\scriptsize\muted{REMEMBERING SUMERIAN}}
+\fancyhead[RE,LO]{\sffamily\scriptsize\muted{\leftmark}}
+\fancyfoot[C]{\small\thepage}
+
+\makeatletter
+\renewcommand{\@makeschapterhead}[1]{%
+  {\normalfont\LARGE\bfseries\raggedright #1\par}%
+  \medskip}
+\makeatother
+
+\newcommand{\ReferenceHeading}[1]{%
+  \chapter*{#1}%
+  \addcontentsline{toc}{chapter}{#1}%
+  \markboth{#1}{#1}}
+\newcommand{\VolumeOpening}[4]{%
+  \clearpage\thispagestyle{plain}%
+  \phantomsection\addcontentsline{toc}{chapter}{#1}%
+  \markboth{#1}{#1}%
+  \vspace*{1.4in}%
+  {\sffamily\small\muted{ENTRIES #2}\par}%
+  \vspace{.35in}%
+  {\fontsize{54}{60}\selectfont #1\par}%
+  \vspace{.35in}%
+  {\large\red{#3}\par}%
+  \vspace{.6in}%
+  #4%
+  \clearpage}
+\newcommand{\Lesson}[2]{%
+  \par\addvspace{\baselineskip}%
+  \Needspace{10\baselineskip}%
+  \phantomsection\addcontentsline{toc}{section}{#1. #2}%
+  {\sffamily\small\muted{LESSON #1}\par}%
+  \nobreak
+  {\huge\bfseries\raggedright #2\par}%
+  \nobreak}
+\newcommand{\Part}[2]{\blue{\hyperlink{entry-#1}{#2}}}
+\newcommand{\Components}[1]{{\sffamily #1\par}}
+\newcommand{\Mnemonic}[1]{\par{\normalsize\red{#1}\par}}
+\newcommand{\SourceLink}[2]{\blue{\href{#1}{#2}}}
+
+\newsavebox{\SignGlyph}
+\newcommand{\LargeSign}[1]{%
+  \sbox{\SignGlyph}{\Cun\fontsize{42}{50}\selectfont #1}%
+  \ifdim\wd\SignGlyph>\linewidth
+    \resizebox{\linewidth}{!}{\usebox{\SignGlyph}}%
+  \else
+    \usebox{\SignGlyph}%
+  \fi}
+
+\newcommand{\ExampleSign}[3]{%
+  \begin{tabular}{@{}c@{}}%
+    \LargeSign{#2}\\[.35em]%
+    {\small\sffamily\Part{#1}{#3}}%
+  \end{tabular}}
+\newcommand{\SignEquation}[3]{%
+  \par\noindent
+  #1\quad{\Large\muted{+}}\quad#2\quad{\Large\muted{=}}\quad#3\par}
+
+% Number, glyph, keyword, reading, sources, and optional study text.
+\NewDocumentCommand{\SignEntry}{m m m m m +m}{%
+  \par\medskip\noindent
+  \begin{minipage}{\linewidth}
+    \setlength{\parskip}{.35em}%
+    \hrule height .3pt
+    \medskip
+    {\centering\bfseries\hypertarget{entry-#1}{#1} · #3\par}%
+    \medskip
+    \hrule height .3pt
+    \smallskip
+    \noindent
+    \begin{minipage}{.67\linewidth}
+      \small\raggedright
+      \textbf{Reading}\enspace\textit{#4}\par
+      #5\par
+    \end{minipage}%
+    \hfill{\color{MutedColor}\vrule width .25pt}\hfill
+    \begin{minipage}{.29\linewidth}
+      \centering\LargeSign{#2}\par
+    \end{minipage}\par
+    \IfBlankF{#6}{\smallskip{\small\color{ReferenceColor}#6\par}}%
+  \end{minipage}\par}
