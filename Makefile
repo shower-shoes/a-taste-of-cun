@@ -1,4 +1,4 @@
-.DEFAULT_GOAL := build
+.DEFAULT_GOAL := open
 .DELETE_ON_ERROR:
 
 PREFIX ?= $(HOME)/.global
