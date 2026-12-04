@@ -1,4 +1,5 @@
-.DEFAULT_GOAL := open
+.DEFAULT_GOAL := build
+.DELETE_ON_ERROR:
 
 PREFIX ?= $(HOME)/.global
 prefix := $(DESTDIR)$(PREFIX)
@@ -10,8 +11,8 @@ PDF := build/remembering-sumerian.pdf
 .PHONY: build open
 build: $(PDF)
 
-$(PDF): remembering-sumerian.tex layout.tex $(wildcard chapters/*.tex) fonts/NotoSansCuneiform-Regular.ttf
-	$(LATEXMK) -lualatex -interaction=nonstopmode -halt-on-error -outdir=build remembering-sumerian.tex
+$(PDF): Makefile remembering-sumerian.tex layout.tex $(wildcard chapters/*.tex) fonts/NotoSansCuneiform-Regular.ttf
+	TEXMFCACHE="$${TEXMFCACHE:-build}" $(LATEXMK) -g -lualatex -interaction=nonstopmode -halt-on-error -outdir=build remembering-sumerian.tex
 
 open: build
 	@$(OPEN) "$(PDF)"
