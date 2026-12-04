@@ -2008,7 +2008,9 @@
       "order": 214,
       "section": 22,
       "section_title": "Birth, family, and bad advice",
-      "component_keywords": {},
+      "component_keywords": {
+        "TU": "CRADLE"
+      },
       "helper_prerequisites": [
         213
       ],
@@ -2576,7 +2578,9 @@
       "order": 226,
       "section": 23,
       "section_title": "Hands that know too much",
-      "component_keywords": {},
+      "component_keywords": {
+        "ŠE": "UPRIGHT BARLEY"
+      },
       "display_note": "",
       "verified": true,
       "verification_status": "verified",

@@ -2803,7 +2803,7 @@
         "UD"
       ],
       "construction_type": "G",
-      "mnemonic": "PRECIOUS METAL + SUN, here read WHITE, babbar. Polish the SILVER until its white glare blinds the greedy bastard trying to steal it.",
+      "mnemonic": "Put WHITE sunlight beside PRECIOUS METAL. Polish the SILVER until its white glare blinds the greedy bastard trying to steal it.",
       "osl_id": "o0001769",
       "sources": [
         "https://oracc.museum.upenn.edu/osl/signlist/l0075/o0001769/index.html",
@@ -2835,7 +2835,7 @@
       ],
       "component_keywords": {
         "KU₃": "PRECIOUS METAL",
-        "UD": "SUN"
+        "UD": "WHITE"
       },
       "verification_status": "verified",
       "entry_type": "sign_complex",
@@ -4123,7 +4123,7 @@
       ],
       "component_keywords": {
         "LAGAB": "ENCLOSURE",
-        "U": "TEN",
+        "U": "HOLE",
         "A": "WATER"
       },
       "construction_type": "G",
@@ -4344,7 +4344,7 @@
       ],
       "component_keywords": {
         "LAGAB": "ENCLOSURE",
-        "U": "TEN"
+        "U": "HOLE"
       },
       "construction_type": "G",
       "kind": "single_character",
@@ -4912,7 +4912,7 @@
       ],
       "component_keywords": {
         "DUB": "TABLET",
-        "SAR": "GARDEN"
+        "SAR": "GARDEN / WRITE"
       },
       "verification_status": "verified",
       "entry_type": "word",

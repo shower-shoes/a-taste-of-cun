@@ -1,22 +1,21 @@
 \documentclass[11pt,twoside,openany]{book}
 \input{layout}
+\directlua{book = require('book')}
 
 \begin{document}
 \frontmatter
 \thispagestyle{empty}
 \vspace*{.55in}
-{\sffamily\small\muted{A TASTE OF CUN}\par}
+{\small\muted{A TASTE OF CUN}\par}
 \vspace{.6in}
 {\fontsize{43}{47}\selectfont Remembering\par Sumerian\par}
 \vspace{.25in}
-{\large\blue{300 signs and words}\par}
+{\large\blue{500 signs and written words}\par}
 A Heisig-inspired learning order\par
 \vspace{.35in}
 \red{Make it noisy, filthy, embarrassing, physical, and specific.}\par
 \vfill
-\SignEquation{\ExampleSign{92}{𒂍}{House}}
-             {\ExampleSign{59}{𒃲}{Big}}
-             {\ExampleSign{200}{𒂍𒃲}{Palace}}
+\SignEquation{92}{59}{200}
 \clearpage
 
 \input{chapters/guide}
@@ -29,6 +28,8 @@ A Heisig-inspired learning order\par
 \input{chapters/100}
 \input{chapters/200}
 \input{chapters/300}
+\input{chapters/400}
+\input{chapters/500}
 \backmatter
 \input{chapters/appendices}
 \end{document}

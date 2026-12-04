@@ -133,7 +133,7 @@
       "construction_type": "B",
       "components": [],
       "prerequisites": [],
-      "mnemonic": "One horizontal wedge; a real numerical value.",
+      "mnemonic": "Lay one wedge on its side, broad end first. A HORIZONTAL ONE is a doorstop you keep kicking across the floor.",
       "rare_or_alternate": false,
       "caveat": "",
       "additional_notes": "",
@@ -160,7 +160,7 @@
       "construction_type": "B",
       "components": [],
       "prerequisites": [],
-      "mnemonic": "One upright wedge; a real numerical value.",
+      "mnemonic": "Stand one wedge on its point. The VERTICAL ONE is a tent peg you can feel through the bottom of your shoe.",
       "rare_or_alternate": false,
       "caveat": "",
       "additional_notes": "",
@@ -191,7 +191,7 @@
       "prerequisites": [
         2
       ],
-      "mnemonic": "Two upright one-wedges.",
+      "mnemonic": "Set TWO upright wedges next to each other. One peg comes out on your heel and the other is still waiting for you.",
       "rare_or_alternate": false,
       "caveat": "",
       "additional_notes": "",
@@ -218,7 +218,7 @@
       "construction_type": "B",
       "components": [],
       "prerequisites": [],
-      "mnemonic": "The corner wedge used for ten. Add HOLE as a special component alias at WELL.",
+      "mnemonic": "This corner wedge is TEN. At the WELL it will play the part of a HOLE your foot can fall through.",
       "rare_or_alternate": false,
       "caveat": "TEN is the first keyword. The HOLE alias is separately taught for WELL; numerical values otherwise depend on notation and context.",
       "additional_notes": "Selected numeric value; other readings exist.",
@@ -245,7 +245,7 @@
       "construction_type": "B",
       "components": [],
       "prerequisites": [],
-      "mnemonic": "New primitive: water.",
+      "mnemonic": "Two drops of WATER slide down the window side by side. One is longer and wins the race to the sill.",
       "rare_or_alternate": false,
       "caveat": "Selected attested value, not the sign's only meaning.",
       "additional_notes": "Also represents other words and phonetic values.",
@@ -272,7 +272,7 @@
       "construction_type": "B",
       "components": [],
       "prerequisites": [],
-      "mnemonic": "New primitive: sky. Keep STAR for the compound below; DEITY is another real value of AN.",
+      "mnemonic": "The SKY pins all its rays to a single spot. It is the hole in a black umbrella through which the whole afternoon suddenly shines.",
       "rare_or_alternate": false,
       "caveat": "The same sign also writes diŋir, deity.",
       "additional_notes": "Also diŋir, deity; also used as a divine determinative.",
@@ -303,7 +303,7 @@
       "prerequisites": [
         6
       ],
-      "mnemonic": "Three SKY marks form the star sign.",
+      "mnemonic": "Cluster three SKY signs. A STAR burns so hard that two little copies of the sky pop off it and singe your eyebrows.",
       "rare_or_alternate": false,
       "caveat": "Foxvog p.10 explicitly discusses tripling AN to produce mul, noting AN's early star drawing.",
       "additional_notes": "",
@@ -338,7 +338,7 @@
         5,
         6
       ],
-      "mnemonic": "WATER + SKY.",
+      "mnemonic": "WATER stands beside SKY. Turn the tap on in the sky and let the RAIN run down the back of your neck.",
       "rare_or_alternate": false,
       "caveat": "Linear sign complex, encoded as two Unicode characters. Traditional reading šeĝ₃.",
       "additional_notes": "",
@@ -366,7 +366,7 @@
       "construction_type": "B",
       "components": [],
       "prerequisites": [],
-      "mnemonic": "New primitive: sun. DAY is an actual related value used in MONTH.",
+      "mnemonic": "The SUN has four sharp edges to keep it spinning. It rolls into your window, burns the curtain, and calls it DAY.",
       "rare_or_alternate": false,
       "caveat": "Day, sun, white and other values coexist; this is one selected keyword.",
       "additional_notes": "Also day, conventionally transliterated u₄; babbar, white, is another reading.",
@@ -399,14 +399,17 @@
         9,
         4
       ],
-      "mnemonic": "DAY containing three TENS: remember a schematic thirty-day month.",
+      "mnemonic": "The DAY sign holds three TENS. It swallows them like calendar pages and burps at the end of the MONTH.",
       "rare_or_alternate": false,
       "caveat": "",
       "additional_notes": "Also moon; iti/itud are conventional readings. Graphic composition contains UD and three U signs.",
       "sources": [
         "https://oracc.museum.upenn.edu/osl/signlist/l0085/o0002520/index.html"
       ],
-      "osl_id": "o0002520"
+      "osl_id": "o0002520",
+      "component_keywords": {
+        "UD": "DAY"
+      }
     },
     {
       "order": 11,
@@ -432,7 +435,7 @@
       "prerequisites": [
         9
       ],
-      "mnemonic": "Doubled SUN: dazzling light.",
+      "mnemonic": "Two SUN signs go up side by side. It is so BRIGHT you could get a suntan through a pair of welding goggles.",
       "rare_or_alternate": false,
       "caveat": "Also babbar₂, white. UD alone already has white/bright readings; repetition is not a universal meaning-building rule.",
       "additional_notes": "",
@@ -459,7 +462,7 @@
       "construction_type": "B",
       "components": [],
       "prerequisites": [],
-      "mnemonic": "New primitive: night; darkness is a related value.",
+      "mnemonic": "A corner wedge shuts the horizontal slats. When the last slat clicks into place, it is NIGHT in the middle of the room.",
       "rare_or_alternate": false,
       "caveat": "",
       "additional_notes": "Also written ĝi₆; black and dark are other readings of this same form.",
@@ -486,7 +489,7 @@
       "construction_type": "B",
       "components": [],
       "prerequisites": [],
-      "mnemonic": "New primitive: earth/place.",
+      "mnemonic": "The diamond holds ridges of packed EARTH. Press the clay flat and watch the last bit squeeze up between your fingers.",
       "rare_or_alternate": false,
       "caveat": "Selected attested value; earth is also an appropriate semantic association.",
       "additional_notes": "Also earth/ground; place is the selected mnemonic keyword.",
@@ -513,7 +516,7 @@
       "construction_type": "B",
       "components": [],
       "prerequisites": [],
-      "mnemonic": "New primitive: mountain; foreign land is a real further association.",
+      "mnemonic": "The three little peaks are a MOUNTAIN range. Your hat goes over the first peak, your lunch over the second, and you sit down on the third.",
       "rare_or_alternate": false,
       "caveat": "Do not assume repeated KUR signs have the new sign meaning mountain range.",
       "additional_notes": "Selected lexical value; the sign has additional readings and uses.",
@@ -540,7 +543,7 @@
       "construction_type": "B",
       "components": [],
       "prerequisites": [],
-      "mnemonic": "A frame primitive, grounded in niŋin₂, encircle. The reading lagab itself means block.",
+      "mnemonic": "Run a finger round the four sides of the ENCLOSURE. It is an empty pen until the first animal slithers through the gap in the fence.",
       "rare_or_alternate": false,
       "caveat": "niŋin₂ genuinely means encircle; the sign-name reading lagab means block. Ring is a mnemonic noun, not an exhaustive gloss.",
       "additional_notes": "",
@@ -573,7 +576,7 @@
         15,
         5
       ],
-      "mnemonic": "WATER enclosed in low ground.",
+      "mnemonic": "WATER gets caught inside ENCLOSURE. You try to cross the MARSH in new boots and leave both of them behind in the mud.",
       "rare_or_alternate": false,
       "caveat": "Foxvog uses NIĜIN for the encircled-area frame. OSL also lists abbar as a reading; ambar is the traditional selected value.",
       "additional_notes": "",
@@ -607,7 +610,7 @@
         15,
         4
       ],
-      "mnemonic": "An enclosed HOLE. Here use the hole component alias of U, not a claim that ten means hole.",
+      "mnemonic": "Put a HOLE in the ENCLOSURE. Drop a stone into the WELL and count how long it takes before you hear the splash.",
       "rare_or_alternate": false,
       "caveat": "Foxvog describes NIĜIN×BÙR as enclosure plus hole. OSL calls the inserted graph U: do not imply every U/TEN graph means hole.",
       "additional_notes": "",
@@ -615,7 +618,10 @@
         "https://oracc.museum.upenn.edu/osl/signlist/l0076/o0001838/index.html",
         "https://cdli.earth/articles/cdlp/2.0.pdf"
       ],
-      "osl_id": "o0001838"
+      "osl_id": "o0001838",
+      "component_keywords": {
+        "U": "HOLE"
+      }
     },
     {
       "order": 18,
@@ -635,7 +641,7 @@
       "construction_type": "B",
       "components": [],
       "prerequisites": [],
-      "mnemonic": "New primitive: wind, read tumu. CLAY, read im, is another real value of this sign.",
+      "mnemonic": "The diamond is a kite. A blast of WIND yanks it by the long tail and sends you sliding down the bank on your backside.",
       "rare_or_alternate": false,
       "caveat": "IM also genuinely writes im, clay; do not invent an etymology to unite the senses.",
       "additional_notes": "Other readings/uses include im, rain, and tumu, wind.",
@@ -666,7 +672,7 @@
       "prerequisites": [
         18
       ],
-      "mnemonic": "Crossed WINDS collide.",
+      "mnemonic": "Two WIND kites cross at full speed. The STORM winds their strings round you and drags both kites through the puddle.",
       "rare_or_alternate": true,
       "caveat": "Uncommon or alternate writing, deliberately included for its compositional value. Rare alternate writing: OSL gives five corpus attestations for dalhamun₆, with additional rainstorm values. Story is modern.",
       "additional_notes": "",
@@ -699,7 +705,7 @@
         15,
         18
       ],
-      "mnemonic": "WIND held in an ENCLOSURE.",
+      "mnemonic": "WIND struggles inside ENCLOSURE. Pump the BELLOWS and watch the trapped wind sneeze ashes out through the nozzle.",
       "rare_or_alternate": true,
       "caveat": "Uncommon or alternate writing, deliberately included for its compositional value. Rare alternate: bun bellows five attestations; duruna₂ oven seven and dilim₃ oven six. Choose BELLOWS or OVEN as one front keyword. Stories are modern.",
       "additional_notes": "",
@@ -726,7 +732,7 @@
       "construction_type": "B",
       "components": [],
       "prerequisites": [],
-      "mnemonic": "New primitive: divide.",
+      "mnemonic": "The little wedges drive into one point as if splitting wood. DIVIDE a log and hear the last stubborn fibre snap.",
       "rare_or_alternate": false,
       "caveat": "Selected attested value; HAL also writes basket and pot.",
       "additional_notes": "",
@@ -759,7 +765,7 @@
         15,
         21
       ],
-      "mnemonic": "A divided enclosure beneath the ground, holding the deep waters. The story is invented.",
+      "mnemonic": "DIVIDE the bottom of the ENCLOSURE and let the DEEP WATERS bubble through the crack. The well digger loses his spade before he sees the water.",
       "rare_or_alternate": false,
       "caveat": "More arbitrary modern mnemonic. engur waters and id₃ river are verified. The ancient Ea lexical list glosses engur as cosmic underground water.",
       "additional_notes": "",
@@ -794,7 +800,7 @@
         5,
         22
       ],
-      "mnemonic": "WATER flowing from the DEEP WATERS.",
+      "mnemonic": "Set WATER beside DEEP WATERS. It slips out of the dark enclosure and becomes a RIVER strong enough to float your dining table.",
       "rare_or_alternate": false,
       "caveat": "Linear compound encoded as two characters; common spelling. The flow story is a modern mnemonic.",
       "additional_notes": "",
@@ -821,7 +827,7 @@
       "construction_type": "B",
       "components": [],
       "prerequisites": [],
-      "mnemonic": "New primitive: reed.",
+      "mnemonic": "The long stroke props up a bundle of REED. Run a wet thumb across the little cuts and hear the stalks squeak.",
       "rare_or_alternate": false,
       "caveat": "Selected attested value.",
       "additional_notes": "Selected lexical meaning.",
@@ -852,7 +858,7 @@
       "prerequisites": [
         24
       ],
-      "mnemonic": "Two REEDS cross and intertwine.",
+      "mnemonic": "Put one REED across another. Bind them in a CROSS so tight the stalks complain whenever the door swings.",
       "rare_or_alternate": false,
       "caveat": "Also writes gilim, rope. Composition and values verified; the story is modern.",
       "additional_notes": "",
@@ -879,7 +885,7 @@
       "construction_type": "B",
       "components": [],
       "prerequisites": [],
-      "mnemonic": "New primitive: tree/wood. It also serves as a classifier for wooden things.",
+      "mnemonic": "Two branches peg into the upright trunk of a TREE. One breaks as you climb and the other is now the only thing between you and the ground.",
       "rare_or_alternate": false,
       "caveat": "Do not import Chinese tree-plus-tree arithmetic: crossed GIŠ does not simply mean forest.",
       "additional_notes": "Also conventionally transliterated ĝeš; wood/tree domain.",
@@ -906,7 +912,7 @@
       "construction_type": "B",
       "components": [],
       "prerequisites": [],
-      "mnemonic": "New primitive: branch.",
+      "mnemonic": "Make the two forward strokes a fork in a BRANCH. Your sleeve catches in the fork as you try to walk past in the dark.",
       "rare_or_alternate": false,
       "caveat": "The same sign writes ŋidru, scepter, and ugula, overseer, among other values.",
       "additional_notes": "",
@@ -933,7 +939,7 @@
       "construction_type": "B",
       "components": [],
       "prerequisites": [],
-      "mnemonic": "New primitive: barley.",
+      "mnemonic": "Two rows of pointy husks make the BARLEY. Rub them between your hands until your palms itch and the grain starts to fall.",
       "rare_or_alternate": false,
       "caveat": "Selected attested value.",
       "additional_notes": "Selected lexical meaning.",
@@ -968,7 +974,7 @@
         27,
         28
       ],
-      "mnemonic": "The BRANCH carrying the BARLEY.",
+      "mnemonic": "BRANCH first, BARLEY second. One overloaded STALK leans so far over that the grain rains into your boots.",
       "rare_or_alternate": false,
       "caveat": "Linear compound; OSL gives 29 attestations. Story is modern.",
       "additional_notes": "",
@@ -995,7 +1001,7 @@
       "construction_type": "B",
       "components": [],
       "prerequisites": [],
-      "mnemonic": "New primitive: grass/herb. Keep it distinct from U, TEN.",
+      "mnemonic": "GRASS sprouts through the crossbars. Try to yank it up and feel the little uprights stay planted while the top comes off in your hands.",
       "rare_or_alternate": false,
       "caveat": "U₂ differs from U, the ten sign.",
       "additional_notes": "Grass is the selected lexical value; also used as a plant determinative.",
@@ -1022,7 +1028,7 @@
       "construction_type": "B",
       "components": [],
       "prerequisites": [],
-      "mnemonic": "New primitive: field.",
+      "mnemonic": "The long line is the edge of the FIELD and the short wedges are crops in rows. Step across the boundary and feel the furrows claim one ankle.",
       "rare_or_alternate": false,
       "caveat": "Also writes ašag, field; distinguish its slanted and crossed forms.",
       "additional_notes": "Also ašag, field, and iku, an area unit.",
@@ -1053,7 +1059,7 @@
       "prerequisites": [
         31
       ],
-      "mnemonic": "Crossed FIELDS: worked farmland. An uncommon alternate writing.",
+      "mnemonic": "Cross two FIELD signs. CULTIVATION goes sideways when the second plowman drives across the first man’s new furrows.",
       "rare_or_alternate": true,
       "caveat": "Uncommon or alternate writing, deliberately included for its compositional value. Rare alternate: five corpus attestations for alal₄. A mnemonic, not proof of the sign's origin.",
       "additional_notes": "",
@@ -1080,7 +1086,7 @@
       "construction_type": "B",
       "components": [],
       "prerequisites": [],
-      "mnemonic": "New primitive: plow.",
+      "mnemonic": "The PLOW bites with the pointed end. Hang on to the long handles as it strikes a buried pot and flings the handle into your chin.",
       "rare_or_alternate": false,
       "caveat": "Selected attested value.",
       "additional_notes": "The same sign is also read engar, farmer, and uru₄, sow.",
@@ -1107,7 +1113,7 @@
       "construction_type": "B",
       "components": [],
       "prerequisites": [],
-      "mnemonic": "New primitive: garden. WRITE is another actual value of the same sign.",
+      "mnemonic": "The little angles are cultivations beside a wall in your GARDEN. WRITE the plant names before a slug eats both the sprouts and the labels.",
       "rare_or_alternate": false,
       "caveat": "This sign itself also writes kiri₆, orchard; no invented tree-plus-tree derivation needed.",
       "additional_notes": "Also sar, write; mu₂, grow; kiri₆, orchard. One form, several values.",
@@ -1134,7 +1140,7 @@
       "construction_type": "B",
       "components": [],
       "prerequisites": [],
-      "mnemonic": "New frame primitive: basket/container, grounded in the bisaŋ value.",
+      "mnemonic": "The upright and the long strokes hold the side of a BASKET. The little stakes at the bottom snag the towel you try to pull out.",
       "rare_or_alternate": false,
       "caveat": "The same sign also writes ŋa₂, house. Container is a mnemonic generalization.",
       "additional_notes": "",
@@ -1167,7 +1173,7 @@
         35,
         28
       ],
-      "mnemonic": "BARLEY stored inside a BASKET-like container.",
+      "mnemonic": "Put BARLEY in the BASKET. The STOREHOUSE clerk takes a grain too many and the entire heap slides after it.",
       "rare_or_alternate": true,
       "caveat": "Uncommon or alternate writing, deliberately included for its compositional value. Also arah₃, storehouse. Uncommon alternate values: esaŋ₂ fifteen attestations, arah₃ four. Story is modern.",
       "additional_notes": "",
@@ -1200,7 +1206,7 @@
         35,
         24
       ],
-      "mnemonic": "REED inside BASKET. The lexical gloss is basket; REED BASKET is our mnemonic refinement.",
+      "mnemonic": "Stuff REED inside BASKET. Pull one stalk out of the REED BASKET and the basket unweaves right into your hands.",
       "rare_or_alternate": false,
       "caveat": "Source gloss: basket. REED BASKET is a mnemonic refinement, not an independently established material specification.",
       "additional_notes": "",
@@ -1227,7 +1233,7 @@
       "construction_type": "B",
       "components": [],
       "prerequisites": [],
-      "mnemonic": "New primitive: head.",
+      "mnemonic": "The angular part of the HEAD is the face and the long strokes stretch back behind it. Your HEAD sticks out of a window just far enough to freeze your ears.",
       "rare_or_alternate": false,
       "caveat": "",
       "additional_notes": "Also conventionally transliterated sag.",
@@ -1258,7 +1264,7 @@
       "prerequisites": [
         38
       ],
-      "mnemonic": "Historically, marks identify the mouth area of HEAD. Learn KA as its own settled shape.",
+      "mnemonic": "Add marks where the HEAD opens at the MOUTH. You grin with your lips full of crumbs and the person across the table can count every one.",
       "rare_or_alternate": false,
       "caveat": "Historical head-to-mouth marking is not an instruction to substitute the distinct modern sign SAG@g.",
       "additional_notes": "Other readings include inim, word; dug₄, speak; gu₃, voice; zu₂, tooth; kiri₃, nose.",
@@ -1286,7 +1292,7 @@
       "construction_type": "B",
       "components": [],
       "prerequisites": [],
-      "mnemonic": "The ninda BREAD sign. Its Unicode name is GAR, not NINDA2.",
+      "mnemonic": "Make the wide end a torn corner of BREAD and the sharp end a crust. Rip the loaf open and feel the hot steam in your fingers.",
       "rare_or_alternate": false,
       "caveat": "",
       "additional_notes": "Also ŋar, place, and niŋ₂/nig₂, thing. This is the usual bread sign; Unicode NINDA2 is a different form.",
@@ -1319,7 +1325,7 @@
         39,
         40
       ],
-      "mnemonic": "BREAD inside MOUTH.",
+      "mnemonic": "Slide BREAD inside MOUTH. You try to EAT the whole crust at once and have to keep chewing while everybody asks you questions.",
       "rare_or_alternate": false,
       "caveat": "Traditional KA×NINDA refers to GAR 𒃻 with ninda value, not Unicode NINDA₂ 𒉒. Foxvog explicitly explains the semantic combination.",
       "additional_notes": "",
@@ -1353,7 +1359,7 @@
         39,
         5
       ],
-      "mnemonic": "WATER inside MOUTH.",
+      "mnemonic": "Trap the two drops of WATER in MOUTH. Take a DRINK and hold it in your cheeks while someone tells the worst possible joke.",
       "rare_or_alternate": false,
       "caveat": "Traditional transliteration naĝ/nag. Foxvog explicitly presents this semantic combination.",
       "additional_notes": "",
@@ -1381,7 +1387,7 @@
       "construction_type": "B",
       "components": [],
       "prerequisites": [],
-      "mnemonic": "New primitive: being/be, selected from real me values. Its sound is used in the next sign.",
+      "mnemonic": "One upright with a little wedge of voice makes a BEING insisting “I am here.” It makes the sound ME with every jab of its tiny elbow.",
       "rare_or_alternate": false,
       "caveat": "",
       "additional_notes": "Ancient lexical equations attest me, Being, and me, be; do not assume one English word exhausts the noun.",
@@ -1414,7 +1420,7 @@
         39,
         43
       ],
-      "mnemonic": "MOUTH + the sound me, pointing to eme.",
+      "mnemonic": "Put the sound ME inside MOUTH. Try to say the syllable while your TONGUE is stuck to a frozen spoon.",
       "rare_or_alternate": false,
       "caveat": "Foxvog identifies ME here as a phonetic component. Do not present mouth plus divine powers as historical etymology.",
       "additional_notes": "",
@@ -1422,7 +1428,10 @@
         "https://oracc.museum.upenn.edu/osl/signlist/l0075/o0001648/",
         "https://cdli.earth/articles/cdlp/2.0.pdf"
       ],
-      "osl_id": "o0001648"
+      "osl_id": "o0001648",
+      "component_keywords": {
+        "ME": "sound cue"
+      }
     },
     {
       "order": 45,
@@ -1442,7 +1451,7 @@
       "construction_type": "B",
       "components": [],
       "prerequisites": [],
-      "mnemonic": "New primitive: prince. Its sound is used in the next sign.",
+      "mnemonic": "Look at the little uprights queued beside the tall one. The PRINCE makes all of them stand in a row while he tries on his new crown.",
       "rare_or_alternate": false,
       "caveat": "",
       "additional_notes": "",
@@ -1475,7 +1484,7 @@
         39,
         45
       ],
-      "mnemonic": "MOUTH + the sound nun, pointing to nundum.",
+      "mnemonic": "MOUTH traps NUN. The PRINCE wants you to pronounce NUN with your LIP stuck to the edge of his royal drinking cup.",
       "rare_or_alternate": false,
       "caveat": "Foxvog identifies NUN here as a phonetic component, irrespective of the standalone PRINCE keyword.",
       "additional_notes": "",
@@ -1483,7 +1492,10 @@
         "https://oracc.museum.upenn.edu/osl/signlist/l0075/o0001651/",
         "https://cdli.earth/articles/cdlp/2.0.pdf"
       ],
-      "osl_id": "o0001651"
+      "osl_id": "o0001651",
+      "component_keywords": {
+        "NUN": "sound cue"
+      }
     },
     {
       "order": 47,
@@ -1503,7 +1515,7 @@
       "construction_type": "B",
       "components": [],
       "prerequisites": [],
-      "mnemonic": "New primitive: eye; face is another real value.",
+      "mnemonic": "The sharp corner cups the EYE. The horizontal wedge is the one look you shoot straight across the room.",
       "rare_or_alternate": false,
       "caveat": "",
       "additional_notes": "Face is another lexical meaning.",
@@ -1536,7 +1548,7 @@
         5,
         47
       ],
-      "mnemonic": "EYE in WATER: eye-water. An uncommon alternate writing.",
+      "mnemonic": "An EYE bobs in WATER. Rub too hard after chopping an onion and your TEARS make the entire cutting board float.",
       "rare_or_alternate": true,
       "caveat": "Uncommon or alternate writing, deliberately included for its compositional value. Rare alternate spelling: ir₆ one attestation, šeš₃ weep three, isiš₃ tears two. Introduce IGI before this entry.",
       "additional_notes": "",
@@ -1563,7 +1575,7 @@
       "construction_type": "B",
       "components": [],
       "prerequisites": [],
-      "mnemonic": "New primitive: side. Foxvog describes the early picture as shoulder, arm and hand.",
+      "mnemonic": "The horizontal strokes stretch out from your SIDE. You turn sideways through a gap and leave the end of one sleeve on a nail.",
       "rare_or_alternate": false,
       "caveat": "OSL gives da = dag[side]; Foxvog p.10 uses the side drawing to explain A₂.",
       "additional_notes": "",
@@ -1594,7 +1606,7 @@
       "prerequisites": [
         49
       ],
-      "mnemonic": "Historically, hatch the arm area of SIDE. This is not A, WATER.",
+      "mnemonic": "Fill the SIDE with the added hatching of an ARM. Your sleeve has split and three new muscles push through the tear at once.",
       "rare_or_alternate": false,
       "caveat": "Foxvog p.10 describes DA to A₂ through arm-specific hatching; selected arm value is not exhaustive.",
       "additional_notes": "Distinct sign from A, water.",
@@ -1622,7 +1634,7 @@
       "construction_type": "B",
       "components": [],
       "prerequisites": [],
-      "mnemonic": "New primitive: hand.",
+      "mnemonic": "Think of the small horizontal wedges as fingers closing on a mug. The HAND keeps getting burned but refuses to let go of breakfast.",
       "rare_or_alternate": false,
       "caveat": "",
       "additional_notes": "Selected lexical meaning.",
@@ -1655,7 +1667,7 @@
         39,
         51
       ],
-      "mnemonic": "A HAND at the MOUTH in prayer. The gesture is our mnemonic.",
+      "mnemonic": "Put HAND in MOUTH as if to catch a whispered PRAYER. The prayer comes out muffled because you are still holding your breakfast in that hand.",
       "rare_or_alternate": false,
       "caveat": "Graph and prayer reading verified; hand-at-mouth historical gesture is not established by this source. Story is mnemonic.",
       "additional_notes": "",
@@ -1682,7 +1694,7 @@
       "construction_type": "B",
       "components": [],
       "prerequisites": [],
-      "mnemonic": "New primitive: foot.",
+      "mnemonic": "Follow the sharp end of FOOT as the toe. Its owner stamps down in a puddle and water shoots up inside both trouser legs.",
       "rare_or_alternate": false,
       "caveat": "",
       "additional_notes": "Also conventionally transliterated ĝiri₃.",
@@ -1709,7 +1721,7 @@
       "construction_type": "B",
       "components": [],
       "prerequisites": [],
-      "mnemonic": "New primitive: go. Standing and carrying readings belong to this same shape.",
+      "mnemonic": "The long marks lead to an upright at the end. GO as fast as you like and then skid to a stop one breath before the post.",
       "rare_or_alternate": false,
       "caveat": "",
       "additional_notes": "The same sign also has gub, stand, and ŋen, go.",
@@ -1740,7 +1752,7 @@
       "prerequisites": [
         54
       ],
-      "mnemonic": "One GO above another: a plural stem of go, su₈(b), not a noun meaning two journeys.",
+      "mnemonic": "Stack one GO on another. Two couriers both shout GO, then spill down the stairs one right on top of the other.",
       "rare_or_alternate": false,
       "caveat": "A plural verb stem, not a general noun meaning journeys. Foxvog p.10 explicitly explains the doubled form.",
       "additional_notes": "",
@@ -1768,7 +1780,7 @@
       "construction_type": "B",
       "components": [],
       "prerequisites": [],
-      "mnemonic": "New primitive: strong.",
+      "mnemonic": "Cross-brace the middle like a STRONG fence. A bull runs into it and the one thing that moves is the bull’s opinion.",
       "rare_or_alternate": false,
       "caveat": "",
       "additional_notes": "Selected verbal/adjectival meaning.",
@@ -1803,7 +1815,7 @@
         50,
         56
       ],
-      "mnemonic": "ARM + STRONG, read usu as a compound logogram.",
+      "mnemonic": "ARM stands beside STRONG. The arm shows off its STRENGTH by carrying an entire barrel, and the barrel turns out to be full of something that sloshes.",
       "rare_or_alternate": false,
       "caveat": "",
       "additional_notes": "Foxvog, printed p. 13: compound logogram A₂.KALAG, read usu.",
@@ -1830,7 +1842,7 @@
       "construction_type": "B",
       "components": [],
       "prerequisites": [],
-      "mnemonic": "New primitive: person. Keep it distinct from LU, SHEEP.",
+      "mnemonic": "Take the angled outline as a PERSON bent over a task. The little strokes at the bottom are tools you keep stepping on.",
       "rare_or_alternate": false,
       "caveat": "",
       "additional_notes": "Distinct from LU, whose common Sumerian reading udu means sheep.",
@@ -1857,7 +1869,7 @@
       "construction_type": "B",
       "components": [],
       "prerequisites": [],
-      "mnemonic": "New primitive: big.",
+      "mnemonic": "The little strokes stack into something BIG that takes up the whole doorway. One point of it jabs into the wall as you try to turn it sideways.",
       "rare_or_alternate": false,
       "caveat": "",
       "additional_notes": "Selected verbal/adjectival meaning.",
@@ -1890,7 +1902,7 @@
         59,
         58
       ],
-      "mnemonic": "BIG + PERSON, fused into a ligature. Graphic order is not the spoken order.",
+      "mnemonic": "Weld BIG onto PERSON. The KING cannot get his big shoulders through the door without leaving his crown in the lintel.",
       "rare_or_alternate": false,
       "caveat": "Foxvog p.8 identifies GAL+LÚ as the ligature. Graphic order can differ from pronunciation order.",
       "additional_notes": "An independent encoded sign; place after its selected curriculum components rather than treating as an elementary root.",
@@ -1918,7 +1930,7 @@
       "construction_type": "B",
       "components": [],
       "prerequisites": [],
-      "mnemonic": "New primitive: open. Its bad sound will also help with CITY WALL.",
+      "mnemonic": "The wedge forks OPEN at the end. Pry the two ends apart and listen for the little crack that tells you the lid is finally loose.",
       "rare_or_alternate": false,
       "caveat": "Selected attested reading. Do not treat OPEN as the semantic contribution in every compound.",
       "additional_notes": "",
@@ -1951,7 +1963,7 @@
         58,
         61
       ],
-      "mnemonic": "An OPENed-up PERSON: a modern dissection-table story, not an asserted ancient etymology.",
+      "mnemonic": "Put OPEN inside PERSON. The CORPSE on the dissection table pops open at the seam and makes the new apprentice faint.",
       "rare_or_alternate": false,
       "caveat": "Graph and corpse reading verified. The open-and-lifeless story uses the selected OPEN primitive and is invented, not historical etymology.",
       "additional_notes": "",
@@ -1982,7 +1994,7 @@
       "prerequisites": [
         58
       ],
-      "mnemonic": "Two PEOPLE facing in opposition.",
+      "mnemonic": "Turn two PERSON signs to face each other. The entire CONFLICT starts because both of them want to get through the same doorway first.",
       "rare_or_alternate": false,
       "caveat": "OSL also gives adamin contest. Select one keyword; opposing-people story is a graphic mnemonic, not a demonstrated original etymology.",
       "additional_notes": "",
@@ -2009,7 +2021,7 @@
       "construction_type": "B",
       "components": [],
       "prerequisites": [],
-      "mnemonic": "New primitive: fire, read izi.",
+      "mnemonic": "The thicker wedges pin a bundle of kindling. The FIRE spits from between them and sends a burning crumb into your sleeve.",
       "rare_or_alternate": false,
       "caveat": "",
       "additional_notes": "NE is the sign name; izi is the selected reading.",
@@ -2042,7 +2054,7 @@
         58,
         64
       ],
-      "mnemonic": "A PERSON with FIRE inside: ready to fight.",
+      "mnemonic": "Put FIRE inside PERSON. At the first shout of COMBAT the poor bastard hiccups a coal and lights his own belt.",
       "rare_or_alternate": false,
       "caveat": "Graph and combat reading verified; the person/fire connection is explicitly a modern mnemonic.",
       "additional_notes": "",
@@ -2069,7 +2081,7 @@
       "construction_type": "B",
       "components": [],
       "prerequisites": [],
-      "mnemonic": "New primitive: woman, read munus. Use FEMALE in animal compounds.",
+      "mnemonic": "Read the angular shape as a WOMAN’s skirt caught on a peg. Tug it free and keep that picture for FEMALE when the sign turns up with animals.",
       "rare_or_alternate": false,
       "caveat": "",
       "additional_notes": "SAL is the sign name; munus is the selected reading. sal, thin, is another value.",
@@ -2096,7 +2108,7 @@
       "construction_type": "B",
       "components": [],
       "prerequisites": [],
-      "mnemonic": "New primitive: cloth/garment.",
+      "mnemonic": "The long edges hold rumpled CLOTH stretched on a frame. Undo one corner and the whole sopping sheet wraps around your head.",
       "rare_or_alternate": false,
       "caveat": "",
       "additional_notes": "Textile/garment is the selected lexical domain.",
@@ -2129,7 +2141,7 @@
         66,
         67
       ],
-      "mnemonic": "A WOMAN in ceremonial CLOTH. Verified parts; invented robe story.",
+      "mnemonic": "WOMAN beside CLOTH. The LADY’s fine new train catches in the door and her guests think her furious tug is a curtsy.",
       "rare_or_alternate": false,
       "caveat": "Graph and lady value verified. Robe story is a mnemonic; not a proven origin. A single encoded sign despite the component-style sign name.",
       "additional_notes": "",
@@ -2156,7 +2168,7 @@
       "construction_type": "B",
       "components": [],
       "prerequisites": [],
-      "mnemonic": "New primitive: sit, read tuš. This is KU, not the different precious-metal sign KU₃.",
+      "mnemonic": "The parallel strokes hold the seat between two posts. SIT fast and hear the narrow bench squeal as both posts move apart.",
       "rare_or_alternate": false,
       "caveat": "",
       "additional_notes": "",
@@ -2189,7 +2201,7 @@
         66,
         69
       ],
-      "mnemonic": "The WOMAN who SITs beside you: your sister. A memory story only.",
+      "mnemonic": "WOMAN sits beside SIT. Your SISTER takes the last spot and tells you there is a perfectly good piece of floor beside her.",
       "rare_or_alternate": false,
       "caveat": "Graph and sister value verified. Seated-sister story is invented from KU's tuš/SIT keyword. Distinguish from NIN=SAL.TUG₂.",
       "additional_notes": "",
@@ -2224,7 +2236,7 @@
         66,
         14
       ],
-      "mnemonic": "WOMAN + MOUNTAIN/foreign land. Worker/servant/slave varies with context; the keyword makes no universal claim about legal status.",
+      "mnemonic": "Put WOMAN beside MOUNTAIN with the picture of a distant land. A FEMALE WORKER arrives over the hill with her sack, which promptly rolls all the way back down.",
       "rare_or_alternate": false,
       "caveat": "Linear complex. Female worker, servant, and slave are attested senses; do not assume every occurrence denotes an enslaved person. Mountain/foreign-land explanation is traditional, not universal proof.",
       "additional_notes": "",
@@ -2257,7 +2269,7 @@
         35,
         6
       ],
-      "mnemonic": "A little SKY tucked into a BASKET cradle. A deliberate mnemonic; no mother-goddess etymology is claimed.",
+      "mnemonic": "Put SKY in BASKET. Your MOTHER tucks the starry baby in, then swears when the whole crib lights up at feeding time.",
       "rare_or_alternate": false,
       "caveat": "The later MOTHER reading and components are secure. The cradle/star story is modern; historical origin is not established by the decomposition.",
       "additional_notes": "",
@@ -2290,7 +2302,7 @@
         35,
         66
       ],
-      "mnemonic": "The WOMAN-containing BASKET/chamber.",
+      "mnemonic": "Put WOMAN inside BASKET. Tip the basket so the WOMB rocks, and feel the little passenger kick it back the other way.",
       "rare_or_alternate": false,
       "caveat": "Requires SAL first. Also ama₅ chamber/household. Composition and values verified; mnemonic is not a proven origin.",
       "additional_notes": "",
@@ -2317,7 +2329,7 @@
       "construction_type": "B",
       "components": [],
       "prerequisites": [],
-      "mnemonic": "Read dumu for child. SMALL, read tur, is another value of the same sign.",
+      "mnemonic": "A CHILD is a small wedge trying to get past your knee. The two sharp elbows in the sign are how the little bugger manages it.",
       "rare_or_alternate": false,
       "caveat": "",
       "additional_notes": "The same sign is also read tur, small; do not count DUMU and TUR as separate form cards.",
@@ -2344,7 +2356,7 @@
       "construction_type": "B",
       "components": [],
       "prerequisites": [],
-      "mnemonic": "New primitive: spouse; not restricted to wife.",
+      "mnemonic": "The two parts crowd onto the same bench. Your SPOUSE takes up half the space until the next time you try to lift the armrest.",
       "rare_or_alternate": false,
       "caveat": "Do not force it into the SAL family or restrict it to wife.",
       "additional_notes": "",
@@ -2371,7 +2383,7 @@
       "construction_type": "B",
       "components": [],
       "prerequisites": [],
-      "mnemonic": "New primitive: dog.",
+      "mnemonic": "The upright strokes hold the low body of a DOG. It plants both feet and drags its lead sideways through the only puddle.",
       "rare_or_alternate": false,
       "caveat": "",
       "additional_notes": "Selected lexical meaning.",
@@ -2406,7 +2418,7 @@
         66,
         76
       ],
-      "mnemonic": "FEMALE + DOG.",
+      "mnemonic": "FEMALE goes before DOG. The FEMALE DOG has got out again and leaves a long trail of muddy paw prints across the clean sheet.",
       "rare_or_alternate": false,
       "caveat": "Linear sign complex; Foxvog p.11 explicitly explains it as a semantic combination.",
       "additional_notes": "",
@@ -2414,7 +2426,10 @@
         "https://oracc.museum.upenn.edu/osl/signlist/l0083/o0002327/index.html",
         "https://cdli.earth/articles/cdlp/2.0.pdf"
       ],
-      "osl_id": "o0002327"
+      "osl_id": "o0002327",
+      "component_keywords": {
+        "SAL": "FEMALE"
+      }
     },
     {
       "order": 78,
@@ -2434,7 +2449,7 @@
       "construction_type": "B",
       "components": [],
       "prerequisites": [],
-      "mnemonic": "New primitive: donkey.",
+      "mnemonic": "Give the DONKEY stiff legs and a pack that sticks out at both ends. It gets halfway across a bridge before deciding to back up.",
       "rare_or_alternate": false,
       "caveat": "Broader equid use also occurs; donkey is the selected concrete keyword.",
       "additional_notes": "",
@@ -2469,14 +2484,17 @@
         66,
         78
       ],
-      "mnemonic": "FEMALE + DONKEY.",
+      "mnemonic": "FEMALE goes before DONKEY. The FEMALE DONKEY looks at your heavy pack, turns slowly, and walks back into the barn with the door still attached.",
       "rare_or_alternate": false,
       "caveat": "Linear sign complex. Animal sex specification is also explicitly discussed in ISAC animal-classification scholarship.",
       "additional_notes": "",
       "sources": [
         "https://oracc.museum.upenn.edu/osl/signlist/l0083/o0002295/index.html"
       ],
-      "osl_id": "o0002295"
+      "osl_id": "o0002295",
+      "component_keywords": {
+        "SAL": "FEMALE"
+      }
     },
     {
       "order": 80,
@@ -2496,7 +2514,7 @@
       "construction_type": "B",
       "components": [],
       "prerequisites": [],
-      "mnemonic": "New primitive: fish, read ku₆. Unicode calls the sign HA.",
+      "mnemonic": "The wedges cross like fins on a FISH. The body slips from between your fingers and leaves only the tail hitting your palm.",
       "rare_or_alternate": false,
       "caveat": "HA is the sign name; ku₆ is the selected reading for fish.",
       "additional_notes": "HA is the sign name; ku₆ is the selected Sumerian reading.",
@@ -2529,7 +2547,7 @@
         5,
         80
       ],
-      "mnemonic": "A FISH vanishes into WATER.",
+      "mnemonic": "Put FISH inside WATER. Watch it DISAPPEAR so abruptly that your cat keeps swiping at the spot for the next ten minutes.",
       "rare_or_alternate": false,
       "caveat": "Graphic composition and disappear reading verified; story is a modern mnemonic, not a proven historical etymology.",
       "additional_notes": "",
@@ -2556,7 +2574,7 @@
       "construction_type": "B",
       "components": [],
       "prerequisites": [],
-      "mnemonic": "New primitive: bird, read mušen. Unicode calls the sign HU.",
+      "mnemonic": "Give the little upright body the neck of a BIRD. It plants its feet on the windowsill and sticks its beak right into your breakfast.",
       "rare_or_alternate": false,
       "caveat": "",
       "additional_notes": "HU is the sign name; mušen is the selected reading.",
@@ -2583,7 +2601,7 @@
       "construction_type": "B",
       "components": [],
       "prerequisites": [],
-      "mnemonic": "New primitive: sheep, read udu. Distinct from LU₂, PERSON.",
+      "mnemonic": "Make the frame a pen with one SHEEP in it. It bolts at the first snip of the shears and walks away with one bald stripe.",
       "rare_or_alternate": false,
       "caveat": "",
       "additional_notes": "Distinct from LU₂, person.",
@@ -2610,7 +2628,7 @@
       "construction_type": "B",
       "components": [],
       "prerequisites": [],
-      "mnemonic": "New primitive: ox/bull, often transliterated gu₄.",
+      "mnemonic": "The paired strokes are the yoke on an OX. The ox pulls once and the only thing keeping you behind the plow is the mud.",
       "rare_or_alternate": false,
       "caveat": "",
       "additional_notes": "Also conventionally transliterated gu₄.",
@@ -2637,7 +2655,7 @@
       "construction_type": "B",
       "components": [],
       "prerequisites": [],
-      "mnemonic": "New primitive: goat.",
+      "mnemonic": "The sharp end is a GOAT’s horn just clearing the fence. The rest of the goat follows before you can get the washing down.",
       "rare_or_alternate": false,
       "caveat": "",
       "additional_notes": "Also maš₂, interest.",
@@ -2664,7 +2682,7 @@
       "construction_type": "B",
       "components": [],
       "prerequisites": [],
-      "mnemonic": "New primitive: pig, read šah₂. DUN also has a dig value.",
+      "mnemonic": "Treat the wedges as the PIG’s snout and the trough it roots in. It digs until your clean boots are wearing more mud than the pig.",
       "rare_or_alternate": false,
       "caveat": "",
       "additional_notes": "Also dun, dig. Distinct from ŠUBUR.",
@@ -2691,7 +2709,7 @@
       "construction_type": "B",
       "components": [],
       "prerequisites": [],
-      "mnemonic": "New primitive: pot.",
+      "mnemonic": "The narrow marks press against the belly of a POT. Tip the pot to sniff what is in it and warm lentils run down your chin.",
       "rare_or_alternate": false,
       "caveat": "Selected attested value.",
       "additional_notes": "A vessel; dug₄, speak, belongs to a different usual sign, KA.",
@@ -2718,7 +2736,7 @@
       "construction_type": "B",
       "components": [],
       "prerequisites": [],
-      "mnemonic": "New primitive: milk. Different from GA₂, BASKET.",
+      "mnemonic": "Hold the straight strokes like the rim of a bucket. The last drop of MILK falls from high enough to splash the person milking into both eyes.",
       "rare_or_alternate": false,
       "caveat": "",
       "additional_notes": "Selected lexical meaning.",
@@ -2745,7 +2763,7 @@
       "construction_type": "B",
       "components": [],
       "prerequisites": [],
-      "mnemonic": "New primitive: beer, read kaš.",
+      "mnemonic": "The low strokes are where the BEER sits in your mug. Rock it a little and the foam walks up the other side and out.",
       "rare_or_alternate": false,
       "caveat": "",
       "additional_notes": "BI is the sign name; kaš is the selected Sumerian reading.",
@@ -2772,7 +2790,7 @@
       "construction_type": "B",
       "components": [],
       "prerequisites": [],
-      "mnemonic": "New primitive: oil, read i₃. Unicode calls the sign NI.",
+      "mnemonic": "See OIL spreading across the tray. Tilt the wedge-like edge toward you and make the one spot on your shirt that never comes out.",
       "rare_or_alternate": false,
       "caveat": "",
       "additional_notes": "NI is the sign name; i₃ is the selected reading. This is not Unicode I.",
@@ -2799,7 +2817,7 @@
       "construction_type": "B",
       "components": [],
       "prerequisites": [],
-      "mnemonic": "New primitive: skin, read kuš; su is also associated with flesh/body.",
+      "mnemonic": "Stretch the SKIN by its edges as if it were a drum. One tap makes the whole hide shiver and flick a loose hair into your nose.",
       "rare_or_alternate": false,
       "caveat": "",
       "additional_notes": "The reading su can mean flesh; kuš, skin, is the selected reading.",
@@ -2826,7 +2844,7 @@
       "construction_type": "B",
       "components": [],
       "prerequisites": [],
-      "mnemonic": "New primitive: house.",
+      "mnemonic": "The tall wedge holds up the roof of a HOUSE. You set your cup on the edge and the house settles just far enough to slide it off.",
       "rare_or_alternate": false,
       "caveat": "Selected attested value.",
       "additional_notes": "The house/temple semantic domain.",
@@ -2853,7 +2871,7 @@
       "construction_type": "B",
       "components": [],
       "prerequisites": [],
-      "mnemonic": "New primitive: festival. Its enclosure-like frame is used in CITY WALL.",
+      "mnemonic": "Think of the frame of EZEN as a FESTIVAL ground. Somebody opens a booth on every corner and the smell of cooking comes at you from all four sides.",
       "rare_or_alternate": false,
       "caveat": "",
       "additional_notes": "",
@@ -2886,7 +2904,7 @@
         93,
         61
       ],
-      "mnemonic": "An enclosure frame + the sound bad, pointing to bad₃. Not festival + open as a semantic equation.",
+      "mnemonic": "The FESTIVAL frame catches the sound BAD. Shout BAD at the CITY WALL and hear the echo come back like a mason cursing from inside.",
       "rare_or_alternate": false,
       "caveat": "Foxvog explicitly identifies BAD as phonetic here. The standalone EZEN keyword FESTIVAL and BAD keyword OPEN do not explain the historical meaning.",
       "additional_notes": "",
@@ -2894,7 +2912,10 @@
         "https://oracc.museum.upenn.edu/osl/signlist/l0069/o0001104/index.html",
         "https://cdli.earth/articles/cdlp/2.0.pdf"
       ],
-      "osl_id": "o0001104"
+      "osl_id": "o0001104",
+      "component_keywords": {
+        "BAD": "sound cue"
+      }
     },
     {
       "order": 95,
@@ -2914,7 +2935,7 @@
       "construction_type": "B",
       "components": [],
       "prerequisites": [],
-      "mnemonic": "New primitive: tablet. With SAR in its WRITE value, this unlocks dub-sar, scribe.",
+      "mnemonic": "Press the faces of the TABLET flat before you WRITE. Drop it wet and the square edge picks up a perfect impression of someone else’s toes.",
       "rare_or_alternate": false,
       "caveat": "",
       "additional_notes": "Also kišib₃, seal.",
@@ -2941,7 +2962,7 @@
       "construction_type": "B",
       "components": [],
       "prerequisites": [],
-      "mnemonic": "New primitive: lord; also the en priestly office.",
+      "mnemonic": "The upper wedges are the LORD’s stiff collar. He turns to look down on you and has to turn his entire body with it.",
       "rare_or_alternate": false,
       "caveat": "",
       "additional_notes": "Also the en-priest.",
@@ -2968,7 +2989,7 @@
       "construction_type": "B",
       "components": [],
       "prerequisites": [],
-      "mnemonic": "New primitive: know. The common TOOTH reading zu₂ belongs to KA, not a new tooth component here.",
+      "mnemonic": "Treat the packed short wedges like facts on a shelf. You KNOW where they all are until someone moves the shelf two feet to the left.",
       "rare_or_alternate": false,
       "caveat": "",
       "additional_notes": "The selected meaning is know; tooth is normally written with KA read zu₂.",
@@ -2995,7 +3016,7 @@
       "construction_type": "B",
       "components": [],
       "prerequisites": [],
-      "mnemonic": "New primitive: fate; the sign also participates in abstract noun formation.",
+      "mnemonic": "The crowded wedges make a tangle that FATE ties around your boots. Each direction you choose pulls you tighter into the next knot.",
       "rare_or_alternate": false,
       "caveat": "",
       "additional_notes": "Selected lexical meaning.",
@@ -3022,7 +3043,7 @@
       "construction_type": "B",
       "components": [],
       "prerequisites": [],
-      "mnemonic": "New primitive: name. YEAR and the mu- verbal prefix are later readings/functions.",
+      "mnemonic": "The little angles repeat as if everyone were echoing your NAME. The last corner spits out the sound the way your mother said it when you were in trouble.",
       "rare_or_alternate": false,
       "caveat": "",
       "additional_notes": "Year is another common lexical meaning of the same sign.",
@@ -3049,7 +3070,7 @@
       "construction_type": "B",
       "components": [],
       "prerequisites": [],
-      "mnemonic": "New primitive: arrow. RIB and LIVE are useful later readings reached by sound association.",
+      "mnemonic": "Follow the shafts toward the point of an ARROW. Let it fly just past your RIB and be grateful you get to LIVE through the story.",
       "rare_or_alternate": false,
       "caveat": "",
       "additional_notes": "Also ti, rib, and til₃, live. Arrow is the selected mnemonic keyword.",

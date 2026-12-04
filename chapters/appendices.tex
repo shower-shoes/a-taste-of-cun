@@ -1,10 +1,25 @@
 \ReferenceHeading{Keyword index}
-\input{chapters/index}
+\begin{multicols}{2}
+  \small\raggedcolumns
+  \setlength{\parskip}{.4em}
+  \directlua{book.keyword_index()}
+\end{multicols}
 
-\ReferenceHeading{Sources}
+\ReferenceHeading{Sign and source index}
+
+The blue numbers return to the study cards. The uppercase names identify the
+written forms. The italic text gives selected readings.
+
 \SourceLink{https://oracc.museum.upenn.edu/osl/signlist/Overview/index.html}{Oracc Sign List (OSL)}\par
 \SourceLink{https://oracc.museum.upenn.edu/epsd2/}{Electronic Pennsylvania Sumerian Dictionary (ePSD2)}\par
 \SourceLink{https://oracc.museum.upenn.edu/dcclt/signlists/signlists/}{Digital Corpus of Cuneiform Lexical Texts (DCCLT)}\par
 \SourceLink{https://cdli.earth/articles/cdlp/2.0.pdf}{Daniel A. Foxvog, \emph{Introduction to Sumerian Grammar}, pp.~8–13}\par
-\SourceLink{https://etcsl.orinst.ox.ac.uk/edition2/cuneiformwriting.php}{Oxford ETCSL, Cuneiform Writing}\par
+\SourceLink{https://cdli.earth/articles/cdlp/3.0.pdf}{Daniel A. Foxvog, \emph{Elementary Sumerian Glossary}, 2016 teaching handout}\par
+\SourceLink{https://etcsl.orinst.ox.ac.uk/edition2/signlist.php}{Oxford ETCSL Sign List}\par
 \SourceLink{https://www.unicode.org/reports/tr56/}{Unicode Cuneiform Sign Lists}\par
+
+\begin{multicols}{2}
+  \small\raggedcolumns
+  \setlength{\parskip}{.55em}
+  \directlua{book.reference_index()}
+\end{multicols}

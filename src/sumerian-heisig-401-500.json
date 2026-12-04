@@ -1,0 +1,3406 @@
+{
+  "title": "Remembering Sumerian, Volume V (401–500)",
+  "scope": "100 additional single-character signs and numeric forms.",
+  "method": "Learn uppercase sign names and reuse earlier forms as components. Use the story to recall the displayed form.",
+  "notation": {
+    "×": "one sign within another",
+    "%": "crossed components",
+    "&": "stacked components",
+    ".": "adjacent components",
+    "@g": "gunu, added hatching",
+    "@s": "sheshig, added strokes",
+    "@t": "tenu, tilted form"
+  },
+  "general_sources": [
+    {
+      "title": "Oracc Sign List (CC0)",
+      "url": "https://github.com/oracc/osl/blob/master/00lib/osl.asl"
+    },
+    {
+      "title": "Daniel A. Foxvog, Elementary Sumerian Glossary",
+      "url": "https://cdli.earth/articles/cdlp/3.0.pdf"
+    },
+    {
+      "title": "Unicode Cuneiform Sign Lists",
+      "url": "https://www.unicode.org/reports/tr56/"
+    }
+  ],
+  "sections": [
+    {
+      "number": 41,
+      "first": 401,
+      "last": 410,
+      "title": "What people do and where they live"
+    },
+    {
+      "number": 42,
+      "first": 411,
+      "last": 420,
+      "title": "Princes, petitions, and the people who wait"
+    },
+    {
+      "number": 43,
+      "first": 421,
+      "last": 430,
+      "title": "Count the wedges"
+    },
+    {
+      "number": 44,
+      "first": 431,
+      "last": 440,
+      "title": "The mouth of the harp"
+    },
+    {
+      "number": 45,
+      "first": 441,
+      "last": 450,
+      "title": "Left, right, and the wrong side of town"
+    },
+    {
+      "number": 46,
+      "first": 451,
+      "last": 460,
+      "title": "The basket that seems to hold everything"
+    },
+    {
+      "number": 47,
+      "first": 461,
+      "last": 470,
+      "title": "Night guests and bad omens"
+    },
+    {
+      "number": 48,
+      "first": 471,
+      "last": 480,
+      "title": "Shoulders, combs, and shirts"
+    },
+    {
+      "number": 49,
+      "first": 481,
+      "last": 490,
+      "title": "More, less, and just enough"
+    },
+    {
+      "number": 50,
+      "first": 491,
+      "last": 500,
+      "title": "The city, the scent jar, and two lions"
+    }
+  ],
+  "entries": [
+    {
+      "order": 401,
+      "section": 41,
+      "section_title": "What people do and where they live",
+      "glyph": "𒉡",
+      "sign_name": "NU",
+      "keyword": "NO",
+      "selected_reading": "nu",
+      "codepoints": [
+        "U+12261"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN NU"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "Put the wedge like a barrier across an unwanted offer. NO, you do not want the salesman’s goat, especially now that it has eaten the receipt.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L33825",
+        "https://cdli.earth/articles/cdlp/3.0.pdf#page=49"
+      ],
+      "osl_id": "o0000487",
+      "component_keywords": {},
+      "glossary_page": 49
+    },
+    {
+      "order": 402,
+      "section": 41,
+      "section_title": "What people do and where they live",
+      "glyph": "𒀝",
+      "sign_name": "AK",
+      "keyword": "DO",
+      "selected_reading": "a₅",
+      "codepoints": [
+        "U+1201D"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN AK"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "Make the projecting wedges the jaws of a tool. You say you will DO the job yourself, then clamp the tool onto the end of your apron.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L2647",
+        "https://cdli.earth/articles/cdlp/3.0.pdf#page=5"
+      ],
+      "osl_id": "o0000093",
+      "component_keywords": {},
+      "glossary_page": 5
+    },
+    {
+      "order": 403,
+      "section": 41,
+      "section_title": "What people do and where they live",
+      "glyph": "𒌇",
+      "sign_name": "TUK",
+      "keyword": "ACQUIRE",
+      "selected_reading": "tuku",
+      "codepoints": [
+        "U+12307"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN TUK"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "Close the little wedge cluster around something shiny. ACQUIRE it before anyone notices you bought a second-hand key to your own house.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L44207",
+        "https://cdli.earth/articles/cdlp/3.0.pdf#page=64"
+      ],
+      "osl_id": "o0000558",
+      "component_keywords": {},
+      "glossary_page": 64
+    },
+    {
+      "order": 404,
+      "section": 41,
+      "section_title": "What people do and where they live",
+      "glyph": "𒁄",
+      "sign_name": "BAL",
+      "keyword": "CROSS OVER",
+      "selected_reading": "bal",
+      "codepoints": [
+        "U+12044"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN BAL"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "The long wedge is a pole stretched between two banks. CROSS OVER, hear it crack, and look down to see one shoe already floating away.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L4885",
+        "https://cdli.earth/articles/cdlp/3.0.pdf#page=10"
+      ],
+      "osl_id": "o0000118",
+      "component_keywords": {},
+      "glossary_page": 10
+    },
+    {
+      "order": 405,
+      "section": 41,
+      "section_title": "What people do and where they live",
+      "glyph": "𒂉",
+      "sign_name": "DUR₂",
+      "keyword": "DWELL",
+      "selected_reading": "durun",
+      "codepoints": [
+        "U+12089"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN DUR2"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "Fit the base into the corner like a mat. You DWELL there so long that when you get up the floor has an exact impression of your butt.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L8740",
+        "https://cdli.earth/articles/cdlp/3.0.pdf#page=64"
+      ],
+      "osl_id": "o0000165",
+      "component_keywords": {},
+      "glossary_page": 64
+    },
+    {
+      "order": 406,
+      "section": 41,
+      "section_title": "What people do and where they live",
+      "glyph": "𒂕",
+      "sign_name": "EGIR",
+      "keyword": "BEHIND",
+      "selected_reading": "eger",
+      "codepoints": [
+        "U+12095"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN EGIR"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "Give the long strokes a front and hide a little wedge at the back. You are BEHIND in a parade, marching in the wrong direction with perfect confidence.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L9318",
+        "https://cdli.earth/articles/cdlp/3.0.pdf#page=17"
+      ],
+      "osl_id": "o0000168",
+      "component_keywords": {},
+      "glossary_page": 17
+    },
+    {
+      "order": 407,
+      "section": 41,
+      "section_title": "What people do and where they live",
+      "glyph": "𒌧",
+      "sign_name": "KALAM",
+      "keyword": "HOMELAND",
+      "selected_reading": "kalam",
+      "codepoints": [
+        "U+12327"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN UN GUNU"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "Make the edges a hill and a boundary you know by heart. You smell bread from your HOMELAND the moment you step across the line.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L22089",
+        "https://cdli.earth/articles/cdlp/3.0.pdf#page=34"
+      ],
+      "osl_id": "o0000574",
+      "component_keywords": {},
+      "glossary_page": 34
+    },
+    {
+      "order": 408,
+      "section": 41,
+      "section_title": "What people do and where they live",
+      "glyph": "𒌦",
+      "sign_name": "KALAM@g",
+      "keyword": "POPULATION",
+      "selected_reading": "uŋ₃",
+      "codepoints": [
+        "U+12326"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN UN"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "KALAM",
+        "@g"
+      ],
+      "prerequisites": [
+        407,
+        120
+      ],
+      "mnemonic": "The HOMELAND sprouts BRISTLES, one for each person. The census taker keeps getting scratched by people who refuse to stand still.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L22121",
+        "https://cdli.earth/articles/cdlp/3.0.pdf#page=67"
+      ],
+      "osl_id": "o0000575",
+      "component_keywords": {
+        "@g": "BRISTLES"
+      },
+      "glossary_page": 67
+    },
+    {
+      "order": 409,
+      "section": 41,
+      "section_title": "What people do and where they live",
+      "glyph": "𒄨",
+      "sign_name": "GURUŠ",
+      "keyword": "LABORER",
+      "selected_reading": "ŋuruš",
+      "codepoints": [
+        "U+12128"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN GURUSH"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "The long stroke rests across the LABORER’s shoulders. The load at one end slips downhill and he spends his lunch break getting it back up.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L16812",
+        "https://cdli.earth/articles/cdlp/3.0.pdf#page=28"
+      ],
+      "osl_id": "o0000228",
+      "component_keywords": {},
+      "glossary_page": 28
+    },
+    {
+      "order": 410,
+      "section": 41,
+      "section_title": "What people do and where they live",
+      "glyph": "𒀴",
+      "sign_name": "ARAD",
+      "keyword": "SERVANT",
+      "selected_reading": "arad",
+      "codepoints": [
+        "U+12034"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN ARAD"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "The stout wedge bears a tray braced by smaller wedges. The SERVANT has to carry the lot one-handed while fending off a goat with the other.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L3918",
+        "https://cdli.earth/articles/cdlp/3.0.pdf#page=33"
+      ],
+      "osl_id": "o0000103",
+      "component_keywords": {},
+      "glossary_page": 33
+    },
+    {
+      "order": 411,
+      "section": 42,
+      "section_title": "Princes, petitions, and the people who wait",
+      "glyph": "𒀵",
+      "sign_name": "ARAD×KUR",
+      "keyword": "BONDSERVANT",
+      "selected_reading": "arad₂",
+      "codepoints": [
+        "U+12035"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN ARAD TIMES KUR"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "ARAD",
+        "KUR"
+      ],
+      "prerequisites": [
+        410,
+        14
+      ],
+      "mnemonic": "A MOUNTAIN lodges inside the SERVANT’s tray. The BONDSERVANT is ordered to carry it over another mountain before dinner.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L3999",
+        "https://cdli.earth/articles/cdlp/3.0.pdf#page=33"
+      ],
+      "osl_id": "o0000843",
+      "component_keywords": {},
+      "glossary_page": 33
+    },
+    {
+      "order": 412,
+      "section": 42,
+      "section_title": "Princes, petitions, and the people who wait",
+      "glyph": "𒇾",
+      "sign_name": "LU₂×AL",
+      "keyword": "WEEDER",
+      "selected_reading": "dubal₅",
+      "codepoints": [
+        "U+121FE"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN LU2 TIMES AL"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "LU₂",
+        "AL"
+      ],
+      "prerequisites": [
+        58,
+        252
+      ],
+      "mnemonic": "HOE gets inside PERSON. The WEEDER cannot put the hoe down and turns the entire path into furrows on the way home.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L28704"
+      ],
+      "osl_id": "o0001964",
+      "component_keywords": {},
+      "keyword_kind": "visual"
+    },
+    {
+      "order": 413,
+      "section": 42,
+      "section_title": "Princes, petitions, and the people who wait",
+      "glyph": "𒂚",
+      "sign_name": "EN×ME",
+      "keyword": "DREAM READER",
+      "selected_reading": "ensi₃",
+      "codepoints": [
+        "U+1209A"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN EN TIMES ME"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "EN",
+        "ME"
+      ],
+      "prerequisites": [
+        96,
+        43
+      ],
+      "mnemonic": "BEING slips inside the LORD while he sleeps. The DREAM READER says the small person in there wants breakfast and is sick of the royal snoring.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L9921",
+        "https://cdli.earth/articles/cdlp/3.0.pdf#page=18"
+      ],
+      "osl_id": "o0001083",
+      "component_keywords": {},
+      "glossary_page": 18
+    },
+    {
+      "order": 414,
+      "section": 42,
+      "section_title": "Princes, petitions, and the people who wait",
+      "glyph": "𒃽",
+      "sign_name": "GAŠAN",
+      "keyword": "MISTRESS",
+      "selected_reading": "gašan",
+      "codepoints": [
+        "U+120FD"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN GASHAN"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "The upright is the MISTRESS holding court and the little wedges are people waiting to speak. She makes them wait while she sharpens the point of her pen.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L14243",
+        "https://cdli.earth/articles/cdlp/3.0.pdf#page=48"
+      ],
+      "osl_id": "o0000205",
+      "component_keywords": {},
+      "glossary_page": 48
+    },
+    {
+      "order": 415,
+      "section": 42,
+      "section_title": "Princes, petitions, and the people who wait",
+      "glyph": "𒉪",
+      "sign_name": "NUN&NUN",
+      "keyword": "CONFIDENCE",
+      "selected_reading": "nir",
+      "codepoints": [
+        "U+1226A"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN NUN OVER NUN"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "NUN"
+      ],
+      "prerequisites": [
+        45
+      ],
+      "mnemonic": "Stack one PRINCE on another. The upper one has absolute CONFIDENCE until the lower one announces that he has to sneeze.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L34391",
+        "https://cdli.earth/articles/cdlp/3.0.pdf#page=48"
+      ],
+      "osl_id": "o0002123",
+      "component_keywords": {},
+      "glossary_page": 48
+    },
+    {
+      "order": 416,
+      "section": 42,
+      "section_title": "Princes, petitions, and the people who wait",
+      "glyph": "𒉫",
+      "sign_name": "NUN%NUN",
+      "keyword": "DISPUTE",
+      "selected_reading": "adamin₄",
+      "codepoints": [
+        "U+1226B"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN NUN CROSSING NUN"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "NUN"
+      ],
+      "prerequisites": [
+        45
+      ],
+      "mnemonic": "Cross two PRINCES at a doorway. They are having a DISPUTE over who goes first, and the servant keeps shutting the door on both.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L34440",
+        "https://cdli.earth/articles/cdlp/3.0.pdf#page=3"
+      ],
+      "osl_id": "o0002122",
+      "component_keywords": {},
+      "glossary_page": 3
+    },
+    {
+      "order": 417,
+      "section": 42,
+      "section_title": "Princes, petitions, and the people who wait",
+      "glyph": "𒇭",
+      "sign_name": "LAGAR×ŠE",
+      "keyword": "THRESHED GRAIN",
+      "selected_reading": "su₇",
+      "codepoints": [
+        "U+121ED"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN LAGAR TIMES SHE"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "LAGAR",
+        "ŠE"
+      ],
+      "prerequisites": [
+        348,
+        28
+      ],
+      "mnemonic": "BARLEY has got inside the VIZIER’s robe. He shakes out a heap of THRESHED GRAIN and issues the next decree with straw still in his socks.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L26104"
+      ],
+      "osl_id": "o0001853",
+      "component_keywords": {},
+      "keyword_kind": "visual"
+    },
+    {
+      "order": 418,
+      "section": 42,
+      "section_title": "Princes, petitions, and the people who wait",
+      "glyph": "𒆘",
+      "sign_name": "KAL×BAD",
+      "keyword": "GUARDIAN SPIRIT",
+      "selected_reading": "alad",
+      "codepoints": [
+        "U+12198"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN KAL TIMES BAD"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "KAL",
+        "BAD"
+      ],
+      "prerequisites": [
+        56,
+        61
+      ],
+      "mnemonic": "Put OPEN inside STRONG. The GUARDIAN SPIRIT pries its own chest open and produces a spare key to the door you are trying to kick down.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L22062",
+        "https://cdli.earth/articles/cdlp/3.0.pdf#page=7"
+      ],
+      "osl_id": "o0001578",
+      "component_keywords": {},
+      "glossary_page": 7
+    },
+    {
+      "order": 419,
+      "section": 42,
+      "section_title": "Princes, petitions, and the people who wait",
+      "glyph": "𒇄",
+      "sign_name": "LAGAB×GA",
+      "keyword": "MILK VAT",
+      "selected_reading": "sidug₂",
+      "codepoints": [
+        "U+121C4"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN LAGAB TIMES GA"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "LAGAB",
+        "GA"
+      ],
+      "prerequisites": [
+        15,
+        88
+      ],
+      "mnemonic": "Put MILK inside ENCLOSURE. The dairy hand climbs the side of the MILK VAT and loses a boot when the lid knocks him in.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L25074"
+      ],
+      "osl_id": "o0001809",
+      "component_keywords": {},
+      "keyword_kind": "visual"
+    },
+    {
+      "order": 420,
+      "section": 42,
+      "section_title": "Princes, petitions, and the people who wait",
+      "glyph": "𒇃",
+      "sign_name": "LAGAB×EN",
+      "keyword": "LORD’S BOOTH",
+      "selected_reading": "bara₅",
+      "codepoints": [
+        "U+121C3"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN LAGAB TIMES EN"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "LAGAB",
+        "EN"
+      ],
+      "prerequisites": [
+        15,
+        96
+      ],
+      "mnemonic": "Shut LORD inside ENCLOSURE. At the LORD’S BOOTH you have to announce your petition through the hole he cut for his nose.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L25060"
+      ],
+      "osl_id": "o0001807",
+      "component_keywords": {},
+      "keyword_kind": "visual"
+    },
+    {
+      "order": 421,
+      "section": 43,
+      "section_title": "Count the wedges",
+      "glyph": "𒐈",
+      "sign_name": "3(DIŠ)",
+      "keyword": "THREE",
+      "selected_reading": "3(diš)",
+      "codepoints": [
+        "U+12408"
+      ],
+      "unicode_names": [
+        "CUNEIFORM NUMERIC SIGN THREE DISH"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "DIŠ"
+      ],
+      "prerequisites": [
+        2
+      ],
+      "mnemonic": "Group three upright VERTICAL ONE wedges as three guests. The third puts his elbow on the table and knocks the other two off their stools.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L51302",
+        "https://www.unicode.org/reports/tr56/"
+      ],
+      "osl_id": "o0223401",
+      "component_keywords": {}
+    },
+    {
+      "order": 422,
+      "section": 43,
+      "section_title": "Count the wedges",
+      "glyph": "𒐉",
+      "sign_name": "4(DIŠ)",
+      "keyword": "FOUR",
+      "selected_reading": "4(diš)",
+      "codepoints": [
+        "U+12409"
+      ],
+      "unicode_names": [
+        "CUNEIFORM NUMERIC SIGN FOUR DISH"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "DIŠ"
+      ],
+      "prerequisites": [
+        2
+      ],
+      "mnemonic": "Write FOUR upright marks in the cluster you see. They are the four legs a chair ought to have before you let the king sit on it.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L51322",
+        "https://www.unicode.org/reports/tr56/"
+      ],
+      "osl_id": "o0000040",
+      "component_keywords": {}
+    },
+    {
+      "order": 423,
+      "section": 43,
+      "section_title": "Count the wedges",
+      "glyph": "𒐊",
+      "sign_name": "5(DIŠ)",
+      "keyword": "FIVE",
+      "selected_reading": "5(diš)",
+      "codepoints": [
+        "U+1240A"
+      ],
+      "unicode_names": [
+        "CUNEIFORM NUMERIC SIGN FIVE DISH"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "DIŠ"
+      ],
+      "prerequisites": [
+        2
+      ],
+      "mnemonic": "The tighter group of upright wedges is FIVE fingers refusing to let go of a honey pot. Pull them free and hear five sticky pops.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L51357",
+        "https://www.unicode.org/reports/tr56/"
+      ],
+      "osl_id": "o0000052",
+      "component_keywords": {}
+    },
+    {
+      "order": 424,
+      "section": 43,
+      "section_title": "Count the wedges",
+      "glyph": "𒐋",
+      "sign_name": "6(DIŠ)",
+      "keyword": "SIX",
+      "selected_reading": "6(diš)",
+      "codepoints": [
+        "U+1240B"
+      ],
+      "unicode_names": [
+        "CUNEIFORM NUMERIC SIGN SIX DISH"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "DIŠ"
+      ],
+      "prerequisites": [
+        2
+      ],
+      "mnemonic": "Copy the two ranks of upright wedges to seat SIX fidgeting schoolchildren. The back row pokes the front row with all three styluses.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L51389",
+        "https://www.unicode.org/reports/tr56/"
+      ],
+      "osl_id": "o0000062",
+      "component_keywords": {}
+    },
+    {
+      "order": 425,
+      "section": 43,
+      "section_title": "Count the wedges",
+      "glyph": "𒐌",
+      "sign_name": "7(DIŠ)",
+      "keyword": "SEVEN",
+      "selected_reading": "7(diš)",
+      "codepoints": [
+        "U+1240C"
+      ],
+      "unicode_names": [
+        "CUNEIFORM NUMERIC SIGN SEVEN DISH"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "DIŠ"
+      ],
+      "prerequisites": [
+        2
+      ],
+      "mnemonic": "Put SEVEN upright wedges on the cake in the sign’s clusters. Light them one by one and sing faster as the wax reaches the icing.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L51426",
+        "https://www.unicode.org/reports/tr56/"
+      ],
+      "osl_id": "o0000068",
+      "component_keywords": {}
+    },
+    {
+      "order": 426,
+      "section": 43,
+      "section_title": "Count the wedges",
+      "glyph": "𒐍",
+      "sign_name": "8(DIŠ)",
+      "keyword": "EIGHT",
+      "selected_reading": "8(diš)",
+      "codepoints": [
+        "U+1240D"
+      ],
+      "unicode_names": [
+        "CUNEIFORM NUMERIC SIGN EIGHT DISH"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "DIŠ"
+      ],
+      "prerequisites": [
+        2
+      ],
+      "mnemonic": "Pack EIGHT upright wedges into their tight ranks like boots by the door. One boot still has an angry foot in it.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L51496",
+        "https://www.unicode.org/reports/tr56/"
+      ],
+      "osl_id": "o0000589",
+      "component_keywords": {}
+    },
+    {
+      "order": 427,
+      "section": 43,
+      "section_title": "Count the wedges",
+      "glyph": "𒐎",
+      "sign_name": "9(DIŠ)",
+      "keyword": "NINE",
+      "selected_reading": "9(diš)",
+      "codepoints": [
+        "U+1240E"
+      ],
+      "unicode_names": [
+        "CUNEIFORM NUMERIC SIGN NINE DISH"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "DIŠ"
+      ],
+      "prerequisites": [
+        2
+      ],
+      "mnemonic": "Make the upright strokes into a schoolroom full of NINE noisy mouths. Draw each little row before the teacher comes back.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L51537",
+        "https://www.unicode.org/reports/tr56/"
+      ],
+      "osl_id": "o0223456",
+      "component_keywords": {}
+    },
+    {
+      "order": 428,
+      "section": 43,
+      "section_title": "Count the wedges",
+      "glyph": "𒎙",
+      "sign_name": "U.U",
+      "keyword": "TWENTY",
+      "selected_reading": "2(u)",
+      "codepoints": [
+        "U+12399"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN U U"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "U"
+      ],
+      "prerequisites": [
+        4
+      ],
+      "mnemonic": "Set two TEN wedges shoulder to shoulder. The merchant counts TWENTY out loud, then quietly tries to pocket one of the tens.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L45143",
+        "https://www.unicode.org/reports/tr56/"
+      ],
+      "osl_id": "o0002475",
+      "component_keywords": {}
+    },
+    {
+      "order": 429,
+      "section": 43,
+      "section_title": "Count the wedges",
+      "glyph": "𒌍",
+      "sign_name": "U.U.U",
+      "keyword": "THIRTY",
+      "selected_reading": "3(u)",
+      "codepoints": [
+        "U+1230D"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN U U U"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "U"
+      ],
+      "prerequisites": [
+        4
+      ],
+      "mnemonic": "Put three TEN wedges together. THIRTY days of bread are due and you already ate the tenth, twentieth, and thirtieth loaves.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L45225",
+        "https://www.unicode.org/reports/tr56/"
+      ],
+      "osl_id": "o0002471",
+      "component_keywords": {}
+    },
+    {
+      "order": 430,
+      "section": 43,
+      "section_title": "Count the wedges",
+      "glyph": "𒊹",
+      "sign_name": "ŠAR₂",
+      "keyword": "THIRTY-SIX HUNDRED",
+      "selected_reading": "šar₂",
+      "codepoints": [
+        "U+122B9"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN SHAR2"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "Make the round sign a lump of clay stamped on a grain sack. The clerk can write THIRTY-SIX HUNDRED with one press, then has to count every grain when the sack splits.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L40124",
+        "https://www.unicode.org/reports/tr56/"
+      ],
+      "osl_id": "o0002827",
+      "component_keywords": {}
+    },
+    {
+      "order": 431,
+      "section": 44,
+      "section_title": "The mouth of the harp",
+      "glyph": "𒁆",
+      "sign_name": "BALAG",
+      "keyword": "HARP",
+      "selected_reading": "balaŋ",
+      "codepoints": [
+        "U+12046"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN BALAG"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "Choose the long strokes as HARP strings. Pluck the lowest one and a moth comes somersaulting out on the note.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L4926",
+        "https://cdli.earth/articles/cdlp/3.0.pdf#page=10"
+      ],
+      "osl_id": "o0000119",
+      "component_keywords": {},
+      "glossary_page": 10
+    },
+    {
+      "order": 432,
+      "section": 44,
+      "section_title": "The mouth of the harp",
+      "glyph": "𒀗",
+      "sign_name": "AB₂×BALAG",
+      "keyword": "KETTLEDRUM",
+      "selected_reading": "lilis",
+      "codepoints": [
+        "U+12017"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN AB2 TIMES BALAG"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "AB₂",
+        "BALAG"
+      ],
+      "prerequisites": [
+        138,
+        431
+      ],
+      "mnemonic": "Put HARP strings inside COW. The hide on the KETTLEDRUM thrums when the cow tries to play herself with a hoof.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L2378"
+      ],
+      "osl_id": "o0000765",
+      "component_keywords": {}
+    },
+    {
+      "order": 433,
+      "section": 44,
+      "section_title": "The mouth of the harp",
+      "glyph": "𒋓",
+      "sign_name": "ŠIR",
+      "keyword": "SONG",
+      "selected_reading": "šir",
+      "codepoints": [
+        "U+122D3"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN SHIR"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "The wedges mass up like a choir with one voice to a row. At the last note of the SONG a singer comes in late and keeps going all by himself.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L41941"
+      ],
+      "osl_id": "o0002840",
+      "component_keywords": {}
+    },
+    {
+      "order": 434,
+      "section": 44,
+      "section_title": "The mouth of the harp",
+      "glyph": "𒋁",
+      "sign_name": "ŠEŠ₂",
+      "keyword": "WEEP",
+      "selected_reading": "še₈",
+      "codepoints": [
+        "U+122C1"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN SHESH2"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "Run your eye down the sloping strokes like streaks on a cheek. You WEEP so hard the person comforting you starts to wring out your shirt.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L41216",
+        "https://cdli.earth/articles/cdlp/3.0.pdf#page=58"
+      ],
+      "osl_id": "o0002836",
+      "component_keywords": {},
+      "glossary_page": 58
+    },
+    {
+      "order": 435,
+      "section": 44,
+      "section_title": "The mouth of the harp",
+      "glyph": "𒅕",
+      "sign_name": "IR",
+      "keyword": "SCENT",
+      "selected_reading": "ir",
+      "codepoints": [
+        "U+12155"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN IR"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "Follow the length of the sign as a ribbon of SCENT. It leads you through the bakery and ends at the baker’s tragically unwashed socks.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L19638",
+        "https://cdli.earth/articles/cdlp/3.0.pdf#page=33"
+      ],
+      "osl_id": "o0000257",
+      "component_keywords": {},
+      "glossary_page": 33
+    },
+    {
+      "order": 436,
+      "section": 44,
+      "section_title": "The mouth of the harp",
+      "glyph": "𒅝",
+      "sign_name": "KA×BALAG",
+      "keyword": "COOL DOWN",
+      "selected_reading": "šeg₁₁",
+      "codepoints": [
+        "U+1215D"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN KA TIMES BALAG"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "KA",
+        "BALAG"
+      ],
+      "prerequisites": [
+        39,
+        431
+      ],
+      "mnemonic": "The HARP gets stuck inside MOUTH like a tiny fan. To COOL DOWN, blow through the strings until your teeth buzz in tune.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L20170",
+        "https://cdli.earth/articles/cdlp/3.0.pdf#page=58"
+      ],
+      "osl_id": "o0001614",
+      "component_keywords": {},
+      "glossary_page": 58
+    },
+    {
+      "order": 437,
+      "section": 44,
+      "section_title": "The mouth of the harp",
+      "glyph": "𒅤",
+      "sign_name": "KA×GAN₂@t",
+      "keyword": "SECRET",
+      "selected_reading": "puzur₅",
+      "codepoints": [
+        "U+12164"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN KA TIMES GAN2 TENU"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "KA",
+        "GAN₂@t"
+      ],
+      "prerequisites": [
+        39,
+        321
+      ],
+      "mnemonic": "Keep the GLEAM of a tilted FIELD inside MOUTH. The SECRET is a gold tooth you can hide right up until the moment you grin.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L20322",
+        "https://cdli.earth/articles/cdlp/3.0.pdf#page=50"
+      ],
+      "osl_id": "o0001626",
+      "component_keywords": {},
+      "glossary_page": 50
+    },
+    {
+      "order": 438,
+      "section": 44,
+      "section_title": "The mouth of the harp",
+      "glyph": "𒀞",
+      "sign_name": "AK×ERIN₂",
+      "keyword": "BATTLE",
+      "selected_reading": "me₃",
+      "codepoints": [
+        "U+1201E"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN AK TIMES ERIN2"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "AK",
+        "ERIN₂"
+      ],
+      "prerequisites": [
+        402,
+        126
+      ],
+      "mnemonic": "TROOPS jam themselves inside DO. The general yells to do something and they all try to start the BATTLE through the same tiny door.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L2683",
+        "https://cdli.earth/articles/cdlp/3.0.pdf#page=42"
+      ],
+      "osl_id": "o0000777",
+      "component_keywords": {},
+      "glossary_page": 42
+    },
+    {
+      "order": 439,
+      "section": 44,
+      "section_title": "The mouth of the harp",
+      "glyph": "𒅈",
+      "sign_name": "IGI.RI",
+      "keyword": "PRAISE",
+      "selected_reading": "ar",
+      "codepoints": [
+        "U+12148"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN IGI RI"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "IGI",
+        "RI"
+      ],
+      "prerequisites": [
+        47,
+        221
+      ],
+      "mnemonic": "Put THROW right up against EYE. A judge tries to follow the toss, misses the catch, and rains PRAISE on an empty glove.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L18858",
+        "https://cdli.earth/articles/cdlp/3.0.pdf#page=8"
+      ],
+      "osl_id": "o0001510",
+      "component_keywords": {},
+      "glossary_page": 8
+    },
+    {
+      "order": 440,
+      "section": 44,
+      "section_title": "The mouth of the harp",
+      "glyph": "𒁍",
+      "sign_name": "BU",
+      "keyword": "DRAG",
+      "selected_reading": "gid₂",
+      "codepoints": [
+        "U+1204D"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN BU"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "The wedges stretch out like a loaded line. DRAG a sack by it and feel the pull vanish when the sack splits behind you.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L5479",
+        "https://cdli.earth/articles/cdlp/3.0.pdf#page=22"
+      ],
+      "osl_id": "o0000124",
+      "component_keywords": {},
+      "glossary_page": 22
+    },
+    {
+      "order": 441,
+      "section": 45,
+      "section_title": "Left, right, and the wrong side of town",
+      "glyph": "𒌒",
+      "sign_name": "UB",
+      "keyword": "CORNER",
+      "selected_reading": "ub",
+      "codepoints": [
+        "U+12312"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN UB"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "Follow the angle where the strokes meet. You round the CORNER too fast and the door handle catches your belt loop.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L45801",
+        "https://cdli.earth/articles/cdlp/3.0.pdf#page=67"
+      ],
+      "osl_id": "o0000564",
+      "component_keywords": {},
+      "glossary_page": 67
+    },
+    {
+      "order": 442,
+      "section": 45,
+      "section_title": "Left, right, and the wrong side of town",
+      "glyph": "𒅁",
+      "sign_name": "IB",
+      "keyword": "RECESS",
+      "selected_reading": "ib",
+      "codepoints": [
+        "U+12141"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN IB"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "File a letter in the RECESS at the congested end of IB. It wedges there so neatly your fingers cannot get behind it.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L18212",
+        "https://cdli.earth/articles/cdlp/3.0.pdf#page=67"
+      ],
+      "osl_id": "o0000244",
+      "component_keywords": {},
+      "glossary_page": 67
+    },
+    {
+      "order": 443,
+      "section": 45,
+      "section_title": "Left, right, and the wrong side of town",
+      "glyph": "𒆏",
+      "sign_name": "KAB",
+      "keyword": "LEFT",
+      "selected_reading": "gabu₂",
+      "codepoints": [
+        "U+1218F"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN KAB"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "Pick a left-hand hook in the form and fasten it to your LEFT glove. Each time you try to put the glove down it takes the chair with it.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L21639",
+        "https://cdli.earth/articles/cdlp/3.0.pdf#page=24"
+      ],
+      "osl_id": "o0000263",
+      "component_keywords": {},
+      "glossary_page": 24
+    },
+    {
+      "order": 444,
+      "section": 45,
+      "section_title": "Left, right, and the wrong side of town",
+      "glyph": "𒍠",
+      "sign_name": "ZAG",
+      "keyword": "RIGHT",
+      "selected_reading": "zag",
+      "codepoints": [
+        "U+12360"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN ZAG"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "Put the weight of ZAG on your RIGHT shoulder. The little ends dig into your collarbone until you realize whose luggage you picked up.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L49205",
+        "https://cdli.earth/articles/cdlp/3.0.pdf#page=71"
+      ],
+      "osl_id": "o0000605",
+      "component_keywords": {},
+      "glossary_page": 71
+    },
+    {
+      "order": 445,
+      "section": 45,
+      "section_title": "Left, right, and the wrong side of town",
+      "glyph": "𒋷",
+      "sign_name": "TAG×ŠU",
+      "keyword": "FIST",
+      "selected_reading": "tibir₂",
+      "codepoints": [
+        "U+122F7"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN TAG TIMES SHU"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "TAG",
+        "ŠU"
+      ],
+      "prerequisites": [
+        298,
+        51
+      ],
+      "mnemonic": "Put HAND inside TOUCH and shut it tight. The FIST is so determined to hang on to the last coin that the vending machine drags it away.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L43454",
+        "https://cdli.earth/articles/cdlp/3.0.pdf#page=63"
+      ],
+      "osl_id": "o0002401",
+      "component_keywords": {},
+      "glossary_page": 63
+    },
+    {
+      "order": 446,
+      "section": 45,
+      "section_title": "Left, right, and the wrong side of town",
+      "glyph": "𒋸",
+      "sign_name": "TAG×TUG₂",
+      "keyword": "UTTU",
+      "selected_reading": "uttu",
+      "codepoints": [
+        "U+122F8"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN TAG TIMES TUG2"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "TAG",
+        "TUG₂"
+      ],
+      "prerequisites": [
+        298,
+        67
+      ],
+      "mnemonic": "TOUCH sits inside CLOTH. UTTU, the weaving goddess, feels a loose thread and pulls until the entire wall hanging lands on the floor.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L43480"
+      ],
+      "osl_id": "o0002398",
+      "component_keywords": {}
+    },
+    {
+      "order": 447,
+      "section": 45,
+      "section_title": "Left, right, and the wrong side of town",
+      "glyph": "𒋹",
+      "sign_name": "TAG×UD",
+      "keyword": "SUNDIAL",
+      "selected_reading": "tibir₃",
+      "codepoints": [
+        "U+122F9"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN TAG TIMES UD"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "TAG",
+        "UD"
+      ],
+      "prerequisites": [
+        298,
+        9
+      ],
+      "mnemonic": "The SUN is caught inside TOUCH. The SUNDIAL works only while you hold a finger up as a pointer, so you have to stay there all bloody afternoon.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L43525"
+      ],
+      "osl_id": "o0002399",
+      "component_keywords": {},
+      "keyword_kind": "visual"
+    },
+    {
+      "order": 448,
+      "section": 45,
+      "section_title": "Left, right, and the wrong side of town",
+      "glyph": "𒅞",
+      "sign_name": "KA×BAR",
+      "keyword": "OUTCRY",
+      "selected_reading": "unkinₓ",
+      "codepoints": [
+        "U+1215E"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN KA TIMES BAR"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "KA",
+        "BAR"
+      ],
+      "prerequisites": [
+        39,
+        190
+      ],
+      "mnemonic": "Put OUTSIDE inside MOUTH. The OUTCRY from the crowd is so loud you shut the shutters from the inside and still hear it in your teeth.",
+      "rare_or_alternate": true,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L47674"
+      ],
+      "osl_id": "o0001615",
+      "component_keywords": {},
+      "keyword_kind": "visual"
+    },
+    {
+      "order": 449,
+      "section": 45,
+      "section_title": "Left, right, and the wrong side of town",
+      "glyph": "𒍂",
+      "sign_name": "URU×IGI",
+      "keyword": "PUT AN END",
+      "selected_reading": "šilig",
+      "codepoints": [
+        "U+12342"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN URU TIMES IGI"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "URU",
+        "IGI"
+      ],
+      "prerequisites": [
+        189,
+        47
+      ],
+      "mnemonic": "Put EYE inside CITY. The sleepless watchman has to PUT AN END to the party by glaring at every last drummer.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L47877",
+        "https://cdli.earth/articles/cdlp/3.0.pdf#page=54"
+      ],
+      "osl_id": "o0002566",
+      "component_keywords": {},
+      "glossary_page": 54
+    },
+    {
+      "order": 450,
+      "section": 45,
+      "section_title": "Left, right, and the wrong side of town",
+      "glyph": "𒆧",
+      "sign_name": "KIŠ",
+      "keyword": "KISH",
+      "selected_reading": "kiš",
+      "codepoints": [
+        "U+121A7"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN KISH"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "Keep the dense end as the city of KISH. A traveler drops a bucket at the gate and hears the whole street echo back at him like a hollow drum.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L23563"
+      ],
+      "osl_id": "o0000286",
+      "component_keywords": {}
+    },
+    {
+      "order": 451,
+      "section": 46,
+      "section_title": "The basket that seems to hold everything",
+      "glyph": "𒄶",
+      "sign_name": "ŠAR₂×U",
+      "keyword": "BIG FIELD MEASURE",
+      "selected_reading": "dubur₂",
+      "codepoints": [
+        "U+12136"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN HI TIMES U"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "HI",
+        "U"
+      ],
+      "prerequisites": [
+        169,
+        4
+      ],
+      "mnemonic": "The TEN wedge sits in the diamond of the MIXING BOWL. The surveyor uses the BIG FIELD MEASURE as a bucket and keeps knocking its ten wedge out.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "The sign list names this form ŠAR₂×U. HI×U describes the displayed Unicode shape.",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L40220"
+      ],
+      "osl_id": "o0028114",
+      "component_keywords": {},
+      "keyword_kind": "visual",
+      "graphical_form": "HI×U"
+    },
+    {
+      "order": 452,
+      "section": 46,
+      "section_title": "The basket that seems to hold everything",
+      "glyph": "𒂽",
+      "sign_name": "GA₂×AŠ",
+      "keyword": "IKU",
+      "selected_reading": "iku₂",
+      "codepoints": [
+        "U+120BD"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN GA2 TIMES ASH"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "GA₂",
+        "AŠ"
+      ],
+      "prerequisites": [
+        35,
+        1
+      ],
+      "mnemonic": "Lay a HORIZONTAL ONE inside the BASKET as a measuring rod. The farmer marks out an IKU with it, then loses his place when a goat eats the marker.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L11893",
+        "https://cdli.earth/articles/cdlp/3.0.pdf#page=32"
+      ],
+      "osl_id": "o0001287",
+      "component_keywords": {},
+      "glossary_page": 32
+    },
+    {
+      "order": 453,
+      "section": 46,
+      "section_title": "The basket that seems to hold everything",
+      "glyph": "𒂺",
+      "sign_name": "GA₂×(A.IGI)",
+      "keyword": "LIFEGUARD BASKET",
+      "selected_reading": "pi₇",
+      "codepoints": [
+        "U+120BA"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN GA2 TIMES A PLUS IGI"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "GA₂",
+        "A",
+        "IGI"
+      ],
+      "prerequisites": [
+        35,
+        5,
+        47
+      ],
+      "mnemonic": "Put WATER and EYE in a BASKET. A LIFEGUARD BASKET keeps an eye on the bathers until its wicker springs a leak.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L11712"
+      ],
+      "osl_id": "o0001249",
+      "component_keywords": {},
+      "keyword_kind": "visual"
+    },
+    {
+      "order": 454,
+      "section": 46,
+      "section_title": "The basket that seems to hold everything",
+      "glyph": "𒃎",
+      "sign_name": "GA₂×GI₄",
+      "keyword": "FLIP BASKET",
+      "selected_reading": "pisanₓ",
+      "codepoints": [
+        "U+120CE"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN GA2 TIMES GI4"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "GA₂",
+        "GI₄"
+      ],
+      "prerequisites": [
+        35,
+        217
+      ],
+      "mnemonic": "Put TURN inside BASKET. The FLIP BASKET inverts itself so suddenly the laundress winds up in it with the dirty clothes.",
+      "rare_or_alternate": true,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L12321"
+      ],
+      "osl_id": "o0001306",
+      "component_keywords": {},
+      "keyword_kind": "visual"
+    },
+    {
+      "order": 455,
+      "section": 46,
+      "section_title": "The basket that seems to hold everything",
+      "glyph": "𒃜",
+      "sign_name": "GA₂×(KU₃.AN)",
+      "keyword": "GILDED BASKET",
+      "selected_reading": "ŋasag",
+      "codepoints": [
+        "U+120DC"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN GA2 TIMES KU3 PLUS AN"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "GA₂",
+        "KU₃",
+        "AN"
+      ],
+      "prerequisites": [
+        35,
+        149,
+        6
+      ],
+      "mnemonic": "Lock PRECIOUS METAL and SKY in a BASKET. The lid of the GILDED BASKET throws a beam in your face every time you try to sneak a look.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L12568"
+      ],
+      "osl_id": "o0001269",
+      "component_keywords": {},
+      "keyword_kind": "visual"
+    },
+    {
+      "order": 456,
+      "section": 46,
+      "section_title": "The basket that seems to hold everything",
+      "glyph": "𒃚",
+      "sign_name": "GA₂×KID",
+      "keyword": "MAT BASKET",
+      "selected_reading": "ŋalillaₓ",
+      "codepoints": [
+        "U+120DA"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN GA2 TIMES KID"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "GA₂",
+        "KID"
+      ],
+      "prerequisites": [
+        35,
+        218
+      ],
+      "mnemonic": "A MAT goes inside a BASKET. The MAT BASKET is so overstuffed that when one end unrolls it sweeps the floor and the nearest customer.",
+      "rare_or_alternate": true,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L12536"
+      ],
+      "osl_id": "o0001312",
+      "component_keywords": {},
+      "keyword_kind": "visual"
+    },
+    {
+      "order": 457,
+      "section": 46,
+      "section_title": "The basket that seems to hold everything",
+      "glyph": "𒃘",
+      "sign_name": "GA₂×KAK",
+      "keyword": "NAIL CADDY",
+      "selected_reading": "ama₄",
+      "codepoints": [
+        "U+120D8"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN GA2 TIMES KAK"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "GA₂",
+        "KAK"
+      ],
+      "prerequisites": [
+        35,
+        122
+      ],
+      "mnemonic": "Put NAIL inside the BASKET. The NAIL CADDY gets nailed in place from the inside, every point sticking out exactly where you grab it.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L12503"
+      ],
+      "osl_id": "o0001310",
+      "component_keywords": {},
+      "keyword_kind": "visual"
+    },
+    {
+      "order": 458,
+      "section": 46,
+      "section_title": "The basket that seems to hold everything",
+      "glyph": "𒃧",
+      "sign_name": "GA₂×ŠID",
+      "keyword": "TALLY BASKET",
+      "selected_reading": "emedub₂",
+      "codepoints": [
+        "U+120E7"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN GA2 TIMES SHID"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "GA₂",
+        "ŠID"
+      ],
+      "prerequisites": [
+        35,
+        105
+      ],
+      "mnemonic": "COUNT goes in the BASKET. The TALLY BASKET demands you count all its reeds aloud and swallows the tally stick when you get to ninety.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L12969"
+      ],
+      "osl_id": "o0001331",
+      "component_keywords": {},
+      "keyword_kind": "visual"
+    },
+    {
+      "order": 459,
+      "section": 46,
+      "section_title": "The basket that seems to hold everything",
+      "glyph": "𒃑",
+      "sign_name": "GA₂×(HA.LU.EŠ₂)",
+      "keyword": "NET BASKET",
+      "selected_reading": "halubba",
+      "codepoints": [
+        "U+120D1"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN GA2 TIMES HA PLUS LU PLUS ESH2"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "GA₂",
+        "HA",
+        "LU",
+        "EŠ₂"
+      ],
+      "prerequisites": [
+        35,
+        80,
+        83,
+        114
+      ],
+      "mnemonic": "Put FISH, SHEEP, and ROPE in the BASKET. The fish and the sheep each try to be first out of the NET BASKET and knot the rope around themselves.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L12381"
+      ],
+      "osl_id": "o0001263",
+      "component_keywords": {},
+      "keyword_kind": "visual"
+    },
+    {
+      "order": 460,
+      "section": 46,
+      "section_title": "The basket that seems to hold everything",
+      "glyph": "𒃖",
+      "sign_name": "GA₂×IGI@g",
+      "keyword": "COUNSEL",
+      "selected_reading": "galgaₓ",
+      "codepoints": [
+        "U+120D6"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN GA2 TIMES IGI GUNU"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "GA₂",
+        "IGI@g"
+      ],
+      "prerequisites": [
+        35,
+        212
+      ],
+      "mnemonic": "Put GREEN inside the BASKET. The monarch’s best COUNSEL is a green eye in a hamper that glares until he admits he has a terrible idea.",
+      "rare_or_alternate": true,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L12455"
+      ],
+      "osl_id": "o0001309",
+      "component_keywords": {}
+    },
+    {
+      "order": 461,
+      "section": 47,
+      "section_title": "Night guests and bad omens",
+      "glyph": "𒄇",
+      "sign_name": "GIDIM",
+      "keyword": "GHOST",
+      "selected_reading": "gidim",
+      "codepoints": [
+        "U+12107"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN GIDIM"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "Use the narrower end as the trailing hem of a GHOST. It floats through your door and snags on a splinter like a bedsheet.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L14696",
+        "https://cdli.earth/articles/cdlp/3.0.pdf#page=23"
+      ],
+      "osl_id": "o0000211",
+      "component_keywords": {},
+      "glossary_page": 23
+    },
+    {
+      "order": 462,
+      "section": 47,
+      "section_title": "Night guests and bad omens",
+      "glyph": "𒌜",
+      "sign_name": "UDUG",
+      "keyword": "SPIRIT",
+      "selected_reading": "udug",
+      "codepoints": [
+        "U+1231C"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN UDUG"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "Keep the long body and the busy end as a SPIRIT with a tassel of limbs. Each limb picks up a different thing from the kitchen and throws it down at once.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L46674",
+        "https://cdli.earth/articles/cdlp/3.0.pdf#page=67"
+      ],
+      "osl_id": "o0000570",
+      "component_keywords": {},
+      "glossary_page": 67
+    },
+    {
+      "order": 463,
+      "section": 47,
+      "section_title": "Night guests and bad omens",
+      "glyph": "𒉋",
+      "sign_name": "NE@s",
+      "keyword": "RENEW",
+      "selected_reading": "gibil",
+      "codepoints": [
+        "U+1224B"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN NE SHESHIG"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "NE"
+      ],
+      "prerequisites": [
+        64
+      ],
+      "mnemonic": "FIRE gets a set of fresh strokes. RENEW a hearth with that new kindling and burn both eyebrows off on the first puff.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L32496",
+        "https://cdli.earth/articles/cdlp/3.0.pdf#page=22"
+      ],
+      "osl_id": "o0000478",
+      "component_keywords": {},
+      "glossary_page": 22
+    },
+    {
+      "order": 464,
+      "section": 47,
+      "section_title": "Night guests and bad omens",
+      "glyph": "𒌖",
+      "sign_name": "UD×MI",
+      "keyword": "DARK CHAMBER",
+      "selected_reading": "itima₂",
+      "codepoints": [
+        "U+12316"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN UD TIMES MI"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "UD",
+        "MI"
+      ],
+      "prerequisites": [
+        9,
+        12
+      ],
+      "mnemonic": "Put NIGHT inside SUN. In the DARK CHAMBER the light burns around the edges like the world’s worst blackout curtain.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L46456"
+      ],
+      "osl_id": "o0002522",
+      "component_keywords": {},
+      "keyword_kind": "visual"
+    },
+    {
+      "order": 465,
+      "section": 47,
+      "section_title": "Night guests and bad omens",
+      "glyph": "𒍽",
+      "sign_name": "HI.GIR₃",
+      "keyword": "FIERCE",
+      "selected_reading": "huš",
+      "codepoints": [
+        "U+1237D"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN HUSH"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "HI",
+        "GIR₃"
+      ],
+      "prerequisites": [
+        169,
+        53
+      ],
+      "mnemonic": "MIX meets FOOT. Step in a FIERCE mixing bowl and the batter bites down on your toes hard enough to leave whisk marks.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L17151",
+        "https://cdli.earth/articles/cdlp/3.0.pdf#page=30"
+      ],
+      "osl_id": "o0001444",
+      "component_keywords": {},
+      "glossary_page": 30
+    },
+    {
+      "order": 466,
+      "section": 47,
+      "section_title": "Night guests and bad omens",
+      "glyph": "𒋖",
+      "sign_name": "ŠITA",
+      "keyword": "CULT VESSEL",
+      "selected_reading": "šita",
+      "codepoints": [
+        "U+122D6"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN SHITA"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "Make a small vessel from the angled strokes. On its first outing the CULT VESSEL catches a splash of sacred oil and slides off the altar like a puck.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L42015",
+        "https://cdli.earth/articles/cdlp/3.0.pdf#page=59"
+      ],
+      "osl_id": "o0002842",
+      "component_keywords": {},
+      "glossary_page": 59
+    },
+    {
+      "order": 467,
+      "section": 47,
+      "section_title": "Night guests and bad omens",
+      "glyph": "𒀟",
+      "sign_name": "AK×(ŠITA.GIŠ)",
+      "keyword": "RITUAL BENCH",
+      "selected_reading": "me₁₁",
+      "codepoints": [
+        "U+1201F"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN AK TIMES SHITA PLUS GISH"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "AK",
+        "ŠITA",
+        "GIŠ"
+      ],
+      "prerequisites": [
+        402,
+        466,
+        26
+      ],
+      "mnemonic": "CULT VESSEL and TREE are packed inside DO. At the RITUAL BENCH the priest puts down the vessel, the bench sprouts a twig, and the entire service stops.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L2720"
+      ],
+      "osl_id": "o0000776",
+      "component_keywords": {},
+      "keyword_kind": "visual"
+    },
+    {
+      "order": 468,
+      "section": 47,
+      "section_title": "Night guests and bad omens",
+      "glyph": "𒄾",
+      "sign_name": "HUL₂",
+      "keyword": "REJOICE",
+      "selected_reading": "hul₂",
+      "codepoints": [
+        "U+1213E"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN HUL2"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "The close wedges become knees bending for a jump. REJOICE so hard you hit the ceiling and win a small shower of plaster.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L18072",
+        "https://cdli.earth/articles/cdlp/3.0.pdf#page=30"
+      ],
+      "osl_id": "o0000241",
+      "component_keywords": {},
+      "glossary_page": 30
+    },
+    {
+      "order": 469,
+      "section": 47,
+      "section_title": "Night guests and bad omens",
+      "glyph": "𒈹",
+      "sign_name": "MUŠ₃",
+      "keyword": "INANA",
+      "selected_reading": "inana",
+      "codepoints": [
+        "U+12239"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN MUSH3"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "See a standard among the pointed strokes. On INANA’s festival day it catches in an awning and brings half the market down in front of her.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L31276",
+        "https://cdli.earth/articles/cdlp/3.0.pdf#page=33"
+      ],
+      "osl_id": "o0000466",
+      "component_keywords": {},
+      "glossary_page": 33
+    },
+    {
+      "order": 470,
+      "section": 47,
+      "section_title": "Night guests and bad omens",
+      "glyph": "𒈽",
+      "sign_name": "MUŠ₃@g",
+      "keyword": "PLUCK OUT",
+      "selected_reading": "suh",
+      "codepoints": [
+        "U+1223D"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN MUSH3 GUNU"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "MUŠ₃",
+        "@g"
+      ],
+      "prerequisites": [
+        469,
+        120
+      ],
+      "mnemonic": "INANA’s standard sprouts BRISTLES. PLUCK OUT one at a time and imagine each one complaining in a different little voice.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L31639",
+        "https://cdli.earth/articles/cdlp/3.0.pdf#page=56"
+      ],
+      "osl_id": "o0000467",
+      "component_keywords": {
+        "@g": "BRISTLES"
+      },
+      "glossary_page": 56
+    },
+    {
+      "order": 471,
+      "section": 48,
+      "section_title": "Shoulders, combs, and shirts",
+      "glyph": "𒌈",
+      "sign_name": "TUM",
+      "keyword": "WAIST",
+      "selected_reading": "ib₂",
+      "codepoints": [
+        "U+12308"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN TUM"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "The bends in TUM make a belt cinched close. Your WAIST refuses another notch but the banquet host just brought out the pudding.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L44261",
+        "https://cdli.earth/articles/cdlp/3.0.pdf#page=31"
+      ],
+      "osl_id": "o0000559",
+      "component_keywords": {},
+      "glossary_page": 31
+    },
+    {
+      "order": 472,
+      "section": 48,
+      "section_title": "Shoulders, combs, and shirts",
+      "glyph": "𒈱",
+      "sign_name": "MURGU₂",
+      "keyword": "BACKBONE",
+      "selected_reading": "murgu₂",
+      "codepoints": [
+        "U+12231"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN MURGU2"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "The uneven wedge line is a BACKBONE you can count with your finger. The last vertebra pops when you finally sit up straight.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L30904",
+        "https://cdli.earth/articles/cdlp/3.0.pdf#page=43"
+      ],
+      "osl_id": "o0000461",
+      "component_keywords": {},
+      "glossary_page": 43
+    },
+    {
+      "order": 473,
+      "section": 48,
+      "section_title": "Shoulders, combs, and shirts",
+      "glyph": "𒄝",
+      "sign_name": "GU₂@g",
+      "keyword": "WHIPLASH",
+      "selected_reading": "usan₂",
+      "codepoints": [
+        "U+1211D"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN GU2 GUNU"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "GU₂",
+        "@g"
+      ],
+      "prerequisites": [
+        201,
+        120
+      ],
+      "mnemonic": "NECK grows BRISTLES. The WHIPLASH of a cart stopping short makes all the bristles stand out past your collar.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L16331"
+      ],
+      "osl_id": "o0000231",
+      "component_keywords": {
+        "@g": "BRISTLES"
+      },
+      "keyword_kind": "visual"
+    },
+    {
+      "order": 474,
+      "section": 48,
+      "section_title": "Shoulders, combs, and shirts",
+      "glyph": "𒋘",
+      "sign_name": "ŠU&ŠU@180",
+      "keyword": "CLAP",
+      "selected_reading": "šuₓ",
+      "codepoints": [
+        "U+122D8"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN SHU OVER INVERTED SHU"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "ŠU"
+      ],
+      "prerequisites": [
+        51
+      ],
+      "mnemonic": "Stack two HAND signs with the lower one turned around. CLAP hard enough to shake a dead beetle out of the rafters and into your palm.",
+      "rare_or_alternate": true,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L42559"
+      ],
+      "osl_id": "o0002764",
+      "component_keywords": {},
+      "keyword_kind": "visual"
+    },
+    {
+      "order": 475,
+      "section": 48,
+      "section_title": "Shoulders, combs, and shirts",
+      "glyph": "𒆒",
+      "sign_name": "KAD₄",
+      "keyword": "CARD WOOL",
+      "selected_reading": "peš₅",
+      "codepoints": [
+        "U+12192"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN KAD4"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "The smaller strokes form the teeth of a comb. CARD WOOL until the teeth fill with fluff and your shirt is wearing a second shirt.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L21751",
+        "https://cdli.earth/articles/cdlp/3.0.pdf#page=50"
+      ],
+      "osl_id": "o0000267",
+      "component_keywords": {},
+      "glossary_page": 50
+    },
+    {
+      "order": 476,
+      "section": 48,
+      "section_title": "Shoulders, combs, and shirts",
+      "glyph": "𒆓",
+      "sign_name": "KAD₅",
+      "keyword": "DINING TABLE",
+      "selected_reading": "banšur₃",
+      "codepoints": [
+        "U+12193"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN KAD5"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "Stand the lower strokes like legs under a DINING TABLE. The moment the plates touch down, the shortest leg gives a nasty little wobble.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L21797",
+        "https://cdli.earth/articles/cdlp/3.0.pdf#page=10"
+      ],
+      "osl_id": "o0000268",
+      "component_keywords": {},
+      "glossary_page": 10
+    },
+    {
+      "order": 477,
+      "section": 48,
+      "section_title": "Shoulders, combs, and shirts",
+      "glyph": "𒃱",
+      "sign_name": "GAD&GAD.GAR&GAR",
+      "keyword": "BARBER",
+      "selected_reading": "kinda",
+      "codepoints": [
+        "U+120F1"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN GAD OVER GAD GAR OVER GAR"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "GAD",
+        "GAR"
+      ],
+      "prerequisites": [
+        165,
+        40
+      ],
+      "mnemonic": "Stack two lots of FLAX beside two lots of BREAD. The BARBER mixes up his wigs and his lunch and tries to cut the crust off your head.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L13351",
+        "https://cdli.earth/articles/cdlp/3.0.pdf#page=37"
+      ],
+      "osl_id": "o0001183",
+      "component_keywords": {},
+      "glossary_page": 37
+    },
+    {
+      "order": 478,
+      "section": 48,
+      "section_title": "Shoulders, combs, and shirts",
+      "glyph": "𒋜",
+      "sign_name": "SI@g",
+      "keyword": "RUSSET",
+      "selected_reading": "si₄",
+      "codepoints": [
+        "U+122DC"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN SI GUNU"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "SI",
+        "@g"
+      ],
+      "prerequisites": [
+        134,
+        120
+      ],
+      "mnemonic": "BRISTLES grow on the HORN, all the rusty color of old leaves. Rub the RUSSET brush on a white shirt and leave a red-brown stripe.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L38647",
+        "https://cdli.earth/articles/cdlp/3.0.pdf#page=53"
+      ],
+      "osl_id": "o0000526",
+      "component_keywords": {
+        "@g": "BRISTLES"
+      },
+      "glossary_page": 53
+    },
+    {
+      "order": 479,
+      "section": 48,
+      "section_title": "Shoulders, combs, and shirts",
+      "glyph": "𒋝",
+      "sign_name": "SIG",
+      "keyword": "THIN",
+      "selected_reading": "sig",
+      "codepoints": [
+        "U+122DD"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN SIG"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "The extended strokes are what is left after you roll the dough impossibly THIN. Hold it to the light and see your dinner through it.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L38687",
+        "https://cdli.earth/articles/cdlp/3.0.pdf#page=54"
+      ],
+      "osl_id": "o0000527",
+      "component_keywords": {},
+      "glossary_page": 54
+    },
+    {
+      "order": 480,
+      "section": 48,
+      "section_title": "Shoulders, combs, and shirts",
+      "glyph": "𒂖",
+      "sign_name": "EL",
+      "keyword": "PRISTINE",
+      "selected_reading": "sikil",
+      "codepoints": [
+        "U+12096"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN EL"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "Put a clean edge on the narrow wedges. You set down one PRISTINE plate and an oily thumbprint appears right where you were holding it.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L9373",
+        "https://cdli.earth/articles/cdlp/3.0.pdf#page=54"
+      ],
+      "osl_id": "o0000170",
+      "component_keywords": {},
+      "glossary_page": 54
+    },
+    {
+      "order": 481,
+      "section": 49,
+      "section_title": "More, less, and just enough",
+      "glyph": "𒈜",
+      "sign_name": "LUL",
+      "keyword": "TELL A LIE",
+      "selected_reading": "lul",
+      "codepoints": [
+        "U+1221C"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN LUL"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "Make the awkward angle a face with a guilty twitch. Try to TELL A LIE about the missing biscuits while a crumb works its way down your cheek.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L29626",
+        "https://cdli.earth/articles/cdlp/3.0.pdf#page=41"
+      ],
+      "osl_id": "o0000437",
+      "component_keywords": {},
+      "glossary_page": 41
+    },
+    {
+      "order": 482,
+      "section": 49,
+      "section_title": "More, less, and just enough",
+      "glyph": "𒈭",
+      "sign_name": "MU&MU",
+      "keyword": "ADD",
+      "selected_reading": "dah",
+      "codepoints": [
+        "U+1222D"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN MU OVER MU"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "MU"
+      ],
+      "prerequisites": [
+        99
+      ],
+      "mnemonic": "Stack NAME on NAME. ADD another person to the guest list and hear the chair legs start to scrape as everyone makes room.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L30747",
+        "https://cdli.earth/articles/cdlp/3.0.pdf#page=13"
+      ],
+      "osl_id": "o0002016",
+      "component_keywords": {},
+      "glossary_page": 13
+    },
+    {
+      "order": 483,
+      "section": 49,
+      "section_title": "More, less, and just enough",
+      "glyph": "𒁏",
+      "sign_name": "BU&BU.KALAM@g",
+      "keyword": "DRAG THE CROWD",
+      "selected_reading": "kide",
+      "codepoints": [
+        "U+1204F"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN BU OVER BU UN"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "BU",
+        "KALAM@g"
+      ],
+      "prerequisites": [
+        440,
+        408
+      ],
+      "mnemonic": "Put DRAG on top of DRAG beside POPULATION. To DRAG THE CROWD out of the theater, start pulling one sleeve and watch the whole gossiping audience come with it.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L5630"
+      ],
+      "osl_id": "o0000931",
+      "component_keywords": {},
+      "keyword_kind": "visual"
+    },
+    {
+      "order": 484,
+      "section": 49,
+      "section_title": "More, less, and just enough",
+      "glyph": "𒈝",
+      "sign_name": "LUM",
+      "keyword": "PROLIFIC",
+      "selected_reading": "lum",
+      "codepoints": [
+        "U+1221D"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN LUM"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "The closely planted wedges leave almost no air between the shoots. A PROLIFIC plant takes over your window while you are still reading the label.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L29787",
+        "https://cdli.earth/articles/cdlp/3.0.pdf#page=41"
+      ],
+      "osl_id": "o0000438",
+      "component_keywords": {},
+      "glossary_page": 41
+    },
+    {
+      "order": 485,
+      "section": 49,
+      "section_title": "More, less, and just enough",
+      "glyph": "𒋤",
+      "sign_name": "SUD",
+      "keyword": "SPRINKLE",
+      "selected_reading": "sud",
+      "codepoints": [
+        "U+122E4"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN SUD"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "The light strokes are little jets of SPRINKLE. Shake out a few drops to tame the dust, then watch the wet lump land on the nicest rug.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L39323",
+        "https://cdli.earth/articles/cdlp/3.0.pdf#page=55"
+      ],
+      "osl_id": "o0000532",
+      "component_keywords": {},
+      "glossary_page": 55
+    },
+    {
+      "order": 486,
+      "section": 49,
+      "section_title": "More, less, and just enough",
+      "glyph": "𒊘",
+      "sign_name": "SAG×DUB",
+      "keyword": "TABLET HEAD",
+      "selected_reading": "uru₁₀",
+      "codepoints": [
+        "U+12298"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN SAG TIMES DUB"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "SAG",
+        "DUB"
+      ],
+      "prerequisites": [
+        38,
+        95
+      ],
+      "mnemonic": "Put TABLET inside HEAD. The TABLET HEAD has to tip forward to read its own thoughts, then loses an argument when its forehead chips.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L37151"
+      ],
+      "osl_id": "o0002273",
+      "component_keywords": {},
+      "keyword_kind": "visual"
+    },
+    {
+      "order": 487,
+      "section": 49,
+      "section_title": "More, less, and just enough",
+      "glyph": "𒇺",
+      "sign_name": "LIŠ",
+      "keyword": "SPOON",
+      "selected_reading": "dilim₂",
+      "codepoints": [
+        "U+121FA"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN LISH"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "The short branch at the top is the bowl of your SPOON and the upright is the handle. Lift it and find broth leaking through a little hole you never noticed.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L28330",
+        "https://cdli.earth/articles/cdlp/3.0.pdf#page=14"
+      ],
+      "osl_id": "o0000431",
+      "component_keywords": {},
+      "glossary_page": 14
+    },
+    {
+      "order": 488,
+      "section": 49,
+      "section_title": "More, less, and just enough",
+      "glyph": "𒉻",
+      "sign_name": "PAD",
+      "keyword": "PORTION",
+      "selected_reading": "pad",
+      "codepoints": [
+        "U+1227B"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN PAD"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "Break a wedge-shaped PORTION off a loaf. The baker keeps the larger part and carefully dusts it so you can see the difference.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L35784",
+        "https://cdli.earth/articles/cdlp/3.0.pdf#page=50"
+      ],
+      "osl_id": "o0000498",
+      "component_keywords": {},
+      "glossary_page": 50
+    },
+    {
+      "order": 489,
+      "section": 49,
+      "section_title": "More, less, and just enough",
+      "glyph": "𒆯",
+      "sign_name": "KU₇",
+      "keyword": "SWEET",
+      "selected_reading": "ku₇",
+      "codepoints": [
+        "U+121AF"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN KU7"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "Make the crowded part a wad of SWEET candy caught between your teeth. The last long wedge is your jaw trying to pull itself open.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L23940",
+        "https://cdli.earth/articles/cdlp/3.0.pdf#page=38"
+      ],
+      "osl_id": "o0000299",
+      "component_keywords": {},
+      "glossary_page": 38
+    },
+    {
+      "order": 490,
+      "section": 49,
+      "section_title": "More, less, and just enough",
+      "glyph": "𒆲",
+      "sign_name": "KUN",
+      "keyword": "TAIL",
+      "selected_reading": "kun",
+      "codepoints": [
+        "U+121B2"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN KUN"
+      ],
+      "kind": "single_character",
+      "construction_type": "B",
+      "components": [],
+      "prerequisites": [],
+      "mnemonic": "Follow the long end as a TAIL. A wet dog uncoils it and sweeps every paper off the clerk’s desk.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L24067",
+        "https://cdli.earth/articles/cdlp/3.0.pdf#page=38"
+      ],
+      "osl_id": "o0000293",
+      "component_keywords": {},
+      "glossary_page": 38
+    },
+    {
+      "order": 491,
+      "section": 50,
+      "section_title": "The city, the scent jar, and two lions",
+      "glyph": "𒌿",
+      "sign_name": "URU×GAR",
+      "keyword": "TREASURY",
+      "selected_reading": "erim₃",
+      "codepoints": [
+        "U+1233F"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN URU TIMES GAR"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "URU",
+        "GAR"
+      ],
+      "prerequisites": [
+        189,
+        40
+      ],
+      "mnemonic": "Put BREAD inside CITY. The TREASURY’s gold is made of crust and the night guard has to sit on both his hands to leave it alone.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L47792",
+        "https://cdli.earth/articles/cdlp/3.0.pdf#page=19"
+      ],
+      "osl_id": "o0002562",
+      "component_keywords": {},
+      "glossary_page": 19
+    },
+    {
+      "order": 492,
+      "section": 50,
+      "section_title": "The city, the scent jar, and two lions",
+      "glyph": "𒍀",
+      "sign_name": "URU×GU",
+      "keyword": "ROPE CHURN",
+      "selected_reading": "šakir",
+      "codepoints": [
+        "U+12340"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN URU TIMES GU"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "URU",
+        "GU"
+      ],
+      "prerequisites": [
+        189,
+        353
+      ],
+      "mnemonic": "Put THREAD in CITY and wind it onto a ROPE CHURN. Your neighbor pulls from her window while you pull from yours until the butter comes out.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L47811",
+        "https://cdli.earth/articles/cdlp/3.0.pdf#page=57"
+      ],
+      "osl_id": "o0002564",
+      "component_keywords": {},
+      "glossary_page": 57
+    },
+    {
+      "order": 493,
+      "section": 50,
+      "section_title": "The city, the scent jar, and two lions",
+      "glyph": "𒇜",
+      "sign_name": "LAGAB×(ŠE.SUM)",
+      "keyword": "SPICED CRIB",
+      "selected_reading": "zar₇",
+      "codepoints": [
+        "U+121DC"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN LAGAB TIMES SHE PLUS SUM"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "LAGAB",
+        "ŠE",
+        "SUM"
+      ],
+      "prerequisites": [
+        15,
+        28,
+        164
+      ],
+      "mnemonic": "Put BARLEY and GARLIC inside ENCLOSURE. In the SPICED CRIB the barley rolls over in its sleep and the garlic breath wakes the whole room.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L25675"
+      ],
+      "osl_id": "o0001791",
+      "component_keywords": {},
+      "keyword_kind": "visual"
+    },
+    {
+      "order": 494,
+      "section": 50,
+      "section_title": "The city, the scent jar, and two lions",
+      "glyph": "𒋶",
+      "sign_name": "TAG×ŠE",
+      "keyword": "BARLEY STAMP",
+      "selected_reading": "tibirₓ",
+      "codepoints": [
+        "U+122F6"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN TAG TIMES SHE"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "TAG",
+        "ŠE"
+      ],
+      "prerequisites": [
+        298,
+        28
+      ],
+      "mnemonic": "BARLEY sticks inside TOUCH. Stamp the BARLEY STAMP in soft mud and peel it away slowly enough to count every stuck kernel.",
+      "rare_or_alternate": true,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L43439"
+      ],
+      "osl_id": "o0002400",
+      "component_keywords": {},
+      "keyword_kind": "visual"
+    },
+    {
+      "order": 495,
+      "section": 50,
+      "section_title": "The city, the scent jar, and two lions",
+      "glyph": "𒋇",
+      "sign_name": "ŠIM×A",
+      "keyword": "SIRAŠ",
+      "selected_reading": "siraš₂",
+      "codepoints": [
+        "U+122C7"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN SHIM TIMES A"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "ŠIM",
+        "A"
+      ],
+      "prerequisites": [
+        166,
+        5
+      ],
+      "mnemonic": "Put WATER inside AROMATICS. SIRAŠ, the beer goddess, steals a sip of the brew the instant it begins to smell like beer.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L41578"
+      ],
+      "osl_id": "o0002748",
+      "component_keywords": {}
+    },
+    {
+      "order": 496,
+      "section": 50,
+      "section_title": "The city, the scent jar, and two lions",
+      "glyph": "𒋈",
+      "sign_name": "ŠIM×BAL",
+      "keyword": "SPICE FLIP",
+      "selected_reading": "šembulug₄",
+      "codepoints": [
+        "U+122C8"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN SHIM TIMES BAL"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "ŠIM",
+        "BAL"
+      ],
+      "prerequisites": [
+        166,
+        404
+      ],
+      "mnemonic": "CROSS OVER from inside AROMATICS. Do the SPICE FLIP with a pan and make a cloud of pepper that crosses the room without the pan.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L41597"
+      ],
+      "osl_id": "o0002749",
+      "component_keywords": {},
+      "keyword_kind": "visual"
+    },
+    {
+      "order": 497,
+      "section": 50,
+      "section_title": "The city, the scent jar, and two lions",
+      "glyph": "𒋉",
+      "sign_name": "ŠIM×BULUG",
+      "keyword": "SPICE CHISEL",
+      "selected_reading": "šembulug₅",
+      "codepoints": [
+        "U+122C9"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN SHIM TIMES BULUG"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "ŠIM",
+        "BULUG"
+      ],
+      "prerequisites": [
+        166,
+        376
+      ],
+      "mnemonic": "Put CHISEL in AROMATICS. Use the SPICE CHISEL on a stubborn knob of cinnamon. The chip lands in the one person’s tea who asked for it plain.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L41612"
+      ],
+      "osl_id": "o0002750",
+      "component_keywords": {},
+      "keyword_kind": "visual"
+    },
+    {
+      "order": 498,
+      "section": 50,
+      "section_title": "The city, the scent jar, and two lions",
+      "glyph": "𒉰",
+      "sign_name": "NUNUZ.AB₂×DUG",
+      "keyword": "JAR IN A JAR",
+      "selected_reading": "lahtan₅",
+      "codepoints": [
+        "U+12270"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN NUNUZ AB2 TIMES DUG"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "NUNUZ",
+        "AB₂",
+        "DUG"
+      ],
+      "prerequisites": [
+        224,
+        138,
+        87
+      ],
+      "mnemonic": "Sit POT in the EGG–COW frame. The cow tries to drink from the JAR IN A JAR and the inner pot comes away stuck to her nose.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L34689"
+      ],
+      "osl_id": "o0002148",
+      "component_keywords": {},
+      "keyword_kind": "visual"
+    },
+    {
+      "order": 499,
+      "section": 50,
+      "section_title": "The city, the scent jar, and two lions",
+      "glyph": "𒊌",
+      "sign_name": "PIRIG×UD",
+      "keyword": "SUN LION",
+      "selected_reading": "ug",
+      "codepoints": [
+        "U+1228C"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN PIRIG TIMES UD"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "PIRIG",
+        "UD"
+      ],
+      "prerequisites": [
+        237,
+        9
+      ],
+      "mnemonic": "Put SUN inside LION. The SUN LION stretches and fires a shaft of daylight from its open mouth straight at your pillow.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "The selected reading has the sense lion. SUN LION names the picture used for this particular form.",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L36576",
+        "https://cdli.earth/articles/cdlp/3.0.pdf#page=67"
+      ],
+      "osl_id": "o0002244",
+      "component_keywords": {},
+      "glossary_page": 67,
+      "keyword_kind": "visual"
+    },
+    {
+      "order": 500,
+      "section": 50,
+      "section_title": "The city, the scent jar, and two lions",
+      "glyph": "𒊋",
+      "sign_name": "PIRIG×KAL",
+      "keyword": "STRONG LION",
+      "selected_reading": "nib",
+      "codepoints": [
+        "U+1228B"
+      ],
+      "unicode_names": [
+        "CUNEIFORM SIGN PIRIG TIMES KAL"
+      ],
+      "kind": "single_character",
+      "construction_type": "G",
+      "components": [
+        "PIRIG",
+        "KAL"
+      ],
+      "prerequisites": [
+        237,
+        56
+      ],
+      "mnemonic": "Pack STRONG inside LION. The STRONG LION lifts his cage with one paw, fits it over the keeper, and walks away with the keys rattling on his tail.",
+      "rare_or_alternate": false,
+      "caveat": "",
+      "additional_notes": "",
+      "sources": [
+        "https://github.com/oracc/osl/blob/master/00lib/osl.asl#L36545"
+      ],
+      "osl_id": "o0002243",
+      "component_keywords": {},
+      "keyword_kind": "visual"
+    }
+  ]
+}
