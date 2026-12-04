@@ -1393,7 +1393,7 @@
       "construction_type": "B",
       "components": [],
       "prerequisites": [],
-      "mnemonic": "New primitive: NECK. Turn your head sideways: the long section is a ridiculous stretched neck, and the angular lump at its right is a collar so tight it makes you swear in falsetto. Keep the entire outline as your NECK.",
+      "mnemonic": "The long NECK ends in a collar tight enough to make you swear in falsetto.",
       "rare_or_alternate": false,
       "caveat": "Invented mnemonic; the story is not a claimed ancient etymology.",
       "additional_notes": "OSL identifies gu₂ with gu[neck]N, 3021 corpus instances.",
@@ -1437,7 +1437,7 @@
         201,
         122
       ],
-      "mnemonic": "A NAIL sits inside the NECK. A furious tailor has nailed your collar shut: you and this bloody shirt are now joined by a BOND. Feel the stubborn metal fixing the neck in place.",
+      "mnemonic": "A NAIL through the NECK of your shirt fastens the collar in an unbreakable BOND.",
       "rare_or_alternate": false,
       "caveat": "Invented mnemonic; the story is not a claimed ancient etymology.",
       "additional_notes": "OSL gives dur[bond]N, 200 instances; canonical glyph U+12119 is GU₂×KAK. BOND means a tie or fastening here, not a financial security.",
@@ -1484,7 +1484,7 @@
         201,
         45
       ],
-      "mnemonic": "At EVENING the PRINCE squeezes himself inside your NECK collar to attend a formal dinner. His tiny crown jabs your throat every time he says, “Good evening.” You spend the whole sunset choking on royal small talk.",
+      "mnemonic": "At EVENING the PRINCE squeezes inside the collar at your NECK. His crown jabs your throat.",
       "rare_or_alternate": false,
       "caveat": "Invented mnemonic; the story is not a claimed ancient etymology.",
       "additional_notes": "OSL gives usan[evening]N, 49 instances.",
@@ -1525,7 +1525,7 @@
       "construction_type": "B",
       "components": [],
       "prerequisites": [],
-      "mnemonic": "New primitive: CHEST. Those two long edges lead into a ridiculous zigzag rib cage. A shirtless bodybuilder drums his CHEST so hard that the ribs spring back and slap him in the nipples. Hear the hollow clatter.",
+      "mnemonic": "Two long edges frame a zigzag rib cage. Drum your CHEST until the ribs slap back.",
       "rare_or_alternate": false,
       "caveat": "Invented mnemonic; the story is not a claimed ancient etymology.",
       "additional_notes": "OSL gives gaba[chest]N, 2394 instances.",
@@ -1563,7 +1563,7 @@
       "construction_type": "B",
       "components": [],
       "prerequisites": [],
-      "mnemonic": "New primitive: LAP. Follow the two stepped lines like enormous thighs bent over a chair. Someone drops a scorching dinner plate into your LAP; your knees jerk, your dinner flies, and everyone hears your spectacular new swear word.",
+      "mnemonic": "The two stepped lines are thighs bent over a chair. A hot plate lands in your LAP.",
       "rare_or_alternate": false,
       "caveat": "Invented mnemonic; the story is not a claimed ancient etymology.",
       "additional_notes": "ePSD2 ur[root] explicitly includes loin, lap; MB Ura 02 Seg.1 lines 7–10 equates ur₂ with Akkadian sūnu, lap. LAP is an attested selected sense; root and limb are other senses of this sign.",
@@ -1610,7 +1610,7 @@
         205,
         45
       ],
-      "mnemonic": "A PRINCE has planted himself inside your LAP at the wedding feast. “I am your new IN-LAW,” he announces, and refuses to get off until you compliment his dreadful speech. Feel the crown against your stomach.",
+      "mnemonic": "The PRINCE plants himself in your LAP at the wedding. “I am your new IN-LAW.”",
       "rare_or_alternate": false,
       "caveat": "Invented mnemonic; the story is not a claimed ancient etymology.",
       "additional_notes": "OSL gives ušbar[in-law]N, 14 instances.",
@@ -1651,7 +1651,7 @@
       "construction_type": "B",
       "components": [],
       "prerequisites": [],
-      "mnemonic": "New primitive: FLESH. Make the whole sprawling outline a butcher’s absurd carcass: a diamond-shaped chunk on the left, a ribbed haunch on the right, and little cuts all over. The slippery FLESH lands on your bare feet with a revolting slap.",
+      "mnemonic": "A diamond of FLESH on the left and a ribbed haunch on the right. The carcass slaps your bare feet.",
       "rare_or_alternate": false,
       "caveat": "Invented mnemonic; the story is not a claimed ancient etymology.",
       "additional_notes": "OSL gives uzu[flesh]N, 1368 instances.",
@@ -1689,7 +1689,7 @@
       "construction_type": "B",
       "components": [],
       "prerequisites": [],
-      "mnemonic": "New primitive: EAR. The bent left edge becomes a huge angular ear; the short wedge sticking out to the right is the gossip being squirted into it. Your EAR gets so full of scandal it starts dripping other people’s secrets.",
+      "mnemonic": "The bent left edge is an EAR. The short wedge poking out is a bit of juicy gossip.",
       "rare_or_alternate": false,
       "caveat": "Invented mnemonic; the story is not a claimed ancient etymology.",
       "additional_notes": "OSL lexical and Sumerian data explicitly associates ŋeštug with ŋeštug[ear]N; the Sumerian panel records 73 instances. The canonical sign label is PI. This card selects its Sumerian EAR reading ŋeštug; it does not assert that the syllable pi means ear.",
@@ -1736,7 +1736,7 @@
         169,
         2
       ],
-      "mnemonic": "A VERTICAL ONE splinter sits inside the MIX diamond, with another VERTICAL ONE pressed against its right edge. You use the whole contraption to scratch your CHEEK. The relief is glorious; the mirror is less impressed.",
+      "mnemonic": "Scratch your CHEEK with a MIX diamond holding one VERTICAL ONE inside and another against its right edge.",
       "rare_or_alternate": false,
       "caveat": "Invented mnemonic; the story is not a claimed ancient etymology.",
       "additional_notes": "OSL gives te[cheek]N, 63 instances; ePSD2 explicitly displays 𒋼 for te, cheek. Modern visual decomposition of the normalized Noto Sans Cuneiform form; not a claim of canonical OSL decomposition or ancient semantic origin.",
@@ -1786,7 +1786,7 @@
         15,
         27
       ],
-      "mnemonic": "A BRANCH is caught inside an ENCLOSURE. It reaches out like a hand and SEIZES your sleeve, yanking you back whenever you try to leave. You are being mugged by a fucking shrub in a box.",
+      "mnemonic": "A BRANCH inside an ENCLOSURE reaches out to SEIZE your sleeve.",
       "rare_or_alternate": false,
       "caveat": "Invented mnemonic; the story is not a claimed ancient etymology.",
       "additional_notes": "OSL gives dab[seize]V/t, 435 instances, and explicitly lists LAGAB×PA as an alternate sign name for DIB.",
@@ -1834,7 +1834,7 @@
         47,
         210
       ],
-      "mnemonic": "Your EYE meets SEIZE: a tiny bouncer grabs the eyelid and drags it shut. “You are coming with me.” However loudly you protest, he has seized your eye and hauled you off to SLEEP.",
+      "mnemonic": "Your EYE meets SEIZE. A tiny bouncer grabs your eyelid and drags it shut for SLEEP.",
       "rare_or_alternate": false,
       "caveat": "Invented mnemonic; the story is not a claimed ancient etymology.",
       "additional_notes": "OSL gives u₃ = u[sleep]N, 183 instances. The same sign very commonly writes u[and], 11645 instances. SLEEP is the selected mnemonic keyword; AND is an important additional real use. OSL encodes this joined configuration as one character U+12147.",
@@ -1881,7 +1881,7 @@
         47,
         120
       ],
-      "mnemonic": "Your EYE grows GREEN BRISTLES instead of eyelashes. They shoot out like wet lawn grass, and you must mow your eyelids before a date. The green clippings keep falling into your drink.",
+      "mnemonic": "The EYE grows GREEN BRISTLES so long you have to mow your eyelids.",
       "rare_or_alternate": false,
       "caveat": "Invented mnemonic; the story is not a claimed ancient etymology.",
       "additional_notes": "OSL gives sig₇ = sissig[green]V/i, 166 instances. IGI@g is the gunû form of IGI, Unicode U+1214A. BRISTLES reuses the already established modern mnemonic for gunû hatching from #120; it is not a Sumerian word or an independent sign.",
@@ -1927,7 +1927,7 @@
       "prerequisites": [
         28
       ],
-      "mnemonic": "Name the crossed framework on the right CRADLE. You GIVE BIRTH to BARLEY: the midwife catches the grains on the left while the cradle rattles on the right. Your partner asks whether this was caused by all that fucking beer.",
+      "mnemonic": "GIVE BIRTH to BARLEY on the left. The crossed frame on the right is the rattling CRADLE.",
       "rare_or_alternate": false,
       "caveat": "Invented mnemonic; the story is not a claimed ancient etymology.",
       "additional_notes": "OSL gives tud = utud[bear]V/t, 404 instances. An ancient bilingual sign list explicitly equates TU, read du₂, with walādum, to give birth. Modern visual decomposition of the normalized Noto Sans Cuneiform form; not a claim of canonical OSL decomposition or ancient semantic origin.",
@@ -1984,7 +1984,7 @@
       "prerequisites": [
         213
       ],
-      "mnemonic": "New primitive: FATHER. Keep TU’s right-hand CRADLE. A FATHER is on its left, poking at the folding mechanism with two clumsy fingers and shouting that he does not need the instructions. The cradle snaps shut around his trousers.",
+      "mnemonic": "FATHER pokes the CRADLE on the right with two clumsy fingers. It snaps shut on his trousers.",
       "rare_or_alternate": false,
       "caveat": "Invented mnemonic; the story is not a claimed ancient etymology.",
       "additional_notes": "OSL Sumerian panel gives ad = adda[father]N, 51 instances; ad-da is the more common expanded spelling.",
@@ -2035,7 +2035,7 @@
       "construction_type": "B",
       "components": [],
       "prerequisites": [],
-      "mnemonic": "New primitive: BROTHER. Two angular figures balance on the same long horizontal plank. Your BROTHER insists it is his side of the bed, shoves you, and discovers that this ridiculous shared plank tips both of you onto the floor.",
+      "mnemonic": "Two angular figures share a long plank. Your BROTHER shoves you and the plank tips both of you off.",
       "rare_or_alternate": false,
       "caveat": "Invented mnemonic; the story is not a claimed ancient etymology.",
       "additional_notes": "OSL gives šeš[brother]N, 2098 instances.",
@@ -2081,7 +2081,7 @@
         74,
         66
       ],
-      "mnemonic": "Your CHILD tries on the WOMAN’s gigantic business suit and marches into the office demanding a promotion. “That is my DAUGHTER,” her parent says, as she fires the teddy bear for poor performance.",
+      "mnemonic": "Your CHILD wears the WOMAN’s oversized suit to work. Your DAUGHTER fires her teddy bear.",
       "rare_or_alternate": false,
       "caveat": "Invented mnemonic; the story is not a claimed ancient etymology.",
       "additional_notes": "Full ePSD2 dumumunus[daughter] gives 1951 instances and explicitly displays 𒌉𒊩 for dumu-munus. TUR keeps its learned keyword CHILD; its reading here is dumu. SAL keeps WOMAN; its reading here is munus.",
@@ -2119,7 +2119,7 @@
       "entry_type": "single_sign",
       "rare_or_alternate": false,
       "lexical_list_only": false,
-      "mnemonic": "New primitive: TURN. You have just stormed out of an argument, then TURN back because you forgot your trousers. Make that furious about-face the shape’s permanent action.",
+      "mnemonic": "You storm out of the argument, then TURN back for your trousers.",
       "osl_id": "o0000219",
       "codepoints": [
         "U+12104"
@@ -2158,7 +2158,7 @@
       "entry_type": "single_sign",
       "rare_or_alternate": false,
       "lexical_list_only": false,
-      "mnemonic": "New primitive: MAT. A prickly reed mat is your new luxury mattress. You wake with its entire pattern stamped across your bare arse.",
+      "mnemonic": "A prickly reed MAT leaves its pattern stamped across your bare arse.",
       "osl_id": "o0000281",
       "codepoints": [
         "U+121A4"
@@ -2208,7 +2208,7 @@
         214,
         218
       ],
-      "mnemonic": "FATHER rolls the MAT into a basket while sitting on the bit he still needs to weave. Every time he tugs, his own ass blocks the work. He insists he is a master BASKET WEAVER and blames the mat.",
+      "mnemonic": "FATHER rolls the MAT into a basket. The BASKET WEAVER is sitting on the end he needs to weave.",
       "rare_or_alternate": false,
       "caveat": "Invented mnemonic; the story is not a claimed ancient etymology.",
       "additional_notes": "Basket weaver or reed worker. KID uses the already learned MAT picture; ad-KID conservatively retains the sign spelling.",
@@ -2262,7 +2262,7 @@
         214,
         217
       ],
-      "mnemonic": "FATHER says TURN, then TURN again: “No, the other way! Now back!” He spins you in circles while declaring himself your ADVISER. Hear him repeating the same useless advice with absolute confidence.",
+      "mnemonic": "FATHER says TURN, then TURN again. Following your ADVISER leaves you spinning in circles.",
       "rare_or_alternate": false,
       "caveat": "Invented mnemonic; the story is not a claimed ancient etymology.",
       "additional_notes": "ePSD2 adgi[adviser] gives 35 total instances and explicitly displays 𒀜𒄄𒄄 as ad-gi₄-gi₄; OSL counts this spelling 27 times. An attested word sequence; the semantic assembly in the story is a modern memory aid. GI₄ retains TURN.",
@@ -2305,7 +2305,7 @@
       "construction_type": "B",
       "components": [],
       "prerequisites": [],
-      "mnemonic": "New primitive: THROW. Three upright posts mark a throwing lane; the small hooked stroke between them is the arm flinging a wet sock. You THROW so hard that the sock flies through the last post and slaps the referee.",
+      "mnemonic": "Three upright posts mark the lane where you THROW a wet sock. The short hook is your throwing arm.",
       "rare_or_alternate": false,
       "caveat": "Invented mnemonic; the story is not a claimed ancient etymology.",
       "additional_notes": "The ancient bilingual sign list explicitly equates RI, pronounced ri, with ramû, to throw down; the primary lexical glossary also gives ri = ramû and ri = nadû, throw. THROW is a directly attested verbal sense; the broader ePSD2 lemma is indexed under impose.",
@@ -2355,7 +2355,7 @@
         204,
         221
       ],
-      "mnemonic": "You THROW your CHEST onto a photocopier. The machine prints an enormous COPY of your nipples, then jams and projects it onto the office wall. Everyone can see exactly whose chest made this copy.",
+      "mnemonic": "THROW your CHEST onto a photocopier. It prints a giant COPY of your nipples.",
       "rare_or_alternate": false,
       "caveat": "Invented mnemonic; the story is not a claimed ancient etymology.",
       "additional_notes": "Full ePSD2 gabari[copy] gives 1179 total instances, predominantly copy, and explicitly displays 𒃮𒊑 for gaba-ri. The component order is CHEST then THROW; the story is modern and does not claim those meanings explain the historical word.",
@@ -2404,7 +2404,7 @@
         1,
         28
       ],
-      "mnemonic": "TWO exhausted farmers cling to HORIZONTAL ONE rail beside the BARLEY. “There has to be more to LIFE than this shit,” one says. The other points at the beer.",
+      "mnemonic": "TWO farmers cling for dear LIFE to a HORIZONTAL ONE rail beside the BARLEY.",
       "rare_or_alternate": false,
       "caveat": "Invented mnemonic; the story is not a claimed ancient etymology.",
       "additional_notes": "OSL gives zi[life]N, 878 instances. Modern visual decomposition of the normalized Noto Sans Cuneiform form; not a claim of canonical OSL decomposition or ancient semantic origin.",
@@ -2445,7 +2445,7 @@
         "DIŠ"
       ],
       "construction_type": "G",
-      "mnemonic": "Two MIX diamonds are stacked, each with a VERTICAL ONE yolk inside: EGG. A smug chef serves the eggs upright in their mixing bowls. One rolls into your lap and bursts just as your date arrives.",
+      "mnemonic": "Stack two MIX diamonds, each with a VERTICAL ONE for the yolk of an EGG.",
       "osl_id": "o0000490",
       "sources": [
         "https://oracc.museum.upenn.edu/osl/signlist/l0078/o0000490/index.html"
@@ -2505,7 +2505,7 @@
         12,
         224
       ],
-      "mnemonic": "NIGHT on the left, EGG on the right. You eat the stinking eggs in the dark and spend the night violently SICK. The bucket gets a better workout than you have all year.",
+      "mnemonic": "NIGHT on the left, EGG on the right. Eat the egg in the dark and wake up SICK.",
       "rare_or_alternate": false,
       "caveat": "Invented mnemonic; the story is not a claimed ancient etymology.",
       "additional_notes": "The normalized font shows complete MI (NIGHT) on the left and NUNUZ (EGG) on the right. OSL additionally records @inote ED |MI.NUNUZ|. This is a modern visual mnemonic, not a claim of universal historical composition.",
@@ -2551,7 +2551,7 @@
       "prerequisites": [
         28
       ],
-      "mnemonic": "New primitive: SOAP. Recognize the upright BARLEY in the middle; the enclosing strokes make the rest of this new shape. A frantic bather rubs the grains all over his arse, demanding to know why his soap is making breakfast.",
+      "mnemonic": "UPRIGHT BARLEY sits inside the SOAP. A bather scrubs his arse with the grain.",
       "rare_or_alternate": false,
       "caveat": "Invented mnemonic; the story is not a claimed ancient etymology.",
       "additional_notes": "OSL naŋa[potash]N has 15978 instances. The primary lexical project explicitly defines naŋa as potash, soap. SOAP is an attested gloss of this alkali material. The modern bar of soap is the mnemonic prop, not a claim about ancient packaging.",
@@ -2610,7 +2610,7 @@
         51,
         226
       ],
-      "mnemonic": "A HAND reaches for SOAP. The bar slips away, so you chase it round the tub on all fours, squeaking and swearing, while trying to BATHE. Fix the hand first and the soap immediately to its right.",
+      "mnemonic": "HAND first, then SOAP. You try to BATHE while the bar slips away.",
       "rare_or_alternate": false,
       "caveat": "Invented mnemonic; the story is not a claimed ancient etymology.",
       "additional_notes": "OSL lists tu₅ for ŠU.NAGA; the bilingual lexical equation tu₅ = ramāku explicitly supplies the verb bathe. The main OSL page uses cvve, compound verb verbal element. Meaning is independently established by the ancient lexical equation, not inferred from the hand-and-soap picture.",
@@ -2661,7 +2661,7 @@
         51,
         80
       ],
-      "mnemonic": "A HAND grabs a FISH, which slaps its captor across the face and demands to see his fishing licence. The humiliated FISHERMAN holds on anyway. Feel the slimy fish writhing against the hand.",
+      "mnemonic": "The FISHERMAN grabs a FISH in his HAND. It slaps him and demands his licence.",
       "rare_or_alternate": false,
       "caveat": "Invented mnemonic; the story is not a claimed ancient etymology.",
       "additional_notes": "Full ePSD2 šukud[fisherman] gives 960 instances and explicitly displays 𒋗𒄩 for šu-ku₆.",
@@ -2710,7 +2710,7 @@
         51,
         24
       ],
-      "mnemonic": "A HAND clutches a REED as a walking stick. The ELDER uses it to trip a smug youngster, then blames his ancient knees and walks off cackling. Keep the reed thin and springy, not a wooden tree branch.",
+      "mnemonic": "The ELDER’s HAND uses a REED walking stick to trip a smug youngster.",
       "rare_or_alternate": false,
       "caveat": "Invented mnemonic; the story is not a claimed ancient etymology.",
       "additional_notes": "Full ePSD2 šugi[senior] explicitly defines senior, elder, old person, 944 instances, with šu-gi among the attested forms; OSL confirms the glyph sequence. ELDER is a person, distinct from the earlier adjective OLD (#133).",
@@ -2761,7 +2761,7 @@
         51,
         100
       ],
-      "mnemonic": "A HAND reaches out to RECEIVE a gift. Unfortunately the gift is an ARROW coming point first. Your horrified hand catches it, and you croak “Thank you” through clenched teeth. Hand, then arrow: receive.",
+      "mnemonic": "A HAND reaches out to RECEIVE an ARROW point first.",
       "rare_or_alternate": false,
       "caveat": "Invented mnemonic; the story is not a claimed ancient etymology.",
       "additional_notes": "Full ePSD2 šu teŋ[accept] gives accept; receive, 18200 instances, and explicitly displays 𒋗𒋾 for šu teŋ₄. The reading is šu teŋ₄, not a guessed pronunciation from the primitive name TI. ARROW stays the visual primitive; the actual verb element here means near.",
@@ -2810,7 +2810,7 @@
         51,
         134
       ],
-      "mnemonic": "A HORN grows straight out of your HAND and insists on being called a FINGER. You try to pick your nose and nearly spear your brain. Imagine the single absurd horn as the finger you are trying to use.",
+      "mnemonic": "A HORN sticks out of your HAND like a FINGER. Picking your nose nearly spears your brain.",
       "rare_or_alternate": false,
       "caveat": "Invented mnemonic; the story is not a claimed ancient etymology.",
       "additional_notes": "Full ePSD2 šusi[finger] gives finger; a unit of length, 201 instances, written šu-si. OSL SI panel records šu-si as this noun.",
@@ -2861,7 +2861,7 @@
         51,
         190
       ],
-      "mnemonic": "Your HAND has caught a furious wasp. Move it OUTSIDE, RELEASE the little bastard, then slam the window before it can complain. The hand opens and its prisoner goes unmistakably outside.",
+      "mnemonic": "Take the wasp in your HAND OUTSIDE and RELEASE it.",
       "rare_or_alternate": false,
       "caveat": "Invented mnemonic; the story is not a claimed ancient etymology.",
       "additional_notes": "Full ePSD2 šu bar[release] gives 233 instances and explicitly displays 𒋗𒁇 for šu bar. An attested compound verb. OUTSIDE remains the graphic mnemonic for BAR; its verbal role here is separately attested.",
@@ -2910,7 +2910,7 @@
         5,
         97
       ],
-      "mnemonic": "WATER meets KNOW: the DOCTOR interrogates a glass of water about your hangover. It somehow knows everything you drank last night and recites the list in front of your mother. The doctor writes “Idiot” on the chart.",
+      "mnemonic": "The DOCTOR asks the WATER how much you drank. It seems to KNOW every drink.",
       "rare_or_alternate": false,
       "caveat": "Invented mnemonic; the story is not a claimed ancient etymology.",
       "additional_notes": "Full ePSD2 azu[doctor] gives 510 instances and explicitly displays 𒀀𒍪 as a-zu.",
@@ -2959,7 +2959,7 @@
         139,
         97
       ],
-      "mnemonic": "The MIDWIFE wears a talking HEART that KNOWS exactly what the labouring parent needs. It shouts “Breathe, swear, squeeze my hand!” while the flustered father faints. Keep the heart as the source of her uncanny know-how.",
+      "mnemonic": "The MIDWIFE’s talking HEART seems to KNOW when to shout “Breathe, swear, squeeze!”",
       "rare_or_alternate": false,
       "caveat": "Invented mnemonic; the story is not a claimed ancient etymology.",
       "additional_notes": "The primary ePSD2 early-literary glossary explicitly displays 𒊮𒍪, šag₄-zu, and defines it as midwife. Other primary corpus glossaries independently attest the same word. The precise spelling is attested, although the word is much less frequent than DOCTOR. HEART remains the stable image; INSIDE is an attested additional sense of ŠA₃.",
@@ -3002,7 +3002,7 @@
       "construction_type": "B",
       "components": [],
       "prerequisites": [],
-      "mnemonic": "New primitive: COVER. This upright stroke and its little side flap become a comically narrow changing screen. You try to COVER your naked ass behind it; every time you turn, the flap swivels the wrong way and the crowd applauds.",
+      "mnemonic": "An upright screen with a tiny side flap barely COVERs your naked arse.",
       "rare_or_alternate": false,
       "caveat": "Invented mnemonic; the story is not a claimed ancient etymology.",
       "additional_notes": "OSL gives šuš₂ = šuš[cover]V/t, 558 instances. The chosen reading is šuš₂, an attested COVER reading, not simply the sign label šu₂.",
@@ -3048,7 +3048,7 @@
         235,
         170
       ],
-      "mnemonic": "You lift the COVER off your FIREWOOD and a CURSE jumps out: every log loudly repeats the most embarrassing thing you have ever said. You feed the shouting bastards into the stove one by one.",
+      "mnemonic": "Lift the COVER off the FIREWOOD and every log lets out a CURSE.",
       "rare_or_alternate": false,
       "caveat": "Invented mnemonic; the story is not a claimed ancient etymology.",
       "additional_notes": "OSL gives gibil₂ = gibil[firewood]N, 43 instances, for exactly ŠU₂.AŠ₂.",
@@ -3081,7 +3081,7 @@
       "selected_reading": "piriŋ",
       "components": [],
       "construction_type": "B",
-      "mnemonic": "New primitive: LION. Picture a lion so vain about his mane that he carries a hair dryer into the savannah. Every roar is followed by a furious check for split ends.",
+      "mnemonic": "The vain LION checks his mane for split ends after every roar.",
       "osl_id": "o0000503",
       "sources": [
         "https://oracc.museum.upenn.edu/osl/signlist/l0080/o0000503/index.html"
@@ -3122,7 +3122,7 @@
         "TUR"
       ],
       "construction_type": "G",
-      "mnemonic": "The LION presents his CHILD to the pride. The cub is covered in spots. An appalling family silence follows: the mother has some explaining to do. It is a LEOPARD.",
+      "mnemonic": "The LION presents his spotted CHILD to the pride. It’s a LEOPARD.",
       "osl_id": "o0002241",
       "sources": [
         "https://oracc.museum.upenn.edu/osl/signlist/l0080/o0002241/index.html"
@@ -3168,7 +3168,7 @@
       "selected_reading": "za",
       "components": [],
       "construction_type": "B",
-      "mnemonic": "New primitive: BEAD. One enormous bead rolls off a necklace, down your shirt and straight into your underwear. You cannot retrieve the bloody thing discreetly.",
+      "mnemonic": "A giant BEAD rolls off your necklace and straight into your underwear.",
       "osl_id": "o0000603",
       "sources": [
         "https://oracc.museum.upenn.edu/osl/signlist/l0090/o0000603/index.html"
@@ -3209,7 +3209,7 @@
         "ZA"
       ],
       "construction_type": "G",
-      "mnemonic": "A LION swallows the BEAD and immediately inflates into a shaggy BEAR. The bead remains lodged in its belly, rattling whenever it tries to sound terrifying.",
+      "mnemonic": "The LION swallows a BEAD and inflates into a shaggy BEAR.",
       "osl_id": "o0002245",
       "sources": [
         "https://oracc.museum.upenn.edu/osl/signlist/l0080/o0002245/index.html"
@@ -3257,7 +3257,7 @@
         "DIŠ"
       ],
       "construction_type": "G",
-      "mnemonic": "A HORIZONTAL ONE loan is crossed by a VERTICAL ONE: one more coin of INTEREST, says the loan shark. He plants the extra wedge across your money and smiles with far too many teeth.",
+      "mnemonic": "A loan shark crosses HORIZONTAL ONE with VERTICAL ONE for a coin of INTEREST.",
       "osl_id": "o0000449",
       "sources": [
         "https://oracc.museum.upenn.edu/osl/signlist/l0077/o0000449/index.html"
@@ -3307,7 +3307,7 @@
         "KAK"
       ],
       "construction_type": "G",
-      "mnemonic": "The loan shark demands INTEREST from a GAZELLE and tries to pin the bill to its horn with a NAIL. It leaps away, taking his trousers with it. The unpaid interest and nail bounce after it.",
+      "mnemonic": "The loan shark tries to NAIL the INTEREST bill to the GAZELLE’s horn.",
       "osl_id": "o0001995",
       "sources": [
         "https://oracc.museum.upenn.edu/epsd2/sux/o0034009",
@@ -3357,7 +3357,7 @@
         "MAŠ"
       ],
       "construction_type": "G",
-      "mnemonic": "An EXORCIST waves two loan statements at the demon: INTEREST on INTEREST. The demon screams, \"Fuck this, I am leaving!\" Compound interest succeeds where holy water failed.",
+      "mnemonic": "The EXORCIST doubles the INTEREST. The demon screams “Fuck this, I’m leaving!”",
       "osl_id": null,
       "sources": [
         "https://oracc.museum.upenn.edu/epsd2/o0034059"
@@ -3406,7 +3406,7 @@
       "entry_type": "single_sign",
       "rare_or_alternate": false,
       "lexical_list_only": false,
-      "mnemonic": "New primitive: BEAT. Beat a rug with the concentration of someone taking revenge. Every thump launches another pair of somebody else’s underpants.",
+      "mnemonic": "BEAT the rug until somebody else’s underpants fly out.",
       "osl_id": "o0000510",
       "codepoints": [
         "U+1228F"
@@ -3444,7 +3444,7 @@
         "RA"
       ],
       "construction_type": "G",
-      "mnemonic": "A DONKEY climbs the MOUNTAIN. The king BEATS a drum behind its rump, and it bolts downhill with such astonishing speed that he declares it a HORSE. Its indignant bray ruins the ceremony.",
+      "mnemonic": "A DONKEY on the MOUNTAIN hears the king BEAT a drum. It bolts downhill like a HORSE.",
       "osl_id": "o0000834",
       "sources": [
         "https://oracc.museum.upenn.edu/epsd2/sux/o0038100",
@@ -3499,7 +3499,7 @@
         "RA"
       ],
       "construction_type": "G",
-      "mnemonic": "Your DOG is OUTSIDE. You BEAT on the door to call it home, but a WOLF answers, wearing the dog’s collar and grinning like a complete bastard.",
+      "mnemonic": "Your DOG is OUTSIDE. You BEAT on the door and a WOLF answers in its collar.",
       "osl_id": null,
       "sources": [
         "https://oracc2.museum.upenn.edu/epsd2/cbd/sux/o0041750.html"
@@ -3557,7 +3557,7 @@
       "construction_type": "B",
       "components": [],
       "prerequisites": [],
-      "mnemonic": "New primitive: DAGGER. Grip the thick, tangled hilt on the left and follow the long triangular blade pointing right. A pompous chef uses this enormous DAGGER to butter one tiny cracker and accidentally nails the cracker to the wall.",
+      "mnemonic": "The thick hilt is on the left, the triangular blade on the right. Butter a cracker with that DAGGER.",
       "rare_or_alternate": false,
       "caveat": "Invented mnemonic; the story is not a claimed ancient etymology.",
       "additional_notes": "OSL gives ŋiri₂ = ŋiri[dagger]N, 413 instances. Keep separate from GIR₃ FOOT, already learned. The index ₂ matters.",
@@ -3600,7 +3600,7 @@
       "prerequisites": [
         1
       ],
-      "mnemonic": "One HORIZONTAL ONE sits above another HORIZONTAL ONE. A greedy bartender insists that this pair is a DOUBLE and pours you two absurdly long horizontal drinks. You try to swallow both and drench your shirt.",
+      "mnemonic": "Stack two HORIZONTAL ONE wedges. The bartender pours a DOUBLE in two long glasses.",
       "rare_or_alternate": false,
       "caveat": "Invented mnemonic; the story is not a claimed ancient etymology.",
       "additional_notes": "OSL gives tab[double]V/t, 1279 instances; the glyph consists graphically of two horizontal wedges. AŠ+AŠ is a modern visual decomposition of the printed form; the canonical sign label remains TAB.",
@@ -3648,7 +3648,7 @@
         247,
         248
       ],
-      "mnemonic": "A DAGGER has become DOUBLE: one blade in each claw, with a third nasty surprise curled over the back. This swaggering SCORPION comes to your picnic armed for a fucking knife fight.",
+      "mnemonic": "A DOUBLE DAGGER, one blade in each claw of the SCORPION.",
       "rare_or_alternate": false,
       "caveat": "Invented mnemonic; the story is not a claimed ancient etymology.",
       "additional_notes": "Full ePSD2 ŋirtab[scorpion] explicitly displays 𒄈𒋰 for ŋir₂-tab; that spelling has 97 instances in the displayed period table. A verified word sequence, not an OSL single-character compound.",
@@ -3681,7 +3681,7 @@
       "selected_reading": "dim",
       "components": [],
       "construction_type": "B",
-      "mnemonic": "New primitive: POST. A dignitary proudly unveils a new wooden post, walks straight into it and pretends he meant to kiss it. Remember the upright support that humiliates him.",
+      "mnemonic": "A dignitary unveils the wooden POST and walks straight into it.",
       "osl_id": "o0000141",
       "sources": [
         "https://oracc.museum.upenn.edu/osl/signlist/l0068/o0000141/index.html"
@@ -3722,7 +3722,7 @@
         "ŠE"
       ],
       "construction_type": "G",
-      "mnemonic": "BARLEY is stuffed inside a hollow POST. You bite into the grain and get a mouthful of SALT. The carpenter admits he salted the entire batch, then asks why the fuck you are eating his fence.",
+      "mnemonic": "Bite into the BARLEY inside the hollow POST and get a mouthful of SALT.",
       "osl_id": "o0000978",
       "sources": [
         "https://oracc.museum.upenn.edu/osl/signlist/l0068/o0000978/index.html"
@@ -3766,7 +3766,7 @@
       "selected_reading": "al",
       "components": [],
       "construction_type": "B",
-      "mnemonic": "New primitive: HOE. You step on the business end of a hoe and the handle rockets into your face. Keep that long handle and its treacherous working end firmly together.",
+      "mnemonic": "Step on the blade of the HOE and the long handle flies into your face.",
       "osl_id": "o0000094",
       "sources": [
         "https://oracc.museum.upenn.edu/osl/signlist/l0065/o0000094/index.html"
@@ -3805,7 +3805,7 @@
       "selected_reading": "ma₂",
       "components": [],
       "construction_type": "B",
-      "mnemonic": "New primitive: SHIP. You christen a magnificent ship with champagne. The bottle rebounds and cracks you in the forehead while the entire crew applauds your sacrifice.",
+      "mnemonic": "The champagne bottle bounces off the SHIP and cracks you in the forehead.",
       "osl_id": "o0000452",
       "sources": [
         "https://oracc.museum.upenn.edu/osl/signlist/l0077/o0000452/index.html"
@@ -3843,7 +3843,7 @@
       "selected_reading": "mar",
       "components": [],
       "construction_type": "B",
-      "mnemonic": "New primitive: SHOVEL. A shovel-shaped spoon delivers an entire dung heap to a pompous food critic. His first complaint is that the portion is inelegant.",
+      "mnemonic": "A SHOVEL serves a food critic an entire heap of dung.",
       "osl_id": "o0000448",
       "sources": [
         "https://oracc.museum.upenn.edu/osl/signlist/l0077/o0000448/index.html"
@@ -3884,7 +3884,7 @@
         "TU"
       ],
       "construction_type": "G",
-      "mnemonic": "A man arrives from the west carrying a SHOVEL that suddenly GIVES BIRTH to a tiny shouting cowboy. \"Definitely a WESTERNER,\" says the customs officer, stamping both their passports.",
+      "mnemonic": "A SHOVEL appears to GIVE BIRTH to a tiny, shouting WESTERNER in a cowboy hat.",
       "osl_id": "o0001990",
       "sources": [
         "https://oracc.museum.upenn.edu/epsd2/o0033952",
@@ -3931,7 +3931,7 @@
       "selected_reading": "nagar",
       "components": [],
       "construction_type": "B",
-      "mnemonic": "New primitive: CARPENTER. A carpenter boasts that he can build anything blindfolded. One hammer blow later, he has nailed his trousers to the workbench and cannot take a bow.",
+      "mnemonic": "The CARPENTER nails his trousers to the workbench while showing off.",
       "osl_id": "o0000473",
       "sources": [
         "https://oracc.museum.upenn.edu/osl/signlist/l0078/o0000473/index.html"
@@ -3972,7 +3972,7 @@
         "NAGAR"
       ],
       "construction_type": "G",
-      "mnemonic": "Give the CARPENTER a TABLET of wet clay. He sculpts a perfect portrait of the king’s arse and signs it with exquisite pride. Congratulations: he is now a SCULPTOR.",
+      "mnemonic": "The CARPENTER uses a clay TABLET to sculpt the king’s arse. He’s a SCULPTOR now.",
       "osl_id": "o0000997",
       "sources": [
         "https://oracc.museum.upenn.edu/osl/signlist/l0068/o0000997/index.html",
@@ -4025,7 +4025,7 @@
       "entry_type": "single_sign",
       "rare_or_alternate": false,
       "lexical_list_only": false,
-      "mnemonic": "New primitive: SEED. Plant one seed in your belly button. By breakfast a shoot has pushed your shirt up, and your partner insists you water yourself.",
+      "mnemonic": "Plant a SEED in your belly button and a shoot pushes up your shirt.",
       "osl_id": "o0000291",
       "codepoints": [
         "U+121B0"
@@ -4070,7 +4070,7 @@
       "entry_type": "single_sign",
       "rare_or_alternate": false,
       "lexical_list_only": false,
-      "mnemonic": "A SEED inside the ENCLOSURE sprouts sticky black BITUMEN. Your boots are glued down. You pull so hard that you step out of your trousers; the tar makes obscene kissing noises while the foreman applauds.",
+      "mnemonic": "The SEED inside ENCLOSURE sprouts sticky black BITUMEN that glues down your boots.",
       "osl_id": "o0001821",
       "codepoints": [
         "U+121D2"
@@ -4114,7 +4114,7 @@
       "entry_type": "single_sign",
       "rare_or_alternate": false,
       "lexical_list_only": false,
-      "mnemonic": "New primitive: EMMER. Give this grain its own sack: EMMER. A furious baker pours it down your trousers because you called every grain “barley.” Feel each little grain.",
+      "mnemonic": "A furious baker pours a sack of EMMER down your trousers when you call it barley.",
       "osl_id": "o0000612",
       "codepoints": [
         "U+12369"
@@ -4159,7 +4159,7 @@
       "entry_type": "single_sign",
       "rare_or_alternate": false,
       "lexical_list_only": false,
-      "mnemonic": "EMMER inside a BASKET becomes your condiment. The cook sprinkles it with theatrical confidence; one bite makes your date sneeze a perfect mouthful into your lap.",
+      "mnemonic": "EMMER inside a BASKET. The CONDIMENT makes your date sneeze a mouthful into your lap.",
       "osl_id": "o0001329",
       "codepoints": [
         "U+124C8"
@@ -4207,7 +4207,7 @@
       "entry_type": "single_sign",
       "rare_or_alternate": false,
       "lexical_list_only": false,
-      "mnemonic": "A VERTICAL ONE post supports a HORIZONTAL ONE peg at the top right. HANG your filthy underpants there. The visitors mistake the skid mark for a flag and salute.",
+      "mnemonic": "HANG your filthy underpants from a HORIZONTAL ONE peg at the top right of a VERTICAL ONE post.",
       "osl_id": "o0000422",
       "codepoints": [
         "U+121F2"
@@ -4259,7 +4259,7 @@
       "entry_type": "single_sign",
       "rare_or_alternate": true,
       "lexical_list_only": true,
-      "mnemonic": "HANG a MAT inside the BASKET. It starts knocking on the walls at midnight and demanding its deposit back. You have made a haunted house for a very bitter tenant.",
+      "mnemonic": "HANG a MAT inside BASKET. At midnight the HAUNTED HOUSE starts demanding its deposit back.",
       "osl_id": "o0001267",
       "codepoints": [
         "U+120DB"
@@ -4312,7 +4312,7 @@
       "entry_type": "single_sign",
       "rare_or_alternate": true,
       "lexical_list_only": false,
-      "mnemonic": "HANG WATER inside the ENCLOSURE as a ridiculous water-filled nest. A drenched parent bird sits there cursing the architect while you offer it a tiny towel.",
+      "mnemonic": "HANG WATER inside ENCLOSURE for a NEST. The bird sits there drenched.",
       "osl_id": "o0001777",
       "codepoints": [
         "U+121BC"
@@ -4363,7 +4363,7 @@
       "entry_type": "single_sign",
       "rare_or_alternate": true,
       "lexical_list_only": true,
-      "mnemonic": "FIRE inside the ENCLOSURE leaves charcoal. You emerge from tending it looking like a burglar, then ruin the effect by sneezing black dust all over dinner.",
+      "mnemonic": "FIRE inside ENCLOSURE leaves CHARCOAL. You sneeze black dust all over dinner.",
       "osl_id": "o0001831",
       "codepoints": [
         "U+121DB"
@@ -4404,7 +4404,7 @@
       "selected_reading": "amar",
       "components": [],
       "construction_type": "B",
-      "mnemonic": "New primitive: CALF. A newborn calf struggles upright, falls flat on its arse and looks personally offended by gravity. Make it small, wet and furiously determined.",
+      "mnemonic": "A newborn CALF struggles upright, then falls flat on its arse.",
       "osl_id": "o0000097",
       "sources": [
         "https://oracc.museum.upenn.edu/osl/signlist/l0065/o0000097/index.html",
@@ -4447,7 +4447,7 @@
         "ŠE"
       ],
       "construction_type": "G",
-      "mnemonic": "The CALF is stuffed with BARLEY for the SACRIFICE. It reads the menu, realizes it is the main course, and gives the priest a look of absolute betrayal.",
+      "mnemonic": "A CALF stuffed with BARLEY reads the menu and realizes it’s the SACRIFICE.",
       "osl_id": "o0000795",
       "sources": [
         "https://oracc.museum.upenn.edu/osl/signlist/l0065/o0000795/index.html",
@@ -4493,7 +4493,7 @@
       "selected_reading": "duh",
       "components": [],
       "construction_type": "B",
-      "mnemonic": "New primitive: BRAN. A bowl of bran promises perfect digestion. Five minutes later you are sprinting down the corridor, negotiating with your bowels like a hostage taker.",
+      "mnemonic": "One bowl of BRAN and you’re sprinting down the corridor to the toilet.",
       "osl_id": "o0000157",
       "sources": [
         "https://oracc.museum.upenn.edu/osl/signlist/l0068/o0000157/index.html"
@@ -4534,7 +4534,7 @@
         "@g"
       ],
       "construction_type": "G",
-      "mnemonic": "The BIRD grows BRISTLES, each tipped with wet ink. It shakes itself and leaves you SPECKLED from forehead to balls. It looks delighted with its new camouflage.",
+      "mnemonic": "The BIRD shakes its ink-tipped BRISTLES and leaves you SPECKLED.",
       "osl_id": "o0000135",
       "sources": [
         "https://oracc.museum.upenn.edu/osl/signlist/l0068/o0000135/index.html",
@@ -4590,7 +4590,7 @@
         "DAR"
       ],
       "construction_type": "G",
-      "mnemonic": "TEN SPECKLED beads are hammered into the king’s front teeth as decorative INLAY. Every royal smile now looks like a bloody terrazzo floor.",
+      "mnemonic": "TEN SPECKLED beads form the INLAY in the king’s front teeth.",
       "osl_id": "o0002448",
       "sources": [
         "https://oracc.museum.upenn.edu/osl/signlist/l0085/o0002448/index.html",
@@ -4638,7 +4638,7 @@
       "selected_reading": "dugud",
       "components": [],
       "construction_type": "B",
-      "mnemonic": "New primitive: HEAVY. A tiny parcel bears the label HEAVY. You laugh, lift it and crash straight through the floor. The delivery man asks you to sign from the cellar.",
+      "mnemonic": "The tiny HEAVY parcel takes you straight through the floor when you lift it.",
       "osl_id": "o0000156",
       "sources": [
         "https://oracc.museum.upenn.edu/osl/signlist/l0068/o0000156/index.html"
@@ -4679,7 +4679,7 @@
         "DUGUD"
       ],
       "construction_type": "G",
-      "mnemonic": "The WIND becomes HEAVY enough to sit on you. It squats overhead and unloads a RAINSTORM down your collar. You feel each freezing drop travel all the way to your arse.",
+      "mnemonic": "The WIND turns HEAVY and dumps a RAINSTORM down your collar.",
       "osl_id": "o0001535",
       "sources": [
         "https://oracc.museum.upenn.edu/osl/signlist/l0073/o0001535/index.html"
@@ -4725,7 +4725,7 @@
       "selected_reading": "eren",
       "components": [],
       "construction_type": "B",
-      "mnemonic": "New primitive: CEDAR. A cedar chest smells so magnificently woody that a perfumer climbs inside it naked. His assistants have to explain the muffled complaints to customers.",
+      "mnemonic": "The CEDAR chest smells so good the perfumer climbs inside and gets stuck.",
       "osl_id": "o0000174",
       "sources": [
         "https://oracc.museum.upenn.edu/osl/signlist/l0069/o0000174/index.html"
@@ -4767,7 +4767,7 @@
         "EREN"
       ],
       "construction_type": "G",
-      "mnemonic": "A HAND grabs a supernatural BEING by the ankle and stuffs it into a CEDAR. The offended being stretches the whole tree into a tall, narrow CYPRESS and refuses to come out.",
+      "mnemonic": "A HAND stuffs a BEING into a CEDAR. It stretches the tree into a narrow CYPRESS.",
       "osl_id": "o0002795",
       "sources": [
         "https://oracc.museum.upenn.edu/osl/signlist/l0352/o0002795/index.html"
@@ -4817,7 +4817,7 @@
       "selected_reading": "sahar",
       "components": [],
       "construction_type": "B",
-      "mnemonic": "New primitive: DUST. A man dusts one shelf and produces a storm so thick that only his furious eyes remain visible. He has somehow made the entire room dirtier.",
+      "mnemonic": "One swipe at the shelf raises so much DUST you can only see the cleaner’s eyes.",
       "osl_id": "o0000259",
       "sources": [
         "https://oracc.museum.upenn.edu/osl/signlist/l0073/o0000259/index.html",
@@ -4860,7 +4860,7 @@
         "URUDA"
       ],
       "construction_type": "G",
-      "mnemonic": "DUST settles on the COPPER statue and turns green. The king calls it VERDIGRIS; the cleaner calls it expensive green shit and demands a raise.",
+      "mnemonic": "Picture DUST on a COPPER statue turning into green VERDIGRIS.",
       "osl_id": "o0001552",
       "sources": [
         "https://oracc.museum.upenn.edu/osl/signlist/l0073/o0001552/index.html"
@@ -4911,7 +4911,7 @@
       "entry_type": "single_sign",
       "rare_or_alternate": false,
       "lexical_list_only": false,
-      "mnemonic": "New primitive: DOOR. You close the door for privacy. It immediately falls flat, revealing you on the toilet to the entire dinner party.",
+      "mnemonic": "The DOOR falls flat and the whole dinner party sees you on the toilet.",
       "osl_id": "o0000246",
       "codepoints": [
         "U+12145"
@@ -4950,7 +4950,7 @@
       "entry_type": "single_sign",
       "rare_or_alternate": false,
       "lexical_list_only": false,
-      "mnemonic": "New primitive: GATE. The city gate is just narrow enough to trap your backside. Everyone entering town must ask you to breathe in.",
+      "mnemonic": "The narrow GATE traps your backside. Everyone entering town asks you to breathe in.",
       "osl_id": "o0000277",
       "codepoints": [
         "U+1218D"
@@ -4989,7 +4989,7 @@
       "entry_type": "single_sign",
       "rare_or_alternate": false,
       "lexical_list_only": false,
-      "mnemonic": "New primitive: BRICK. You drop a brick on your toe while trying to look useful. The brick remains calm; you invent a new dialect of swearing.",
+      "mnemonic": "Drop a BRICK on your toe and invent a new dialect of swearing.",
       "osl_id": "o0000528",
       "codepoints": [
         "U+122DE"
@@ -5034,7 +5034,7 @@
       "entry_type": "word",
       "rare_or_alternate": false,
       "lexical_list_only": false,
-      "mnemonic": "HOUSE plus BRICK gives you a wall. You proudly lay the final brick, then realize you have walled yourself into the toilet.",
+      "mnemonic": "HOUSE + BRICK. You lay the last brick and discover the WALL has sealed you in the toilet.",
       "osl_id": "o0001151",
       "codepoints": [
         "U+1208D",
@@ -5086,7 +5086,7 @@
       "entry_type": "word",
       "rare_or_alternate": false,
       "lexical_list_only": false,
-      "mnemonic": "A HOUSE becomes a MOUNTAIN: your prison. You try to leave through the front door, but the corridor keeps climbing. The guard cheerfully calls it “character building.”",
+      "mnemonic": "A HOUSE as big as a MOUNTAIN is your PRISON. The front hall keeps climbing.",
       "osl_id": null,
       "codepoints": [
         "U+1208D",
@@ -5136,7 +5136,7 @@
       "entry_type": "word",
       "rare_or_alternate": false,
       "lexical_list_only": false,
-      "mnemonic": "The PRINCE gets the innermost room of the HOUSE: the cella. Everyone waits respectfully outside while he panics because his ceremonial trousers are on backwards.",
+      "mnemonic": "The PRINCE takes the inner room of the HOUSE. A CELLA is the inner sanctuary of a temple.",
       "osl_id": "o0001149",
       "codepoints": [
         "U+1208D",
@@ -5180,7 +5180,7 @@
       "entry_type": "single_sign",
       "rare_or_alternate": false,
       "lexical_list_only": false,
-      "mnemonic": "New primitive: ALLOT. You allot everyone one slice of cake, then allot yourself the remaining half. Say “fair shares” with icing all over your face.",
+      "mnemonic": "ALLOT your guests one slice of cake each and keep the remaining half.",
       "osl_id": "o0000113",
       "codepoints": [
         "U+12040"
@@ -5231,7 +5231,7 @@
       "entry_type": "word",
       "rare_or_alternate": false,
       "lexical_list_only": false,
-      "mnemonic": "In the HOUSE, the teacher ALLOTS you a TABLET and WATER. You pour in too much; your homework becomes mud in your lap. The teacher calls it a promising start. Welcome to SCRIBAL SCHOOL.",
+      "mnemonic": "In the HOUSE your TABLET gets its ALLOTment of WATER. One drop too many makes mud at SCRIBAL SCHOOL.",
       "osl_id": null,
       "codepoints": [
         "U+1208D",
@@ -5276,7 +5276,7 @@
       "selected_reading": "nud",
       "components": [],
       "construction_type": "B",
-      "mnemonic": "New primitive: LIE DOWN. A dignitary dramatically reclines for a portrait, misses the couch and lands on the floor. He orders the artist to paint him that way anyway.",
+      "mnemonic": "A dignitary tries to LIE DOWN for his portrait, misses the couch, and lands on the floor.",
       "osl_id": "o0000476",
       "sources": [
         "https://oracc.museum.upenn.edu/osl/signlist/l0078/o0000476/index.html"
@@ -5317,7 +5317,7 @@
         "NA₂"
       ],
       "construction_type": "G",
-      "mnemonic": "You LIE DOWN on the EARTH and declare the patch your BEDROOM. Your spouse hangs a tiny DO NOT DISTURB sign over the molehill. The mole is furious.",
+      "mnemonic": "LIE DOWN on the EARTH and call the patch your BEDROOM.",
       "osl_id": null,
       "sources": [
         "https://oracc.museum.upenn.edu/epsd2/praxis/cbd/sux/K.html",
@@ -5370,7 +5370,7 @@
       "entry_type": "single_sign",
       "rare_or_alternate": false,
       "lexical_list_only": false,
-      "mnemonic": "New primitive: ABANDON. Your date escapes through the toilet window, abandoning you with the bill, the flowers, and one shoe. Keep the empty place painfully vivid.",
+      "mnemonic": "Your date slips out the toilet window to ABANDON you with the bill and one shoe.",
       "osl_id": "o0000547",
       "codepoints": [
         "U+122FA"
@@ -5415,7 +5415,7 @@
       "entry_type": "single_sign",
       "rare_or_alternate": false,
       "lexical_list_only": false,
-      "mnemonic": "ABANDON everything in your BASKET that might stain your reputation. The basket becomes perfectly PURE—and completely empty. Your partner looks inside and says, “Yeah, that sounds about fucking right.”",
+      "mnemonic": "ABANDON whatever might stain your name. The BASKET is PURE and completely empty.",
       "osl_id": "o0001325",
       "codepoints": [
         "U+120E9"
@@ -5463,7 +5463,7 @@
       "entry_type": "single_sign",
       "rare_or_alternate": false,
       "lexical_list_only": false,
-      "mnemonic": "The CITY locks the SUN in its storeroom overnight. You open the door looking for a mop and get a blazing sunburn on the end of your nose.",
+      "mnemonic": "The CITY locks the SUN in its STOREROOM. Opening the door gives you sunburn.",
       "osl_id": "o0002577",
       "codepoints": [
         "U+1234D"
@@ -5513,7 +5513,7 @@
       "entry_type": "single_sign",
       "rare_or_alternate": false,
       "lexical_list_only": false,
-      "mnemonic": "GIVE BIRTH inside the CITY. The baby emerges, looks at the council, and raises one tiny finger for silence. For once, every politician shuts the fuck up.",
+      "mnemonic": "GIVE BIRTH inside CITY. The baby raises a finger for SILENCE and the whole council shuts up.",
       "osl_id": "o0002576",
       "codepoints": [
         "U+1234B"
@@ -5552,7 +5552,7 @@
       "selected_reading": "kisal",
       "components": [],
       "construction_type": "B",
-      "mnemonic": "New primitive: COURTYARD. Everyone is invited into the grand courtyard for a ceremony. Unfortunately the royal goat has shat precisely where every guest must stand.",
+      "mnemonic": "The royal goat shits exactly where the guests must stand in the COURTYARD.",
       "osl_id": "o0000284",
       "sources": [
         "https://oracc.museum.upenn.edu/osl/signlist/l0075/o0000284/index.html",
@@ -5592,7 +5592,7 @@
       "selected_reading": "luh",
       "components": [],
       "construction_type": "B",
-      "mnemonic": "New primitive: CLEAN. A cleaner polishes a filthy nobleman as though he were a saucepan. The more he protests, the harder she scrubs. Imagine the squeak of his newly spotless dignity.",
+      "mnemonic": "Scrub the filthy nobleman CLEAN like a saucepan.",
       "osl_id": "o0000436",
       "sources": [
         "https://oracc.museum.upenn.edu/osl/signlist/l0076/o0000436/index.html"
@@ -5633,7 +5633,7 @@
         "LUH"
       ],
       "construction_type": "G",
-      "mnemonic": "The COURTYARD must be CLEAN. The SWEEPER takes one look at the royal goat shit, hands the king a broom and tells him to earn his crown.",
+      "mnemonic": "To get the COURTYARD CLEAN, the SWEEPER hands the king a broom for the goat shit.",
       "osl_id": null,
       "sources": [
         "https://oracc.museum.upenn.edu/epsd2/o0032253"
@@ -5682,7 +5682,7 @@
         "KISAL"
       ],
       "construction_type": "G",
-      "mnemonic": "NIGHT falls over the COURTYARD. A solemn CLOISTER falls silent—until someone releases a thunderous fart that echoes around all four sides. Nobody admits it.",
+      "mnemonic": "At NIGHT a thunderous fart echoes around the COURTYARD of the CLOISTER.",
       "osl_id": null,
       "sources": [
         "https://oracc.museum.upenn.edu/epsd2/cbd/sux/o0029630.html"
@@ -5728,7 +5728,7 @@
       "selected_reading": "di",
       "components": [],
       "construction_type": "B",
-      "mnemonic": "New primitive: LAWSUIT. Two neighbours solemnly sue each other over ownership of one enormous turd. The judge orders the evidence brought into court.",
+      "mnemonic": "Two neighbours file a LAWSUIT over who owns an enormous turd.",
       "osl_id": "o0000139",
       "sources": [
         "https://oracc.museum.upenn.edu/epsd2/sux/o0025798",
@@ -5767,7 +5767,7 @@
       "selected_reading": "kud",
       "components": [],
       "construction_type": "B",
-      "mnemonic": "New primitive: CUT. Imagine two vicious chopping strokes. A barber announces \"just a trim\" and cuts your chair in half, dropping you arse-first onto the floor.",
+      "mnemonic": "Two strokes CUT your chair in half when the barber promises “just a trim.”",
       "osl_id": "o0000548",
       "sources": [
         "https://oracc.museum.upenn.edu/osl/signlist/l0084/o0000548/index.html"
@@ -5808,7 +5808,7 @@
         "TAR"
       ],
       "construction_type": "G",
-      "mnemonic": "The LAWSUIT has become unbearable. The JUDGE stands, draws a knife and CUTS the disputed turd exactly in half. Both neighbours appeal.",
+      "mnemonic": "The JUDGE settles the LAWSUIT with a CUT that splits the disputed turd in half.",
       "osl_id": "o0000973",
       "sources": [
         "https://oracc.museum.upenn.edu/epsd2/sux/o0025845",
@@ -5855,7 +5855,7 @@
       "selected_reading": "tag",
       "components": [],
       "construction_type": "B",
-      "mnemonic": "New primitive: TOUCH. A museum guard touches the supposedly cursed exhibit with one smug fingertip. His trousers immediately fall down. The sign was quite clear.",
+      "mnemonic": "One TOUCH of the cursed exhibit and the guard’s trousers fall down.",
       "osl_id": "o0000546",
       "sources": [
         "https://oracc.museum.upenn.edu/osl/signlist/l0084/o0000546/index.html"
@@ -5896,7 +5896,7 @@
         "ME"
       ],
       "construction_type": "G",
-      "mnemonic": "A PRINCE demands the secret of BEING. The SAGE says, \"Start by shutting the fuck up for ten seconds.\" The prince regards this as impossible wisdom.",
+      "mnemonic": "The PRINCE asks the secret of BEING. The SAGE says “Shut the fuck up for ten seconds.”",
       "osl_id": "o0002137",
       "sources": [
         "https://oracc.museum.upenn.edu/osl/signlist/l0078/o0002137/index.html"
@@ -5945,7 +5945,7 @@
         "TAG"
       ],
       "construction_type": "G",
-      "mnemonic": "The SAGE gives the broken toilet a single TOUCH and it works perfectly. That is an EXPERT. The king’s twenty consultants are still arguing about the nature of plumbing.",
+      "mnemonic": "One TOUCH from the SAGE fixes the king’s broken toilet. That’s an EXPERT.",
       "osl_id": "o0002136",
       "sources": [
         "https://oracc.museum.upenn.edu/osl/signlist/l0078/o0002136/index.html"

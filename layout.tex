@@ -43,7 +43,7 @@
   \chapter*{#1}%
   \addcontentsline{toc}{chapter}{#1}%
   \markboth{#1}{#1}}
-\newcommand{\VolumeOpening}[4]{%
+\newcommand{\VolumeOpening}[3]{%
   \clearpage\thispagestyle{plain}%
   \phantomsection\addcontentsline{toc}{chapter}{#1}%
   \markboth{#1}{#1}%
@@ -51,10 +51,8 @@
   {\small\muted{ENTRIES #2}\par}%
   \vspace{.35in}%
   {\fontsize{54}{60}\selectfont #1\par}%
-  \vspace{.35in}%
-  {\large\red{#3}\par}%
-  \vspace{.6in}%
-  #4%
+  \vspace{.95in}%
+  #3%
   \clearpage}
 \newcommand{\Lesson}[3]{%
   \par\addvspace{\baselineskip}%
