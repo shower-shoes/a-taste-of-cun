@@ -7,6 +7,7 @@ prefix := $(DESTDIR)$(PREFIX)
 OPEN ?= xdg-open
 LATEXMK ?= latexmk
 PDF := build/remembering-sumerian.pdf
+ROOT_PDF := $(CURDIR)/a-taste-of-cun.pdf
 data := $(wildcard src/sumerian-heisig-*.json)
 
 .PHONY: build open
@@ -16,7 +17,8 @@ $(PDF): Makefile remembering-sumerian.tex layout.tex book.lua $(wildcard chapter
 	TEXMFCACHE="$${TEXMFCACHE:-build}" $(LATEXMK) -g -lualatex -interaction=nonstopmode -halt-on-error -outdir=build remembering-sumerian.tex
 
 open: build
-	@$(OPEN) "$(PDF)"
+	cp -- "$(PDF)" "$(ROOT_PDF)"
+	@$(OPEN) "$(ROOT_PDF)"
 
 book := $(PDF)
 install_book_dir := $(prefix)/share/a-taste-of-cun
