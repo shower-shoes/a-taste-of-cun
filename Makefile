@@ -10,13 +10,15 @@ PDF := build/remembering-sumerian.pdf
 ROOT_PDF := $(CURDIR)/a-taste-of-cun.pdf
 data := $(wildcard src/sumerian-heisig-*.json)
 
-.PHONY: build open
+.PHONY: build pdf open open-pdf
 build: $(PDF)
 
 $(PDF): Makefile remembering-sumerian.tex layout.tex book.lua $(wildcard chapters/*.tex) $(data) fonts/NotoSansCuneiform-Regular.ttf
 	TEXMFCACHE="$${TEXMFCACHE:-build}" $(LATEXMK) -g -lualatex -interaction=nonstopmode -halt-on-error -outdir=build remembering-sumerian.tex
 
-open: build
+pdf: build
+
+open open-pdf: pdf
 	cp -- "$(PDF)" "$(ROOT_PDF)"
 	@$(OPEN) "$(ROOT_PDF)"
 
