@@ -1,0 +1,20 @@
+@font-face {
+  font-family: "Noto Sans Cuneiform";
+  src: url("../fonts/NotoSansCuneiform-Regular.ttf") format("truetype");
+}
+
+.cuneiform {
+  font-family: "Noto Sans Cuneiform", serif;
+}
+
+.sign {
+  font-size: 1.5em;
+}
+
+.mnemonic {
+  color: #820000;
+}
+
+.reading, .parts, .note, .sources {
+  font-size: 0.9em;
+}
