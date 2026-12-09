@@ -7,8 +7,8 @@ prefix := $(DESTDIR)$(PREFIX)
 OPEN ?= xdg-open
 LATEXMK ?= latexmk
 PYTHON ?= python3
-BOOK_RELEASE_REPO ?= https://github.com/thedynamiclinker/the-root-enterprise.git
-BOOK_RELEASE ?= $(or $(firstword $(wildcard $(ROOT)/bin/book-release ../../../bin/book-release)),src/root-enterprise/bin/book-release)
+BOOK_RELEASE_REPO ?= https://github.com/logos-demos/logos-demos.git
+BOOK_RELEASE ?= $(or $(firstword $(wildcard $(ROOT)/src/logos-demos/logos-demos/bin/book-release ../../logos-demos/logos-demos/bin/book-release)),src/logos-demos/bin/book-release)
 PUBLISH_EBOOK ?= 1
 PDF := build/remembering-sumerian.pdf
 ROOT_PDF := $(CURDIR)/a-taste-of-cun.pdf
@@ -41,8 +41,8 @@ ebook: $(BOOK_RELEASE)
 	"$(BOOK_RELEASE)" ebook "$(release_dir)/ebook.html" "$(release_dir)/a-taste-of-cun.epub" \
 		--from=html --css=ebook.css --epub-embed-font=fonts/NotoSansCuneiform-Regular.ttf --split-level=2 --toc-depth=2
 
-src/root-enterprise/bin/book-release:
-	git clone --depth 1 --branch master -- "$(BOOK_RELEASE_REPO)" src/root-enterprise
+src/logos-demos/bin/book-release:
+	git clone --depth 1 --branch master -- "$(BOOK_RELEASE_REPO)" src/logos-demos
 
 book := $(PDF)
 install_book_dir := $(prefix)/share/a-taste-of-cun
