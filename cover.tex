@@ -1,0 +1,113 @@
+\documentclass{article}
+\usepackage[cmyk]{xcolor}
+\usepackage{fontspec,tikz}
+\usepackage[paperwidth=\KdpCoverWidth bp,paperheight=738bp,margin=0pt]{geometry}
+\pagestyle{empty}
+\setmainfont{FreeSerif}
+\newfontfamily\Cuneiform{NotoSansCuneiform-Regular.ttf}[Path=fonts/]
+\directlua{book = require('book')}
+
+\definecolor{Slate}{cmyk}{.69,.48,.35,.49}
+\definecolor{Cream}{cmyk}{.02,.04,.12,0}
+\definecolor{Sand}{cmyk}{.08,.18,.35,.03}
+\definecolor{Rule}{cmyk}{.43,.33,.31,.29}
+\definecolor{Clay}{cmyk}{.09,.41,.58,.10}
+\definecolor{ClayLight}{cmyk}{.05,.24,.39,.05}
+\definecolor{ClayDark}{cmyk}{.12,.54,.66,.32}
+\definecolor{Incision}{cmyk}{.14,.58,.64,.55}
+
+% The cover uses the same HOUSE + BIG = PALACE example as the title page.
+\newcommand{\ExampleSign}[4]{%
+  \shortstack[c]{\Cuneiform\fontsize{43}{46}\selectfont #2\\[6pt]%
+  \rmfamily\fontsize{10}{12}\selectfont #3\\[4pt]%
+  \sffamily\fontsize{8}{10}\selectfont #4}}
+\newcommand{\Entry}[1]{\directlua{book.example(#1)}}
+\newsavebox{\SpineLabel}
+
+\begin{document}
+\sbox{\SpineLabel}{\rotatebox{-90}{\color{Sand}\sffamily\bfseries\fontsize{8}{9}\selectfont REMEMBERING SUMERIAN}}
+\noindent
+\begin{tikzpicture}[remember picture,overlay]
+  \fill[Slate] (current page.north west) rectangle (current page.south east);
+  % Panel coordinates are in PDF points, measured down from the upper trim.
+  \begin{scope}[shift={(current page.north west)},x=1bp,y=-1bp]
+    \begin{scope}[shift={(9,9)}]
+      % Back panel. The bottom right is reserved for the KDP barcode.
+      \node[anchor=base west,inner sep=0,text=Sand,font=\sffamily\fontsize{11}{13}\selectfont]
+        at (48,65) {A TASTE OF CUN};
+      \draw[Rule,line width=.6bp] (48,90) -- (456,90);
+      \node[anchor=north west,inner sep=0,text=Cream,text width=380bp,
+        font=\rmfamily\fontsize{43}{45}\selectfont]
+        at (48,132) {Learn the signs\par one wedge at a time.};
+      \node[anchor=north west,inner sep=0,text=Cream,text width=362bp,align=left,
+        font=\rmfamily\fontsize{18}{24}\selectfont]
+        at (48,235) {Practice writing five hundred Sumerian\\
+        signs and words from memory. Start with\\
+        simple forms, then see how familiar shapes\\
+        combine to make more complex signs.};
+      \draw[Rule,line width=.6bp] (48,413) -- (406,413);
+      \node[anchor=north west,inner sep=0,text=Sand,text width=362bp,align=left,
+        font=\rmfamily\fontsize{16}{22}\selectfont]
+        at (48,440) {Includes mnemonic cues, a keyword index,\\
+        and reference notes for signs and readings.};
+
+      % Keep the type readable and leave 1/16 in clear at each fold.
+      \ifnum\KdpSpineText=1\relax
+        \ifdim\wd\SpineLabel<\dimexpr\KdpSpineWidth bp-9bp\relax
+          \node[inner sep=0] at ({504+\KdpSpineWidth/2},475) {\usebox{\SpineLabel}};
+        \fi
+      \fi
+
+      \begin{scope}[shift={({504+\KdpSpineWidth},0)}]
+        \node[anchor=base west,inner sep=0,text=Sand,font=\sffamily\fontsize{11}{13}\selectfont]
+          at (44,65) {A TASTE OF CUN};
+        \draw[Rule,line width=.6bp] (44,90) -- (460,90);
+        \node[anchor=base west,inner sep=0,text=Cream,font=\rmfamily\fontsize{60}{64}\selectfont]
+          at (44,171) {Remembering};
+        \node[anchor=base west,inner sep=0,text=Cream,font=\rmfamily\fontsize{83}{87}\selectfont]
+          at (42,253) {Sumerian};
+        \node[anchor=base west,inner sep=0,text=Sand,font=\sffamily\fontsize{14}{16}\selectfont]
+          at (46,309) {500 SIGNS AND WRITTEN WORDS};
+
+        % Keep the tablet below the centered KDP proof watermark.
+        \begin{scope}[shift={(0,50)}]
+          % An illustrated clay tablet drawn with filled vector paths.
+          \path[fill=ClayDark] (60,420) .. controls (61,385) and (82,378) .. (127,373)
+            .. controls (225,364) and (330,365) .. (403,378)
+            .. controls (434,385) and (444,396) .. (446,426) -- (446,532)
+            .. controls (445,571) and (433,579) .. (402,586)
+            .. controls (313,597) and (188,599) .. (107,587)
+            .. controls (77,582) and (64,566) .. (60,538) -- cycle;
+          \path[fill=Clay] (58,407) .. controls (60,373) and (81,365) .. (126,361)
+            .. controls (225,352) and (328,353) .. (401,366)
+            .. controls (432,373) and (442,384) .. (444,413) -- (444,525)
+            .. controls (443,555) and (430,569) .. (400,574)
+            .. controls (315,585) and (190,585) .. (106,575)
+            .. controls (76,570) and (63,551) .. (58,523) -- cycle;
+          \draw[ClayLight,line width=1.6bp] (70,409)
+            .. controls (72,384) and (91,376) .. (126,373)
+            .. controls (220,364) and (332,365) .. (395,377)
+            .. controls (418,381) and (430,389) .. (432,410);
+          \draw[ClayDark,line width=1bp] (70,522)
+            .. controls (75,548) and (88,559) .. (109,563)
+            .. controls (191,573) and (315,573) .. (398,562)
+            .. controls (420,558) and (430,547) .. (431,525);
+          \draw[ClayDark,line width=.7bp] (80,406) -- (419,406) (80,528) -- (419,528);
+
+          \node[inner sep=0,text=Incision] at (119,474) {\Entry{92}};
+          \node[inner sep=0,text=Incision,font=\rmfamily\fontsize{22}{24}\selectfont]
+            at (171,457) {+};
+          \node[inner sep=0,text=Incision] at (226,474) {\Entry{59}};
+          \node[inner sep=0,text=Incision,font=\rmfamily\fontsize{22}{24}\selectfont]
+            at (281,457) {=};
+          \node[inner sep=0,text=Incision] at (363,474) {\Entry{200}};
+        \end{scope}
+
+        \draw[Rule,line width=.6bp] (44,665) -- (460,665);
+        \node[anchor=base west,inner sep=0,text=Sand,font=\rmfamily\fontsize{15}{18}\selectfont]
+          at (46,694) {A Heisig-inspired learning order};
+      \end{scope}
+    \end{scope}
+  \end{scope}
+\end{tikzpicture}\mbox{}%
+\end{document}

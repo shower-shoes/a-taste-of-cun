@@ -13,9 +13,16 @@ PUBLISH_EBOOK ?= 1
 PDF := build/remembering-sumerian.pdf
 ROOT_PDF := $(CURDIR)/a-taste-of-cun.pdf
 release_dir := build/publish
+kdp_dir := pub/kdp
+kdp_interior := a-taste-of-cun-interior-vectorized.pdf
+kdp_cover := a-taste-of-cun-cover-vectorized.pdf
+KDP_PAPER ?= premium-color
+COVER_INTERIOR ?= $(PDF)
+COVER_OUTPUT ?= $(release_dir)/$(kdp_cover)
+KDP_COVER = "$(PYTHON)" scripts/kdp-cover.py "$(COVER_INTERIOR)" --paper "$(KDP_PAPER)" --book-release "$(BOOK_RELEASE)"
 data := $(wildcard src/sumerian-heisig-*.json)
 
-.PHONY: build pdf open open-pdf publish ebook
+.PHONY: build pdf open open-pdf cover publish publish-kdp ebook
 build: $(PDF)
 
 $(PDF): Makefile remembering-sumerian.tex layout.tex book.lua $(wildcard chapters/*.tex) $(data) fonts/NotoSansCuneiform-Regular.ttf
@@ -27,13 +34,24 @@ pdf: build
 
 open open-pdf: pdf
 
-# Reuse the canonical PDF when available, or build it from a fresh checkout.
-$(ROOT_PDF):
-	+$(MAKE) build
-	cp -- "$(PDF)" "$@"
+# Set COVER_INTERIOR to use an existing PDF, or let Make build the book.
+cover publish-kdp: $(if $(filter $(PDF),$(COVER_INTERIOR)),$(PDF)) $(BOOK_RELEASE)
 
-publish: $(ROOT_PDF) $(BOOK_RELEASE) $(if $(filter 0,$(PUBLISH_EBOOK)),,ebook)
-	"$(BOOK_RELEASE)" vectorize "$(ROOT_PDF)" "$(release_dir)/a-taste-of-cun.pdf"
+cover:
+	$(KDP_COVER) "$(COVER_OUTPUT)"
+
+publish: publish-kdp $(if $(filter 0,$(PUBLISH_EBOOK)),,ebook)
+
+publish-kdp:
+	@set -eu; \
+	mkdir -p "$(kdp_dir)" "$(release_dir)"; \
+	stage=$$(mktemp -d "$(kdp_dir)/.publish.XXXXXX"); \
+	trap 'rm -r -- "$$stage"' EXIT; \
+	$(KDP_COVER) "$$stage/$(kdp_cover)" --interior-output "$$stage/$(kdp_interior)"; \
+	cp -- "$$stage/$(kdp_interior)" "$$stage/a-taste-of-cun.pdf"; \
+	( flock 9; \
+	  mv -f -- "$$stage/$(kdp_interior)" "$$stage/$(kdp_cover)" "$(kdp_dir)/"; \
+	  mv -f -- "$$stage/a-taste-of-cun.pdf" "$(release_dir)/" ) 9>"$(kdp_dir)/.publish.lock"
 
 ebook: $(BOOK_RELEASE)
 	mkdir -p "$(release_dir)"
